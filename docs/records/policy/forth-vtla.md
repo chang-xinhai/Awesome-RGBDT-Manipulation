@@ -8,7 +8,7 @@ FORTH: Grounding Tactile VLA Execution via Forward-Only Proxy-Control Pairing
 
 **2026-11-19 · Preprint · University of Macau and collaborators**
 
-**[Paper](https://arxiv.org/abs/2611.26744)** · [Code](https://github.com/Jordanlllll/FORTH)
+**[Paper](https://arxiv.org/abs/2611.26744)** · [Code](https://github.com/Jordanlllll/FORTH) · [Data](https://github.com/Jordanlllll/FORTH/tree/main/examples/box_crush)
 
 Pairs tactile proxy objectives with measured control signals and tests a force-limited slip reflex separately from proxy learning.
 
@@ -33,11 +33,11 @@ Pairs tactile proxy objectives with measured control signals and tests a force-l
 | Observations / modalities | RGB · Tactile · Proprioception |
 | Evaluation domain | Simulation · Real world |
 | Embodiment | Parallel-jaw gripper |
-| Release: code | Available — packaged three-layer research implementation and examples [2](https://github.com/Jordanlllll/FORTH#readme)  |
+| Release: code | Available — MIT NumPy package for tactile features, adapter and bounded force controller [2](https://github.com/Jordanlllll/FORTH#readme)  |
 | Release: weights | Not verified |
-| Release: data | Not verified |
+| Release: data | Reference box-crush trace subset available; full paper data not verified [3](https://github.com/Jordanlllll/FORTH/tree/main/examples/box_crush)  |
 | Release: license | MIT for the author repository [2](https://github.com/Jordanlllll/FORTH#readme)  |
-| Release: notes | Released package provides reproduction examples; the physical training/evaluation logs have no separately verified archive. |
+| Release: notes | The distribution contains the extracted algorithmic core, reduced surrogate examples and measured traces. It does not package the full paper simulation stack. |
 
 **Scope and qualifications**
 
@@ -48,3 +48,4 @@ Pairs tactile proxy objectives with measured control signals and tests a force-l
 
 1. [Original paper and evaluation settings](https://arxiv.org/html/2611.26744v1)
 2. [Installable source, hardware-independent examples and release license](https://github.com/Jordanlllll/FORTH#readme)
+3. [Runnable box-crush study and released reference traces](https://github.com/Jordanlllll/FORTH/tree/main/examples/box_crush)

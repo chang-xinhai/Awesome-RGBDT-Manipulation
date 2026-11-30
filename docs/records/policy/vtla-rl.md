@@ -20,15 +20,15 @@ Post-trains an RGB–touch VLA in randomized simulation so it can adjust bilater
 | :-- | :-- |
 | Record type | policy |
 | Policy family | VTLA-RL [1](https://arxiv.org/html/2611.28752v1)  |
-| Base model and architecture | Not reported [1](https://arxiv.org/html/2611.28752v1)  |
+| Base model and architecture | Pretrained π0.5, shared visual encoder and hybrid tactile-grip controller. [1](https://arxiv.org/html/2611.28752v1)  |
 | Model size and component | Not reported [1](https://arxiv.org/html/2611.28752v1)  |
 | Deployment inputs | Scene and wrist RGB, temporally stacked tactile images, robot state and instruction. Gripper-side tactile force provides between-query servo feedback. [1](https://arxiv.org/html/2611.28752v1)  |
 | Action outputs and horizon | Joint motion and bilateral force action chunks, applied by a hybrid force-position gripper. [1](https://arxiv.org/html/2611.28752v1)  |
 | Training method | Paired real/simulated demonstration SFT followed by two-stage multitask simulation RL using task success; no additional real demonstration updates during RL. [1](https://arxiv.org/html/2611.28752v1)  |
 | Training data | Mixed real and mirrored simulated demonstration pairs; simulation object pose, mass and friction are randomized for RL. [1](https://arxiv.org/html/2611.28752v1)  |
 | Training duration | Two RL stages at 200 epochs each per paper experiment. [1](https://arxiv.org/html/2611.28752v1)  |
-| Training hardware | Not reported [1](https://arxiv.org/html/2611.28752v1)  |
-| Inference and control rates | 20 Hz tactile feedback and executed command cadence; action queries are asynchronous. [1](https://arxiv.org/html/2611.28752v1)  |
+| Training hardware | Eight RTX PRO 6000D for training; RTX 4090 for physical and simulator evaluation. [1](https://arxiv.org/html/2611.28752v1)  |
+| Inference and control rates | 20 Hz tactile-history sampling; interpolation yields 100 Hz hardware servo targets in FAST. Policy inference is asynchronous. [1](https://arxiv.org/html/2611.28752v1) [2](https://arxiv.org/html/2611.28752v1#A8)  |
 | Evaluation scope | Simulated varied-load grasping plus real xArm tests on mass variation and placement perturbation; baseline and full method evaluated separately. [1](https://arxiv.org/html/2611.28752v1)  |
 | Observations / modalities | RGB · Tactile · Proprioception · Language |
 | Evaluation domain | Simulation · Real world |
@@ -46,3 +46,4 @@ Post-trains an RGB–touch VLA in randomized simulation so it can adjust bilater
 **Primary evidence**
 
 1. [Original author paper with methods, evaluation and scope](https://arxiv.org/html/2611.28752v1)
+2. [Physical execution timing and simulated inference are separate](https://arxiv.org/html/2611.28752v1#A8)

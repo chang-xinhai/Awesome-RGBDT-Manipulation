@@ -34,9 +34,9 @@ Benchmarks fabric manipulation with bidirectional cloth–rigid contact and scop
 | Observations / modalities | RGB · Proprioception · Language |
 | Evaluation domain | Simulation · Real world |
 | Embodiment | Bimanual · Parallel-jaw gripper |
-| Release: code | Announced — project and paper promise FabricBench-specific artifacts |
+| Release: code | Announced — the official benchmark website still lists GitHub as coming soon [3](https://fabricbench.github.io/)  |
 | Release: weights | Not verified |
-| Release: data | Paper reports a 10,000-asset library; downloadable benchmark material not verified |
+| Release: data | The paper announces 10,000 assets; public benchmark downloads not verified [3](https://fabricbench.github.io/)  |
 | Release: license | Not verified |
 | Release: notes | Paper or official project reviewed. Code, weights and data are tracked independently. |
 
@@ -57,3 +57,4 @@ Benchmarks fabric manipulation with bidirectional cloth–rigid contact and scop
 
 1. [Original paper and evaluation settings](https://arxiv.org/html/2611.31577v1)
 2. [Official project with task and method examples](https://fabricbench.github.io/)
+3. [Current project release tracker and task evidence](https://fabricbench.github.io/)

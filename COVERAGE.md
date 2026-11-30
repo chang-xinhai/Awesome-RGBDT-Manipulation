@@ -1,6 +1,6 @@
 # Coverage and evidence boundary
 
-Review cutoff: 2026-11-30. 971 unique records; 98 benchmark records; 744 policy records; 99 models; 10 surveys; 50 supporting resources. Collection and category counts overlap. Models have representation/prediction interfaces, surveys have review scope, and neither adds to the executable-policy count.
+Review cutoff: 2026-12-01. 990 unique records; 98 benchmark records; 751 policy records; 111 models; 10 surveys; 56 supporting resources. Collection and category counts overlap. Models have representation/prediction interfaces, surveys have review scope, and neither adds to the executable-policy count.
 
 ## Search areas
 
@@ -9,15 +9,15 @@ Review cutoff: 2026-11-30. 971 unique records; 98 benchmark records; 744 policy 
 - Dexterous Manipulation: 21 records with this classification.
 - General Manipulation: 44 records with this classification.
 - Robustness and Evaluation: 39 records with this classification.
-- Supporting Tools and Data: 50 records with this classification.
-- Visuo-Tactile Policy Learning: 115 records with this classification.
+- Supporting Tools and Data: 56 records with this classification.
+- Visuo-Tactile Policy Learning: 116 records with this classification.
 - Tactile VLA and World-Action Models: 129 records with this classification.
-- RGB-D and 3D Policies: 249 records with this classification.
-- Tactile Representations and Pretraining: 53 records with this classification.
-- Geometry and Predictive Models: 60 records with this classification.
-- Visual Precision and Reinforcement Learning: 61 records with this classification.
-- Agent / RSI / ICL: 304 records with this classification.
-- Generalist Policy Foundations: 203 records with this classification.
+- RGB-D and 3D Policies: 256 records with this classification.
+- Tactile Representations and Pretraining: 54 records with this classification.
+- Geometry and Predictive Models: 72 records with this classification.
+- Visual Precision and Reinforcement Learning: 63 records with this classification.
+- Agent / RSI / ICL: 306 records with this classification.
+- Generalist Policy Foundations: 205 records with this classification.
 
 ## Benchmark-to-policy source audit
 

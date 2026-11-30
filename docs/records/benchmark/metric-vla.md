@@ -34,9 +34,9 @@ Pose-measured tests of metric language and spatial relations, with separate simu
 | Observations / modalities | RGB · Depth · Language · Proprioception · Point cloud |
 | Evaluation domain | Simulation · Real world |
 | Embodiment | Parallel-jaw gripper |
-| Release: code | Announced in paper or project; public implementation not verified |
-| Release: weights | Not verified |
-| Release: data | Paper-defined datasets; actual archives must be verified separately |
+| Release: code | Announced — official repository contains documentation and media, with implementation pending [3](https://github.com/colin-de/Metric-VLA#code-and-models)  |
+| Release: weights | Announced; public payload pending [3](https://github.com/colin-de/Metric-VLA#code-and-models)  |
+| Release: data | LIBERO-Pose/ROP are announced; benchmark payload pending [3](https://github.com/colin-de/Metric-VLA#code-and-models)  |
 | Release: license | Not verified |
 | Release: notes | Original paper and available author artifacts reviewed. Code, weights and data are tracked independently. |
 
@@ -58,3 +58,4 @@ Pose-measured tests of metric language and spatial relations, with separate simu
 
 1. [Author paper and scoped implementation/evaluation](https://arxiv.org/html/2611.37830v1) — Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record.
 2. [Author project page and demonstrations](https://colin-de.github.io/Metric-VLA/)
+3. [Official repository and pending release status](https://github.com/colin-de/Metric-VLA#code-and-models)

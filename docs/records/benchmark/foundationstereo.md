@@ -56,3 +56,5 @@ The paper’s approximately 1M synthetic pairs with dense reference disparity in
 3. [Author dataset announcement, samples and download locations](https://github.com/NVlabs/FoundationStereo#fsd-dataset)
 4. [Research license linked by FSD dataset section](https://github.com/NVlabs/FoundationStereo/blob/master/LICENSE)
 5. [Separately scoped commercial checkpoint recipe](https://huggingface.co/nvidia/c-foundationstereo-s/blob/main/README.md)
+6. [FoundationStereo supplies StereoVLM training references; its benchmark references are independent](https://arxiv.org/html/2611.27915v1)
+7. [FoundationStereo estimates input stereo geometry in PointAction physical tests](https://arxiv.org/html/2606.03943v1)

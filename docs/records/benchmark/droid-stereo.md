@@ -56,3 +56,5 @@ Raw release preserves both eyes from each one of the three ZED cameras in real m
 2. [Author source and artifact entry points](https://droid-dataset.github.io/)
 3. [Official raw stereo and RLDS file contract](https://droid-dataset.github.io/droid/the-droid-dataset)
 4. [RSS paper including data license](https://autolab.berkeley.edu/assets/publications/media/2024-RSS-DROID.pdf)
+5. [Independent reconstructed DROID-Sim scene artifact resource](https://huggingface.co/datasets/shutzang/DROID-Sim/tree/main)
+6. [Stereo3D-Bench use of DROID recordings for evaluation](https://xpeng-robotics.github.io/stereovlm/)

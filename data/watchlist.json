@@ -1,7 +1,92 @@
 {
   "purpose": "Official sources for future reviewed updates; no automatic publishing",
-  "reviewed": "2026-11-30",
+  "reviewed": "2026-12-01",
   "sources": [
+    {
+      "work": "dinbv-grasp",
+      "kind": "code",
+      "url": "https://github.com/XieZilongAI/DiNBV-Grasp"
+    },
+    {
+      "work": "artreveal",
+      "kind": "project",
+      "url": "https://learnsyslab.github.io/artreveal/"
+    },
+    {
+      "work": "artreveal",
+      "kind": "code",
+      "url": "https://github.com/learnsyslab/artreveal"
+    },
+    {
+      "work": "sage-3d",
+      "kind": "project",
+      "url": "https://sage3d-vla.github.io/"
+    },
+    {
+      "work": "sage-3d",
+      "kind": "code",
+      "url": "https://github.com/OpenHelix-Team/SAGE-3D"
+    },
+    {
+      "work": "support2sim",
+      "kind": "project",
+      "url": "https://support2sim.github.io/"
+    },
+    {
+      "work": "windex",
+      "kind": "project",
+      "url": "https://fruitrabbit.github.io/WinDEX/"
+    },
+    {
+      "work": "aurora-reconstruction",
+      "kind": "project",
+      "url": "https://aurorahand.github.io/"
+    },
+    {
+      "work": "track-articulate-act",
+      "kind": "project",
+      "url": "https://track-articulate-act.github.io/"
+    },
+    {
+      "work": "track-articulate-act",
+      "kind": "code",
+      "url": "https://github.com/brains-bots-n-behavior/track-articulate-act"
+    },
+    {
+      "work": "robosnap",
+      "kind": "project",
+      "url": "https://robosnap.github.io/"
+    },
+    {
+      "work": "robosnap",
+      "kind": "code",
+      "url": "https://github.com/robosnap/robosnap"
+    },
+    {
+      "work": "pointaction",
+      "kind": "project",
+      "url": "https://oriontmt.github.io/pointaction/"
+    },
+    {
+      "work": "stereovlm",
+      "kind": "project",
+      "url": "https://xpeng-robotics.github.io/stereovlm/"
+    },
+    {
+      "work": "facet-slam",
+      "kind": "code",
+      "url": "https://github.com/edward62740/Facet-SLAM"
+    },
+    {
+      "work": "neuralfeels",
+      "kind": "project",
+      "url": "https://suddhu.github.io/neural-feels/"
+    },
+    {
+      "work": "neuralfeels",
+      "kind": "code",
+      "url": "https://github.com/facebookresearch/neuralfeels"
+    },
     {
       "work": "cogact2",
       "kind": "project",

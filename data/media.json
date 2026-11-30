@@ -1,4 +1,367 @@
 {
+  "dinbv-grasp": {
+    "policy": {
+      "path": "/images/catalog/dinbv-grasp-policy.webp",
+      "original": "https://arxiv.org/html/2611.36201v1/figure2.png",
+      "page": "https://arxiv.org/html/2611.36201v1",
+      "credit": "Zilong Xie and coauthors",
+      "alt": "Semantic next-best-view exploration followed by distance-aware selection, grasp refinement and execution.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 1440,
+      "height": 776,
+      "sourceSha256": "efb049fd959be9f1123f80cf932480b48583c97d279cec407f83c5a8c2ba7414",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "gazesplat": {
+    "policy": {
+      "path": "/images/catalog/gazesplat-policy.webp",
+      "original": "https://arxiv.org/html/2611.36051v1/GazeSplat_overview.png",
+      "page": "https://arxiv.org/html/2611.36051v1",
+      "credit": "Changyu Liu and coauthors",
+      "alt": "Offline metric map construction with object masks and online gaze-language grounding driving mobile manipulation.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 1440,
+      "height": 783,
+      "sourceSha256": "90b9076ae190b8e143db6b45a38430dad483e0b3a0cc830a8fe066c92161218b",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "moma-mo": {
+    "policy": {
+      "path": "/images/catalog/moma-mo-policy.webp",
+      "original": "https://arxiv.org/html/2611.36101v1/sysover.png",
+      "page": "https://arxiv.org/html/2611.36101v1",
+      "credit": "Qijin Song and Weibang Bai",
+      "alt": "Depth-backed obstacle observations update memory and guide task planning, feasibility checking and physical execution.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 962,
+      "height": 419,
+      "sourceSha256": "515c70cdd614d1ffb7fe5deb0ef19c5f6e2ddf7dc45624a8b475df08ad9489aa",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "geart": {
+    "policy": {
+      "path": "/images/catalog/geart-policy.webp",
+      "original": "https://arxiv.org/html/2611.35352v1/figure/framework_GeArt.png",
+      "page": "https://arxiv.org/html/2611.35352v1",
+      "credit": "Haiyan Sun and coauthors",
+      "alt": "Two-state RGB-D Gaussian reconstruction, free-space motion evidence and global articulation selection.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 1440,
+      "height": 760,
+      "sourceSha256": "be72c14bb1eb80f43dd58ed1fd6f3392ab7b7ff91bc9249d880314868a5f2c98",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "artreveal": {
+    "policy": {
+      "path": "/images/catalog/artreveal-policy.webp",
+      "original": "https://arxiv.org/html/2611.36394v1/overview_img.png",
+      "page": "https://arxiv.org/html/2611.36394v1",
+      "credit": "Jim Yun-Jin Li and coauthors",
+      "alt": "Part-aware articulated asset generation and selective update conditioned on a close-up.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 934,
+      "height": 526,
+      "sourceSha256": "139332c08d8bdce0e5829cf34371cb3377d8dc0ccf6c993dfd541536a2aea3e1",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    },
+    "benchmark": {
+      "path": "/images/catalog/artreveal-benchmark.webp",
+      "original": "https://arxiv.org/html/2611.36394v1/teaser_img.png",
+      "page": "https://arxiv.org/html/2611.36394v1",
+      "credit": "Jim Yun-Jin Li and coauthors",
+      "alt": "Closed, partially opened and revised cupboard assets illustrating staged geometry revelation.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-01",
+      "width": 392,
+      "height": 338,
+      "sourceSha256": "a6cf4e8cabfb4bfb4dca0b5ea5ac09927789f60e194ab8651e02d56f36f41106",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "sage-3d": {
+    "policy": {
+      "path": "/images/catalog/sage-3d-policy.webp",
+      "original": "https://arxiv.org/html/2611.36815v1/framework.png",
+      "page": "https://arxiv.org/html/2611.36815v1",
+      "credit": "Pengxiang Ding and coauthors",
+      "alt": "RGB and estimated-depth encoders produce task-aligned reasoning tokens for a conditioned action head.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 898,
+      "height": 489,
+      "sourceSha256": "f53cae6185d26fc0bcc2e7e153040617a6208a3008b37de7d88405dba6356e0b",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "support2sim": {
+    "policy": {
+      "path": "/images/catalog/support2sim-policy.webp",
+      "original": "https://arxiv.org/html/2611.32727v1/architecture.png",
+      "page": "https://arxiv.org/html/2611.32727v1",
+      "credit": "Samarth Chopra and coauthors",
+      "alt": "Geometry and support inference followed by contact-guided placement search and physics refinement.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 840,
+      "height": 399,
+      "sourceSha256": "52d04d3d37848b5d6a3475901288ee70ceb4c68f6b1889a8ee46cd8190d7e919",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "toysrus": {
+    "policy": {
+      "path": "/images/catalog/toysrus-policy.webp",
+      "original": "https://arxiv.org/html/2611.33824v1/pipeline_v10.png",
+      "page": "https://arxiv.org/html/2611.33824v1",
+      "credit": "Di Wu and coauthors",
+      "alt": "Camera trajectory stitching followed by photometric reconstruction and hand-aware Gaussian surface fitting.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 1340,
+      "height": 480,
+      "sourceSha256": "fe9844e65665a1db39e713dd5b644dfc97b26a661b6f7a11dc7e40ac294ddc90",
+      "note": "Cropped author panel for legibility. Follow the figure source for full context. Original rights retained."
+    },
+    "benchmark": {
+      "path": "/images/catalog/toysrus-benchmark.webp",
+      "original": "https://arxiv.org/html/2611.33824v1/dataset_v4.png",
+      "page": "https://arxiv.org/html/2611.33824v1",
+      "credit": "Di Wu and coauthors",
+      "alt": "The ToysRUs color figurines captured for in-hand reconstruction.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-01",
+      "width": 1440,
+      "height": 477,
+      "sourceSha256": "637cd0e7bbac8ee09d0fc2656f1176a052eec501a11f475f50b7e8ab010d7808",
+      "note": "Cropped author panel for legibility. Follow the figure source for full context. Original rights retained."
+    }
+  },
+  "stream-affordance": {
+    "policy": {
+      "path": "/images/catalog/stream-affordance-policy.webp",
+      "original": "https://arxiv.org/html/2611.34067v1/fig_method_v30.png",
+      "page": "https://arxiv.org/html/2611.34067v1",
+      "credit": "Wenting Luan and coauthors",
+      "alt": "Evidence-aware waiting, frame choice and zoom-and-refine segmentation of observed 3D points.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 1440,
+      "height": 716,
+      "sourceSha256": "287d7596d8c8165a96a881a1ceb913316c126cd6618b2eb110951d6cf05cfe3e",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    },
+    "benchmark": {
+      "path": "/images/catalog/stream-affordance-benchmark.webp",
+      "original": "https://arxiv.org/html/2611.34067v1/fig_bench_merged_v3.png",
+      "page": "https://arxiv.org/html/2611.34067v1",
+      "credit": "Wenting Luan and coauthors",
+      "alt": "The StreamFun3D benchmark illustrates RGB-D clips with currently visible, historical, future and unobserved evidence.",
+      "kind": "task-overview",
+      "reviewed": "2026-12-01",
+      "width": 1440,
+      "height": 846,
+      "sourceSha256": "617a0430a8abe7f0308738cbaad4f9d9f005be63a174439cb3148809f6f3f627",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "bimanual-active-observation": {
+    "policy": {
+      "path": "/images/catalog/bimanual-active-observation-policy.webp",
+      "original": "https://arxiv.org/html/2611.30658v1/figures/fig5_workflow_montage.png",
+      "page": "https://arxiv.org/html/2611.30658v1",
+      "credit": "Zhilun Hu and coauthors",
+      "alt": "Physical servo stages show the observer arm restoring a common target-and-gripper view during approach.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-01",
+      "width": 1176,
+      "height": 564,
+      "sourceSha256": "de917c88ee6b2f9c0fa1beee5654f665713c128b55270ca46e72da123d3e93f1",
+      "note": "Cropped author panel for legibility. Follow the figure source for full context. Original rights retained."
+    }
+  },
+  "windex": {
+    "policy": {
+      "path": "/images/catalog/windex-policy.webp",
+      "original": "https://arxiv.org/html/2611.21143v1/pipeline_real_teleoperation.png",
+      "page": "https://arxiv.org/html/2611.21143v1",
+      "credit": "Hongyu Ma and coauthors",
+      "alt": "Real teleoperation pipeline from calibrated fisheye camera views through hand estimation and robot retargeting.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 1201,
+      "height": 675,
+      "sourceSha256": "3c7ecccc842394601efbdd13ad357e9acb1b747f8c25be0147e372032b1865ab",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "aurora-reconstruction": {
+    "policy": {
+      "path": "/images/catalog/aurora-reconstruction-policy.webp",
+      "original": "https://arxiv.org/html/2609.08493v1/Pipeline.png",
+      "page": "https://arxiv.org/html/2609.08493v1",
+      "credit": "Feiyu Zhao and coauthors",
+      "alt": "Active uncertainty-driven viewpoint selection, tactile in-hand execution, incremental point fusion and mesh extraction.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 1440,
+      "height": 720,
+      "sourceSha256": "94f3ef197d06d29606e09f5200382348b19f767f8f9a4a3fe50fa00d284ddcf0",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "track-articulate-act": {
+    "policy": {
+      "path": "/images/catalog/track-articulate-act-policy.webp",
+      "original": "https://arxiv.org/html/2609.19119v1/figures/method.jpg",
+      "page": "https://arxiv.org/html/2609.19119v1",
+      "credit": "Jiaming Zhang and Homanga Bharadhwaj",
+      "alt": "Monocular video cues estimate object articulation and drive a contact-based simulated hand replay.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 1440,
+      "height": 723,
+      "sourceSha256": "e1174605a8904483c7683ae353ab6d20ea96e6702c36e31fb821a70c8e22988b",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "robosnap": {
+    "policy": {
+      "path": "/images/catalog/robosnap-policy.webp",
+      "original": "https://arxiv.org/html/2607.06699v1/method.png",
+      "page": "https://arxiv.org/html/2607.06699v1",
+      "credit": "Shujie Zhang and coauthors",
+      "alt": "Layered reconstruction from one RGB view feeds trajectory replay, simulated policy evaluation and visual training data.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 990,
+      "height": 442,
+      "sourceSha256": "acf7827ad502e339db80bd8899816ad987a5318d648ee538f2875ede3135f312",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    },
+    "benchmark": {
+      "path": "/images/catalog/robosnap-benchmark.webp",
+      "original": "https://arxiv.org/html/2607.06699v1/replay.png",
+      "page": "https://arxiv.org/html/2607.06699v1",
+      "credit": "Shujie Zhang and coauthors",
+      "alt": "Three columns of the author’s real-trajectory replay example compare the original recording, RoLA and RoboSnap from top to bottom.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-01",
+      "width": 379,
+      "height": 268,
+      "sourceSha256": "f30b8a850a3953dea7d79f845698dcdb7434867da2245a933e44ad6b467e6b3c",
+      "note": "Tight crop of the lower replay case in author Figure 4 to show the scene and object motion at thumbnail size. See the original for the full timeline and labels. Original rights retained."
+    }
+  },
+  "pointaction": {
+    "policy": {
+      "path": "/images/catalog/pointaction-policy.webp",
+      "original": "https://arxiv.org/html/2606.03943v1/Teaser_Final.png",
+      "page": "https://arxiv.org/html/2606.03943v1",
+      "credit": "Mutian Tong and coauthors",
+      "alt": "Explicit RGB and 3D point predictions bridge video dynamics, embodiment-specific decoding and real manipulation.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 1440,
+      "height": 501,
+      "sourceSha256": "238a161347896a06edc5c4e6525f0b7d1c2561d71422d43000da8807426a4145",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "stereovlm": {
+    "policy": {
+      "path": "/images/catalog/stereovlm-policy.webp",
+      "original": "https://arxiv.org/html/2611.27915v1/method_pipeline.png",
+      "page": "https://arxiv.org/html/2611.27915v1",
+      "credit": "Chi Yan and coauthors",
+      "alt": "Binocular Transformer uses correspondence, disparity and task grounding supervision with calibrated inputs.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 1440,
+      "height": 496,
+      "sourceSha256": "3635d54680b6910014bccf912711960dd0f9ca0fc391470d586ba635e39f86e3",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    },
+    "benchmark": {
+      "path": "/images/catalog/stereovlm-benchmark.webp",
+      "original": "https://arxiv.org/html/2611.27915v1/stereo3d_bench_overview.png",
+      "page": "https://arxiv.org/html/2611.27915v1",
+      "credit": "Chi Yan and coauthors",
+      "alt": "Sources and hierarchy for eight binocular geometry and grounding tasks.",
+      "kind": "task-overview",
+      "reviewed": "2026-12-01",
+      "width": 660,
+      "height": 363,
+      "sourceSha256": "3748919047803fc164c82471f0361302d5ac0ed1cf146aad45258a61c61847dd",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "facet-slam": {
+    "policy": {
+      "path": "/images/catalog/facet-slam-policy.webp",
+      "original": "https://arxiv.org/html/2611.23935v1/fig/systemv2.png",
+      "page": "https://arxiv.org/html/2611.23935v1",
+      "credit": "Edward Beng Wai Tan and Siew-Kei Lam",
+      "alt": "Real RGB-D tracking, mesh rasterization and keyframe-based triangle map updates.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 1440,
+      "height": 632,
+      "sourceSha256": "17acd0481ef4a9837d9008fa981ec13f87d543f2982b6b267006f574e0fa6eaa",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "mgoe": {
+    "policy": {
+      "path": "/images/catalog/mgoe-policy.webp",
+      "original": "https://arxiv.org/html/2611.37560v1/architecture.png",
+      "page": "https://arxiv.org/html/2611.37560v1",
+      "credit": "Yuhang Zhang and Sören Schwertfeger",
+      "alt": "The mask-conditioned VGGT reconstruction adds foreground exclusion and uses geometric training labels from other views.",
+      "kind": "architecture",
+      "reviewed": "2026-12-01",
+      "width": 829,
+      "height": 350,
+      "sourceSha256": "b3d566de819a5af677f1d27a7cc770b51ac27279ab229cacf299a0dca2b6b9b6",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "neuralfeels": {
+    "policy": {
+      "path": "/images/catalog/neuralfeels-policy.webp",
+      "original": "https://suddhu.github.io/neural-feels/img/cover.jpg",
+      "page": "https://suddhu.github.io/neural-feels/",
+      "credit": "Sudharshan Suresh and coauthors",
+      "alt": "Physical vision-and-touch in-hand sensing and reconstructed object geometry.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-01",
+      "width": 1440,
+      "height": 552,
+      "sourceSha256": "88fbe4ee694ba9711cdfbbd7c20f4e6a784dc72b74c200d81be65641d46321bf",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    },
+    "benchmark": {
+      "path": "/images/catalog/neuralfeels-benchmark.webp",
+      "original": "https://suddhu.github.io/neural-feels/video/dataset_zoom.mp4",
+      "page": "https://suddhu.github.io/neural-feels/#dataset",
+      "credit": "Sudharshan Suresh and coauthors",
+      "alt": "Author dataset examples from instrumented object rotation with RGB-D and tactile sensors.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-01",
+      "width": 1440,
+      "height": 810,
+      "sourceSha256": "c4a16fe39a1ba6303ba3b47ee24b44db933644d37f999d73f736ef58f8a86a4b",
+      "note": "Still extracted at 2 seconds from the author project’s FeelSight dataset video. Original rights retained."
+    }
+  },
   "pace": {
     "policy": {
       "path": "/images/catalog/pace-policy.webp",

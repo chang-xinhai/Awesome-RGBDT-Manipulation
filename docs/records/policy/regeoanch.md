@@ -46,3 +46,4 @@ Anchors geometry to the robot base and gripper to transfer an imitation policy f
 **Primary evidence**
 
 1. [Original paper and evaluation settings](https://arxiv.org/html/2611.32162v1)
+2. [Separate RGB-inferred geometry baseline for task-conditioned VLA](https://arxiv.org/html/2611.36815v1)

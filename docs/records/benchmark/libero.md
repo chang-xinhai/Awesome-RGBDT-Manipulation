@@ -188,3 +188,4 @@ Language-conditioned manipulation suites for controlled knowledge-transfer studi
 6. [Separate LIBERO-Pose extension](https://arxiv.org/html/2611.37830v1)
 7. [Separate LEAF benchmark based on LIBERO](https://arxiv.org/html/2611.36670v1)
 8. [Separate LIBERO-SelfTest diagnostic extension](https://arxiv.org/html/2611.35684v1)
+9. [SAGE-3D official LIBERO implementation and checkpoint entry](https://github.com/OpenHelix-Team/SAGE-3D#readme)

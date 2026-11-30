@@ -47,3 +47,5 @@ Creates articulated objects and robot hand assets from RGB-D interaction videos 
 **Primary evidence**
 
 1. [Original paper and evaluation settings](https://arxiv.org/html/2611.33403v1)
+2. [GeArt comparison point for two-state multi-view RGB-D articulation](https://arxiv.org/html/2611.35352v1)
+3. [ArtReveal comparison point for progressive RGB close-up updates](https://learnsyslab.github.io/artreveal/)
