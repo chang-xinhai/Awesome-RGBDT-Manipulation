@@ -1,23 +1,23 @@
 # Coverage and evidence boundary
 
-Review cutoff: 2026-11-28. 943 unique records; 94 benchmark records; 727 policy records; 96 models; 9 surveys; 45 supporting resources. Collection and category counts overlap. Models have representation/prediction interfaces, surveys have review scope, and neither adds to the executable-policy count.
+Review cutoff: 2026-11-30. 971 unique records; 98 benchmark records; 744 policy records; 99 models; 10 surveys; 50 supporting resources. Collection and category counts overlap. Models have representation/prediction interfaces, surveys have review scope, and neither adds to the executable-policy count.
 
 ## Search areas
 
-- Visuo-Tactile Benchmarks: 31 records with this classification.
-- Precision and Assembly: 34 records with this classification.
+- Visuo-Tactile Benchmarks: 32 records with this classification.
+- Precision and Assembly: 36 records with this classification.
 - Dexterous Manipulation: 21 records with this classification.
-- General Manipulation: 40 records with this classification.
-- Robustness and Evaluation: 35 records with this classification.
-- Supporting Tools and Data: 45 records with this classification.
-- Visuo-Tactile Policy Learning: 112 records with this classification.
-- Tactile VLA and World-Action Models: 128 records with this classification.
-- RGB-D and 3D Policies: 241 records with this classification.
+- General Manipulation: 44 records with this classification.
+- Robustness and Evaluation: 39 records with this classification.
+- Supporting Tools and Data: 50 records with this classification.
+- Visuo-Tactile Policy Learning: 115 records with this classification.
+- Tactile VLA and World-Action Models: 129 records with this classification.
+- RGB-D and 3D Policies: 249 records with this classification.
 - Tactile Representations and Pretraining: 53 records with this classification.
-- Geometry and Predictive Models: 57 records with this classification.
+- Geometry and Predictive Models: 60 records with this classification.
 - Visual Precision and Reinforcement Learning: 61 records with this classification.
-- Agent / RSI / ICL: 300 records with this classification.
-- Generalist Policy Foundations: 189 records with this classification.
+- Agent / RSI / ICL: 304 records with this classification.
+- Generalist Policy Foundations: 203 records with this classification.
 
 ## Benchmark-to-policy source audit
 
@@ -43,6 +43,9 @@ Paper baselines, leaderboard participants and adapter registries are distinct so
 | [RoboDojo-Mirror frozen-checkpoint comparison](https://arxiv.org/html/2611.33010v1) | paper-baselines | 5 / 5 |
 | [RoboInF instruction-fidelity comparisons](https://arxiv.org/html/2611.30555v1) | paper-baselines | 4 / 4 |
 | [AWAIT timing study methods](https://arxiv.org/html/2611.29558v1) | paper-baselines | 3 / 4 |
+| [LIBERO-Pose / ROP baseline variants](https://arxiv.org/html/2611.37830v1) | paper-baselines | 5 / 8 |
+| [Bi-TRACE bimanual occluded grasping baseline methods](https://arxiv.org/html/2611.37091v1) | paper-baselines | 3 / 6 |
+| [LEAF selected learned-policy retry baselines](https://arxiv.org/html/2611.36670v1) | paper-baselines | 1 / 4 |
 
 ## Survey citation trails
 

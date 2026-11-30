@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-28",
+  "reviewed": "2026-11-30",
   "sources": [
     {
       "id": "robotwin2-paper",
@@ -1412,6 +1412,117 @@
         {
           "name": "Q0-Preview",
           "workId": "q0-preview"
+        }
+      ]
+    },
+    {
+      "id": "metric-vla-paper-baselines",
+      "benchmarkId": "metric-vla",
+      "label": "LIBERO-Pose / ROP baseline variants",
+      "url": "https://arxiv.org/html/2611.37830v1",
+      "kind": "paper-baselines",
+      "scope": "RGB and depth policy comparisons use separate observation interfaces. LIBERO-Pose and ROP tests retain their own protocols and trained baselines.",
+      "entries": [
+        {
+          "name": "Metric-VLA",
+          "workId": "metric-vla",
+          "note": "Measured scene depth and tracked pose provide feedback."
+        },
+        {
+          "name": "π0.5",
+          "note": "Canonical RGB baseline if indexed independently."
+        },
+        {
+          "name": "OpenVLA-OFT",
+          "note": "Simulation comparison; standard RGB baseline interface."
+        },
+        {
+          "name": "Fast-WAM",
+          "workId": "fast-wam",
+          "note": "RGB baseline."
+        },
+        {
+          "name": "Cosmos Policy",
+          "workId": "cosmospolicy",
+          "note": "RGB baseline."
+        },
+        {
+          "name": "PointACT",
+          "note": "Authors evaluate external metric depth alongside RGB."
+        },
+        {
+          "name": "SpatialVLA",
+          "workId": "spatialvla",
+          "note": "Authors’ RGB-D variant. See canonical entry for the original observation interface."
+        },
+        {
+          "name": "GeoVLA",
+          "workId": "geovla",
+          "note": "RGB-D baseline."
+        }
+      ]
+    },
+    {
+      "id": "bi-trace-paper-baselines",
+      "benchmarkId": "bi-trace",
+      "label": "Bi-TRACE bimanual occluded grasping baseline methods",
+      "url": "https://arxiv.org/html/2611.37091v1",
+      "kind": "paper-baselines",
+      "scope": "Six independent paper baselines, with modality and execution variants defined in Table II. These are not official RoboTwin leaderboard runs.",
+      "entries": [
+        {
+          "name": "ACT",
+          "workId": "act",
+          "note": "Image-based policy."
+        },
+        {
+          "name": "Diffusion Policy",
+          "workId": "dp",
+          "note": "Image-based policy."
+        },
+        {
+          "name": "PerAct2",
+          "note": "3D scene input; distinct from original PerAct."
+        },
+        {
+          "name": "3DP",
+          "workId": "dp3",
+          "note": "3D scene input; follow author configuration."
+        },
+        {
+          "name": "PPI",
+          "note": "Object-motion representation variant."
+        },
+        {
+          "name": "π0.5",
+          "note": "Pretrained VLA baseline."
+        }
+      ]
+    },
+    {
+      "id": "leaf-bench-paper-baselines",
+      "benchmarkId": "leaf-bench",
+      "label": "LEAF selected learned-policy retry baselines",
+      "url": "https://arxiv.org/html/2611.36670v1",
+      "kind": "paper-baselines",
+      "scope": "Learned policy rows fine-tune on successful replay and test held-out instances. Direct agent-as-policy tool runs use a larger, separately scoped set.",
+      "entries": [
+        {
+          "name": "π0.5",
+          "note": "Fine-tuned on LEAF replay; selected learned-policy test instances."
+        },
+        {
+          "name": "DM0.5-MEM",
+          "note": "Paper baseline; restricted learned-policy test scope."
+        },
+        {
+          "name": "FastWAM",
+          "workId": "fast-wam",
+          "note": "Learned-policy fine-tuning and separately scoped held-out testing."
+        },
+        {
+          "name": "OpenWAM-α",
+          "note": "Paper baseline; restricted learned-policy test scope."
         }
       ]
     }

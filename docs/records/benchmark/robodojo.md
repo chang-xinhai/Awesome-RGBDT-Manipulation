@@ -106,3 +106,5 @@ Unified simulation/physical benchmark with five capability dimensions and common
 11. [Official November 14 Agent Track protocol](https://robodojo-benchmark.com/leaderboard/protocol?lang=en)
 12. [Official feed and Agent track inventory — 18 November 2026](https://robodojo-benchmark.com/data/leaderboard.generated.json) — The generated feed contains 74 simulation and 14 physical rows. Matching visible sources in the site application identifies 14 rows of type Agent / Agent + VLA / Agent + WAM. The board labels legacy deviations individually.
 13. [Extension uses RoboDojo scene and checkpoint interfaces; matched mirror controls have their own record](https://github.com/iPPLab/robodojo-mirror#readme)
+14. [RoboElo cross-benchmark meta-analysis includes RoboDojo](https://arxiv.org/html/2611.37509v1)
+15. [Independent LEAP fixed-protocol RoboDojo trial](https://arxiv.org/html/2611.36564v1) — 420 benchmark episodes are paper evaluation and not an official live leaderboard entry.

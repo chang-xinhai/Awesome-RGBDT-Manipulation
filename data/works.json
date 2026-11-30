@@ -1,5 +1,2477 @@
 [
   {
+    "id": "cogact2",
+    "name": "CogACT2",
+    "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "generalist-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Pretrains a compact action transformer with camera-space robot demonstrations and geometrically synthesized motion supervision.",
+    "institution": "Microsoft Research Asia; Peking University; Tsinghua University; Eastern Institute of Technology, Ningbo",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Bimanual",
+      "Parallel-jaw gripper",
+      "Dexterous hand"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37948",
+      "project": "https://microsoft.github.io/CogACT2/",
+      "code": "https://github.com/microsoft/cogact2",
+      "weights": "https://huggingface.co/collections/microsoft/cogact2"
+    },
+    "release": {
+      "code": "Available — core inference/evaluation and benchmark adapters; fine-tuning code pending",
+      "weights": "Available — benchmark-finetuned checkpoints; base pretrained model pending",
+      "data": "ImageAct code/data pending; existing training-source corpora described in paper",
+      "license": "See author LICENCE.txt and component terms",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.37948v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      },
+      {
+        "url": "https://microsoft.github.io/CogACT2/",
+        "label": "Author project page and demonstrations",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/microsoft/cogact2",
+        "label": "Public author implementation",
+        "fields": [
+          "links.code",
+          "release.code"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/collections/microsoft/cogact2",
+        "label": "Author checkpoint files and license",
+        "fields": [
+          "links.weights",
+          "release.weights"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "ImageAct geometry supplies training targets. Camera-space command encoding does not imply measured depth at runtime."
+    ],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "Pretrained VLM + flow-matching action transformer",
+      "baseModel": "Qwen3.5-2B-based vision-language backbone",
+      "modelSize": "2.4B total",
+      "inputs": "Current external and wrist RGB, one historical external frame, language, robot state and camera field of view.",
+      "outputs": "Action chunks in a standardized camera-space end-effector representation, with gripper or articulated-hand commands for the target embodiment.",
+      "trainingMethod": "Unify heterogeneous demonstrations through camera-robot calibration. ImageAct uses image scene geometry to construct auxiliary action targets during pretraining, distinct from the camera stream at execution.",
+      "trainingData": "Robot demonstrations from curated open-source datasets, image-derived ImageAct targets and human demonstrations, sampled at a 15:3:1 pretraining ratio.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "93 ms median inference per action chunk on RTX 5090 with optimizations; this is not a servo rate.",
+      "evaluation": "Closed-loop simulation and three real robot configurations including bimanual and dexterous-hand evaluation."
+    }
+  },
+  {
+    "id": "compass-field",
+    "name": "COMPASS",
+    "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "agent-rsi-icl",
+      "generalist-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Compiles VLM task reasoning into stateful geometric fields that screen and steer chunks from a frozen bimanual policy.",
+    "institution": "Shanghai Jiao Tong University; Xiaomi Robotics",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [
+      "Bimanual",
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37941",
+      "project": "https://compass-field.github.io/"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.37941v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      },
+      {
+        "url": "https://compass-field.github.io/",
+        "label": "Author project page and demonstrations",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "The physical setups use D405 cameras in RGB mode or fisheye RGB. Geometric constraints and camera calibration do not establish live measured depth."
+    ],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "Compiled task fields with reactive VLA actions",
+      "baseModel": "Frozen pretrained visuomotor policy; VLM invoked at compilation",
+      "modelSize": "Not reported",
+      "inputs": "Initial scene RGB and instructions at compilation. Depth Anything 3 estimates geometry from RGB before execution; subsequent live RGB and robot state support chunk screening and phase checks.",
+      "outputs": "Keeps, corrects or rejects action chunks with geometric costs and near-target handoff to the pretrained policy.",
+      "trainingMethod": "Runtime field compilation from instructions and scene observations; comparison freezes the underlying learned visuomotor policy.",
+      "trainingData": "Task-specific physical demonstrations are used to prepare the base policy as described by the paper. No VLM query occurs in the control loop.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Four physical bimanual tasks: box packing, earphone packing, fruit counting and puzzle assembly."
+    }
+  },
+  {
+    "id": "parvulus",
+    "name": "Parvulus",
+    "title": "Parvulus: A 10M-Scale World Action Model for Robot Manipulation",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "generalist-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "A compact world-action learner uses detached geometry and dynamics decoders during training and generates actions from a small policy at inference.",
+    "institution": "Huawei Technologies Canada",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language"
+    ],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37870",
+      "project": "https://aasivas.github.io/Parvulus/",
+      "code": "https://github.com/aasivas/Parvulus",
+      "weights": "https://huggingface.co/aasivas/Parvulus"
+    },
+    "release": {
+      "code": "Available — training, evaluation and inference code",
+      "weights": "Available — inference and auxiliary safetensors in the author repository",
+      "data": "Upstream LIBERO corpus",
+      "license": "See author repository LICENSE",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.37870v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      },
+      {
+        "url": "https://aasivas.github.io/Parvulus/",
+        "label": "Author project page and demonstrations",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/aasivas/Parvulus",
+        "label": "Public author implementation",
+        "fields": [
+          "links.code",
+          "release.code"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/aasivas/Parvulus",
+        "label": "Author checkpoint files and license",
+        "fields": [
+          "links.weights",
+          "release.weights"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "The predicted geometry is used for auxiliary supervision, so the record does not claim direct sensor depth or tactile feedback."
+    ],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "Auxiliary world modeling + flow-matched chunks",
+      "baseModel": "Dual-view image encoder, T5-small language embeddings and action chunk transformer",
+      "modelSize": "9.9M inference parameters",
+      "inputs": "External and wrist RGB and task language in LIBERO.",
+      "outputs": "Action chunks from a 9.9M parameter inference path.",
+      "trainingMethod": "Train from scratch with action supervision and auxiliary depth, contact and scene-change prediction. The image-like auxiliary decoders detach at deployment.",
+      "trainingData": "LIBERO demonstration corpus. No physical robot trials reported.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Sub-10 ms optimized chunk-inference latency under the paper setup; simulated controller timing is separate.",
+      "evaluation": "LIBERO suites; paper reports 90.88% across its 6,000 multi-seed trials. Optimized latency is a separate model-runtime measurement."
+    },
+    "relatedIds": [
+      "libero"
+    ]
+  },
+  {
+    "id": "metric-vla",
+    "name": "Metric-VLA",
+    "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "policy",
+      "benchmark"
+    ],
+    "categories": [
+      "rgbd-3d",
+      "generalist-foundation",
+      "precision-assembly",
+      "general-manipulation"
+    ],
+    "resourceType": "policy",
+    "summary": "Uses measured scene depth and object pose feedback to convert metric instructions into closed-loop manipulation actions.",
+    "institution": "Technical University of Munich; Munich Center for Machine Learning and collaborators",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Depth",
+      "Language",
+      "Proprioception",
+      "Point cloud"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37830",
+      "project": "https://colin-de.github.io/Metric-VLA/"
+    },
+    "release": {
+      "code": "Announced in paper or project; public implementation not verified",
+      "weights": "Not verified",
+      "data": "Paper-defined datasets; actual archives must be verified separately",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.37830v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      },
+      {
+        "url": "https://colin-de.github.io/Metric-VLA/",
+        "label": "Author project page and demonstrations",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Measured external depth is a verified input to the Metric-VLA stack. The pose benchmark also evaluates RGB-only baselines."
+    ],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "Object-centric feedback VLA",
+      "baseModel": "Goal reasoner, CAD-free object tracker and pose-conditioned action expert",
+      "modelSize": "Not reported",
+      "inputs": "Calibrated external RGB-D, wrist RGB, task language, robot state, current object pose and remaining SE(3) goal residual.",
+      "outputs": "Chunked robot actions conditioned on explicit pose and residual tokens; downstream visual tracks and gripper kinematics update the tokens after execution.",
+      "trainingMethod": "Mixed task imitation learning with pose tokens; separate offline annotation and action training procedures.",
+      "trainingData": "LIBERO-Pose synthetic expert trajectories and ROP real demonstrations, with physical training and robot test sets described separately.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "LIBERO-Pose in simulation and ROP on Franka Research 3, including metric translations, absolute poses and relations."
+    },
+    "benchmark": {
+      "simulator": "LIBERO / MuJoCo for LIBERO-Pose; ROP physical track",
+      "simulatorVersion": "Not reported",
+      "taskCount": "540 LIBERO-Pose test tasks; 121 ROP physical test cases. Counts for demonstrations remain separate.",
+      "tasks": [
+        "Metric translation",
+        "Absolute object rotation",
+        "Joint translation and rotation",
+        "Relative spatial relation",
+        "Relative alignment",
+        "Functional orientation",
+        "Composed relations"
+      ],
+      "taskListScope": "Representative task families, not the individual case list.",
+      "capabilities": [
+        "Metric language grounding",
+        "3D pose-based evaluation",
+        "Closed-loop correction"
+      ],
+      "metrics": "Achieved pose success under spatial and rotational error criteria appropriate to each task family.",
+      "robots": "Franka Emika Panda in sim; Franka Research 3 in ROP.",
+      "sensors": "External calibrated RGB-D and wrist RGB. ROP uses RealSense D455 and D405 RGB respectively.",
+      "dataCollection": "LIBERO-Pose scripted/simulator trajectories and physical pose-servo rollouts from scanned household objects.",
+      "data": "Paper reports about 15,000 sim demonstrations and 2,288 recorded physical demonstrations.",
+      "protocol": "Evaluate simulated and physical tracks separately, with pose thresholds independent of the baseline control mechanism.",
+      "baselines": "π0.5, PointACT, SpatialVLA, GeoVLA, and open-loop planning controls; detailed baseline scope in the paper."
+    },
+    "relatedIds": [
+      "libero",
+      "spatialvla",
+      "geovla"
+    ],
+    "benchmarkSummary": "Pose-measured tests of metric language and spatial relations, with separate simulation and physical protocols.",
+    "benchmarkName": "LIBERO-Pose / ROP"
+  },
+  {
+    "id": "robohome",
+    "name": "RoboHome",
+    "title": "RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "supporting-resources"
+    ],
+    "resourceType": "simulator",
+    "summary": "Generates traversable, interactive whole-home scenes and verified expert trajectories for cross-room loco-manipulation.",
+    "institution": "RoboParty Lab",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [
+      "Humanoid",
+      "Mobile manipulator",
+      "Bimanual"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37700"
+    },
+    "release": {
+      "code": "Author repo announced; public implementation not verified",
+      "weights": "Not verified",
+      "data": "Full scene and trajectory archive awaiting author release",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.37700v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      }
+    ],
+    "caveats": [
+      "Ground-truth simulation state used by the data generation program is separate from test-time learned policy observations."
+    ],
+    "verified": "2026-11-30",
+    "benchmark": {
+      "simulator": "MuJoCo for trajectory simulation; Isaac Sim for reported playback renderings.",
+      "simulatorVersion": "Not reported",
+      "taskCount": "6 long-horizon task families; 20K+ interactive scenes and 60K+ trajectories are separate corpus counts.",
+      "tasks": [
+        "Fruit in basket",
+        "Box carrying",
+        "Trash disposal",
+        "Fridge placement",
+        "Switch pressing",
+        "Drawer storage"
+      ],
+      "taskListScope": "Complete six-task list for the reported Unitree G1 quantitative study.",
+      "capabilities": [
+        "Cross-room locomotion and manipulation",
+        "Articulated furniture",
+        "Automated expert demonstration generation"
+      ],
+      "metrics": "Generated-trajectory acceptance and held-out closed-loop task success reported separately.",
+      "robots": "Unitree G1, RoboParty RP1 and wheeled dual-arm Luna for data generation; quantitative policies use G1.",
+      "sensors": "Simulator observations and motion targets; detailed observation channels vary by baseline.",
+      "dataCollection": "Authoring agent produces executable expert programs guided by generated video motion references and simulation state. Rollback, deterministic replay and task judging validate trajectories.",
+      "data": "Author paper describes 20K+ scenes and over 60K verified synthetic trajectories across three embodiments.",
+      "protocol": "Benchmarked ACT, π0.5 and GR00T N1.7 trained on 50 saved successes per task, then evaluated on 20 held-out-seed trials per task.",
+      "baselines": "ACT, π0.5, GR00T N1.7"
+    }
+  },
+  {
+    "id": "m-wam",
+    "name": "M-WAM",
+    "title": "M-WAM: Motion-Centric World Action Model",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "rgbd-3d",
+      "generalist-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Learns with dense pixel-aligned 3D motion supervision and emits action chunks without running its future-motion decoder at test time.",
+    "institution": "Shanghai Jiao Tong University; National University of Singapore; A*STAR; Shanghai Innovation Institute",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Depth",
+      "Language",
+      "Proprioception",
+      "Point cloud"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Bimanual",
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37674",
+      "project": "https://whuzhaodingyi.github.io/M-WAM/"
+    },
+    "release": {
+      "code": "Announced — paper promises code",
+      "weights": "Not verified",
+      "data": "Announced — paper promises data",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.37674v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      },
+      {
+        "url": "https://whuzhaodingyi.github.io/M-WAM/",
+        "label": "Author project page and demonstrations",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "The reported method consumes depth-derived XYZ conditions. Future 3D motion is a training objective, not a deployment sensor or mandatory generated input."
+    ],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "Sparse-deployment motion-centric world-action model",
+      "baseModel": "PixelDiT motion branch and ActionDiT",
+      "modelSize": "Not reported",
+      "inputs": "Current RGB, depth-derived XYZ and RGB-derived segmentation, language and robot state. Simulator geometry sources used for supervision are scoped separately.",
+      "outputs": "Flow-matched action chunk. The separate pixel-aligned 3D motion branch can be enabled for diagnostic prediction.",
+      "trainingMethod": "Jointly train action generation and source-view dense 3D motions from scene geometry; one-way conditioning decouples action inference from future-motion generation.",
+      "trainingData": "RoboTwin 2.0, LIBERO and physical ARX5 demonstrations. Simulator exporter stores per-frame depth and rigid entity poses for on-demand targets.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "RoboTwin 2.0, LIBERO, LIBERO-Plus, and 20 real ARX5 trials per task on block insertion, cube stacking and drawer loading."
+    },
+    "relatedIds": [
+      "robotwin2",
+      "fast-wam"
+    ]
+  },
+  {
+    "id": "roboelo",
+    "name": "RoboElo",
+    "title": "How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "agent-rsi-icl",
+      "generalist-foundation"
+    ],
+    "resourceType": "survey",
+    "summary": "Fits a shared, task-difficulty-aware capability scale to VLA, world-action model and agent results across four manipulation benchmarks.",
+    "institution": "National University of Singapore and collaborators",
+    "venue": "Preprint",
+    "modalities": [],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37509",
+      "project": "https://lalayang123456-ctrl.github.io/roboelo-web/"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.37509v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "survey",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      },
+      {
+        "url": "https://lalayang123456-ctrl.github.io/roboelo-web/",
+        "label": "Author project page and demonstrations",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [],
+    "verified": "2026-11-30",
+    "survey": {
+      "scope": "Meta-analysis of 44 policies on LIBERO, SimplerEnv, RoboTwin 2.0 and RoboDojo from December 2022 through October 2026.",
+      "taxonomy": "Benchmark and policy families organized by skill/difficulty and policy class: VLA, WAM and LLM agent.",
+      "adaptationRegimes": "Public leaderboard results, published outcomes and new benchmark-protocol runs are combined with separate source accounting.",
+      "contextSources": "Benchmark task-level results and partial-progress scoring where available.",
+      "evaluationAxes": "Latent policy capability, task difficulty and benchmark discrimination; held-out-benchmark prediction errors.",
+      "corpus": "212 test cases and 395,092 trials across four benchmarks; neither number is a newly authored task suite.",
+      "reviewMethod": "Item-response / Elo-style modeling across observed policy–task pairs, with random-cell and whole-benchmark holdouts.",
+      "coverageLimits": "Simulation benchmark evidence and available trial coverage bound the comparison. Cross-benchmark capability estimates are model-derived, rather than fresh leaderboard results."
+    },
+    "relatedIds": [
+      "libero",
+      "robotwin2",
+      "robodojo"
+    ]
+  },
+  {
+    "id": "cmc-wam",
+    "name": "CMC-WAM",
+    "title": "CMC-WAM: Causal Mechanism Coupling for World Action Models",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "generalist-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Separates shared and role-specific features for future-world modeling and action generation, with asymmetric conditioning between the two.",
+    "institution": "Institute of Software, Chinese Academy of Sciences, and collaborators",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Bimanual",
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37450"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.37450v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      }
+    ],
+    "caveats": [],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "Causally coupled world-action model",
+      "baseModel": "Cosmos-Predict2.5 WAM",
+      "modelSize": "Not reported",
+      "inputs": "Visual history, task instruction and robot state.",
+      "outputs": "Chunked actions and future visual latent predictions through separate, asymmetrically connected branches.",
+      "trainingMethod": "Adds shared and private representations, then resolves conditioning direction with a causal information constraint.",
+      "trainingData": "Benchmark-specific RoboCasa and LIBERO training and separate real dual-arm demonstrations.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "24 RoboCasa tasks, four LIBERO suites and three physical dual-arm tasks."
+    },
+    "relatedIds": [
+      "cosmospolicy",
+      "libero"
+    ]
+  },
+  {
+    "id": "codex-bimanual",
+    "name": "CoDex",
+    "title": "CoDex: Coordinated Decentralized Diffusion Policies with Semantic-Kinematic Affordances for Bimanual Manipulation",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "generalist-foundation",
+      "rgbd-3d"
+    ],
+    "resourceType": "policy",
+    "summary": "Coordinates two decentralized arm diffusion policies with compact messages, learned image-based affordance and 3D execution traces.",
+    "institution": "University of Waterloo",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [
+      "Bimanual",
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37396",
+      "project": "https://ningzesun.github.io/codex/"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.37396v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      },
+      {
+        "url": "https://ningzesun.github.io/codex/",
+        "label": "Author project page and demonstrations",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "The learned geometric trace does not add live depth to each arm’s RGB observations."
+    ],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "Decentralized bimanual diffusion policy",
+      "baseModel": "Two per-arm diffusion policies, shared coordination through messages",
+      "modelSize": "Not reported",
+      "inputs": "Shared top RGB image, per-arm wrist RGB and joint/gripper state, language instruction and compact partner messages.",
+      "outputs": "Per-arm action chunks with learned affordance and phase-based 3D trace features.",
+      "trainingMethod": "Centralized training with decentralized execution; simulated geometric trace and affordance supervision.",
+      "trainingData": "Selected RoboTwin 2.0 bimanual task demonstrations.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Selected RoboTwin 2.0 tasks and sensor-noise/motion-delay perturbations."
+    },
+    "relatedIds": [
+      "robotwin2"
+    ]
+  },
+  {
+    "id": "tactile-jamming-prevention",
+    "name": "Tactile Jamming Prevention",
+    "title": "Tactile-Based Jamming-Preventive Precision Peg-in-Hole Assembly",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "tactile-il"
+    ],
+    "resourceType": "policy",
+    "summary": "Uses bilateral fingertip contact patterns as corrective control coordinates during sub-millimeter peg insertion.",
+    "institution": "Tsinghua University",
+    "venue": "Preprint",
+    "modalities": [
+      "Tactile",
+      "Proprioception"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37232"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.37232v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      }
+    ],
+    "caveats": [
+      "No camera input is claimed for the feedback controller. Stage-specific PPO baselines are separate."
+    ],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "Contact-regulating insertion controller",
+      "baseModel": "Bilateral force–position tactile cues",
+      "modelSize": "Not reported",
+      "inputs": "Bilateral in-hand tactile fields and commanded insertion movement. Physical tactile cues capture lateral contact deviation and moment tendency.",
+      "outputs": "Online lateral position/orientation corrections during maintained axial advancement.",
+      "trainingMethod": "Control design maps directional cues and their action response to correction magnitude. Compared with stage-specific PPO policies.",
+      "trainingData": "No learned demonstration-based controller reported for the main method.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Physical peg-in-hole trials across shapes, sizes and sub-millimeter clearances, with cue and end-to-end ablations."
+    }
+  },
+  {
+    "id": "right-history-dexterous",
+    "name": "Imagination Needs the Right History",
+    "title": "Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "supporting-resources"
+    ],
+    "resourceType": "evaluation-tool",
+    "summary": "Compares world-action and vision-language-action models using glove-teleoperated dexterous demonstrations, matched history, action latency and chunk continuity.",
+    "institution": "Xi’an Jiaotong University",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Proprioception"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [
+      "Dexterous hand",
+      "Bimanual"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37173"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.37173v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      }
+    ],
+    "caveats": [
+      "A physical demonstration stream does not make the reported offline policy comparison closed-loop deployment. Gloves used for teleoperation do not establish tactile input to the policies."
+    ],
+    "verified": "2026-11-30",
+    "benchmark": {
+      "simulator": "Offline playback of physical robot demonstrations",
+      "simulatorVersion": "Not reported",
+      "taskCount": "1 nine-stage bimanual routine; 2,932 demonstrations, including 147 held-out episodes.",
+      "tasks": [
+        "Nine-stage bimanual drink preparation routine"
+      ],
+      "taskListScope": "Single routine evaluated offline; stages belong to the same task family.",
+      "capabilities": [
+        "Long-horizon bimanual dexterity",
+        "Dense versus sparse camera history",
+        "Latency-aware action accuracy",
+        "Chunk-boundary continuity"
+      ],
+      "metrics": "Held-out action position error, executed-latency-adjusted error and command discontinuity at chunk boundaries.",
+      "robots": "Two 7-DoF arms and two 20-DoF hands.",
+      "sensors": "Robot camera video and robot state; teleoperator wearables control hands during collection.",
+      "dataCollection": "Physical glove teleoperation directly records robot trajectories without hand-action retargeting.",
+      "data": "2,932 recorded demonstrations, with 147 held-out episodes used for the reported offline analysis.",
+      "protocol": "Train matched-action-space flow-matching VLA and video-diffusion WAM. Test offline across history, execution timing and replanning; paper proposes a separate paired live protocol.",
+      "baselines": "Flow-matching VLA, video diffusion WAM and matched controls"
+    }
+  },
+  {
+    "id": "bi-trace",
+    "name": "Bi-TRACE",
+    "title": "Benchmarking Bimanual Occluded Grasping through State-Grounded Progress and Interaction Precision",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "general-manipulation",
+      "precision-assembly",
+      "robustness-evaluation"
+    ],
+    "resourceType": "benchmark",
+    "summary": "Diagnoses whether bimanual policies create access, assign arm roles and execute precise contact interactions during occluded grasps.",
+    "institution": "Not verified",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Depth",
+      "Point cloud",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [
+      "Bimanual",
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37091"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.37091v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      }
+    ],
+    "caveats": [
+      "Depth and point-cloud observations apply to specified baselines, not to all six policies."
+    ],
+    "verified": "2026-11-30",
+    "benchmark": {
+      "simulator": "Simulator used with its native motion planning and joint controllers.",
+      "simulatorVersion": "Not reported",
+      "taskCount": "4 held-in and 4 held-out occluded-grasp tasks.",
+      "tasks": [
+        "EdgeHang",
+        "PressTilt",
+        "WallLever"
+      ],
+      "taskListScope": "Grasp-enabling mechanism families spanning the eight task cases.",
+      "capabilities": [
+        "Extrinsic dexterity",
+        "Adaptive arm role allocation",
+        "Physical-stage diagnostics",
+        "Interaction-relative grasp precision"
+      ],
+      "metrics": "Full completion, phase/condition success, role assignment and functional-keypoint precision around critical events.",
+      "robots": "Two-arm grasp platform with separate assisting and grasping arms.",
+      "sensors": "Observation variants include RGB, depth/3D and state. Ground-truth simulator state is also used specifically by the diagnostic metrics.",
+      "dataCollection": "Adaptive expert roles are chosen by scene layout and task mechanism. Waypoint rollouts calibrate reference thresholds and produce state-aligned phase labels.",
+      "data": "Held-in expert observations and annotated trajectories, plus held-out task layouts for evaluation.",
+      "protocol": "Freeze six trained policies, test completion and physically grounded progress on common layout seeds, then evaluate individual key interactions under stage-dependent resets and tolerances.",
+      "baselines": "ACT, Diffusion Policy, PerAct2, 3DP, PPI and π0.5"
+    }
+  },
+  {
+    "id": "touchatlas",
+    "name": "TouchAtlas",
+    "title": "TouchAtlas: World-Registered Tactile Maps with a Wearable Glove",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "supporting-resources",
+      "tactile-benchmarks"
+    ],
+    "resourceType": "evaluation-tool",
+    "summary": "Registers measured glove pressure in a world-coordinate contact map and uses touch to stabilize hand tracking through intermittent visual coverage.",
+    "institution": "University of British Columbia; Texavie",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Depth",
+      "Tactile",
+      "IMU"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37083"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.37083v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      }
+    ],
+    "caveats": [
+      "Indexed as instrumentation and evaluation for manipulation data, with human hand trials. It supplies no executable robot policy."
+    ],
+    "verified": "2026-11-30",
+    "benchmark": {
+      "simulator": "Physical human glove and tracking rig",
+      "simulatorVersion": "Not reported",
+      "taskCount": "3 mapping surfaces illustrated. Separate distortion, withheld-vision and physical-occlusion studies.",
+      "tasks": [
+        "Desk",
+        "Chair",
+        "Tag board"
+      ],
+      "taskListScope": "Three example surfaces from the mapping experiments, not a robot task count.",
+      "capabilities": [
+        "Tactile contact localization",
+        "World-frame pressure maps",
+        "Hand tracking through occlusion"
+      ],
+      "metrics": "Contact-to-target or scan distance and 3D hand position error under reported visibility conditions.",
+      "robots": "Wearable human hand instrumentation rather than a robot embodiment.",
+      "sensors": "Measured glove pressure and inertial orientation with intermittent egocentric RGB-D and reference tracking.",
+      "dataCollection": "Instrumented participants press and move their hands on known surfaces; reference targets, scans and tracking support registration assessment.",
+      "data": "Human laboratory contact sequences and pressure/location traces reported by the paper.",
+      "protocol": "Compare visual–inertial baselines, touch-deprived ablations and occlusion stress tests.",
+      "baselines": "Visual-inertial filter and smoother; HaWoR where applicable."
+    }
+  },
+  {
+    "id": "robomite",
+    "name": "RoboMite",
+    "title": "RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "general-manipulation",
+      "robustness-evaluation"
+    ],
+    "resourceType": "benchmark",
+    "summary": "Tests whether embodied agents can use accumulated experience to solve related physical tasks revealed across multiple turns.",
+    "institution": "Tsinghua University; Tencent Robotics X",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [
+      "Mobile manipulator",
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37041"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.37041v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      }
+    ],
+    "caveats": [],
+    "verified": "2026-11-30",
+    "benchmark": {
+      "simulator": "RoboCasa365 / MuJoCo",
+      "simulatorVersion": "Not reported",
+      "taskCount": "17 multi-turn task suites.",
+      "tasks": [
+        "Interaction-history dependency",
+        "Incidental-information dependency",
+        "Evidence-based reasoning dependency",
+        "Underlying-pattern induction"
+      ],
+      "taskListScope": "Dependency types; each suite contains a separate authored sequence of tasks.",
+      "capabilities": [
+        "Cross-task episodic memory",
+        "Tool selection",
+        "Experience-based reasoning",
+        "Multi-turn execution"
+      ],
+      "metrics": "Per-task success and cross-turn suite performance, with harness, model and tool comparisons.",
+      "robots": "RoboCasa365 PandaOmron mobile manipulator.",
+      "sensors": "Camera observations and state/tool interfaces according to the configuration; simulator-grounded tools are evaluated separately from VLA control.",
+      "dataCollection": "LLM-generated programs compose fixed robot skills. Simulation verifies and refines rollouts, which are aligned with step-level task annotations.",
+      "data": "1,700 demonstration trajectories; annotated atomic segments are not additional tasks.",
+      "protocol": "Reveal instructions one turn at a time and compare harnesses, foundation models, and manipulation tools across 24 configurations.",
+      "baselines": "Keyframe and structured experience, VLA and code/skill control configurations."
+    },
+    "relatedIds": [
+      "robocasa365",
+      "robocasa-mem"
+    ]
+  },
+  {
+    "id": "mxi-retac",
+    "name": "MXI-ReTac",
+    "title": "MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "tactile-il",
+      "tactile-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Uses tactile history for planning and reliability-weighted residual correction inside a chunk before deciding when to replan.",
+    "institution": "1011.ai; Central South University",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception",
+      "Tactile"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Bimanual",
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.37034"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.37034v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      }
+    ],
+    "caveats": [
+      "The real setup uses optical fingertip touch. The RGB stream and tactile stream are explicit; there is no claim of external depth."
+    ],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "Visuotactile VLA + selective within-chunk correction",
+      "baseModel": "Action Validity Expert, correction head and SimpleTouch-derived tactile representation",
+      "modelSize": "Not reported",
+      "inputs": "RGB, language, robot state and live optical fingertip touch on the physical Xense UMI setup.",
+      "outputs": "Chunk-level action planning plus a reliability-weighted correction or early replanning decision.",
+      "trainingMethod": "Replanning-disagreement distillation uses overlapping plans to train residual control; AVE learns intervention behavior.",
+      "trainingData": "Six UniVTAC and three OpenViTac simulated tasks, with a separate physical UMI demonstration corpus used for real adaptation.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Physical section reports tactile and RGB synchronization at 50 Hz; this is not claimed as model inference frequency.",
+      "evaluation": "Nine simulated tasks and four real UMI tasks, with arm and gripper transfer evaluated separately."
+    },
+    "relatedIds": [
+      "simpletouch",
+      "openvitac",
+      "univtac"
+    ]
+  },
+  {
+    "id": "groundeddream",
+    "name": "GroundedDream",
+    "title": "GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "generalist-foundation"
+    ],
+    "resourceType": "model",
+    "summary": "Post-trains video world models against a latent action-verification critic so imagined rollouts preserve the actual consequences of robot actions.",
+    "institution": "The Hong Kong University of Science and Technology",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36926"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.36926v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "model",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      }
+    ],
+    "caveats": [
+      "The indexed model generates predicted observations and verification scores. The separately optimized policy executes robot actions."
+    ],
+    "verified": "2026-11-30",
+    "model": {
+      "role": "Action-grounded world model for policy optimization",
+      "family": "Post-trained action-conditioned video predictor",
+      "baseModel": "Video world model and action verification critic",
+      "modelSize": "Not reported",
+      "inputs": "Observation history, robot actions, and language conditioning as applicable to the underlying policy/world model.",
+      "outputs": "Predicted future video and latent critic signals for imagined optimization.",
+      "trainingMethod": "Ground physical dynamics with a latent critic, then train candidate policies in imagined rollouts and evaluate their real behavior.",
+      "trainingData": "Action-conditioned robot interaction trajectories and reported simulated experiments.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "World-model prediction and policy improvement, including a separate physical four-task evaluation."
+    }
+  },
+  {
+    "id": "grow-skill-incremental",
+    "name": "GROW",
+    "title": "GROW: Grounding with Long-Term Awareness for Skill-Incremental Robotic Manipulation",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "rgbd-3d"
+    ],
+    "resourceType": "policy",
+    "summary": "Pairs keyframe predictions with future-action-chain supervision to learn new RGB-D manipulation skills while retaining previously learned ones.",
+    "institution": "The University of Tokyo",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Depth",
+      "Language",
+      "Proprioception",
+      "Point cloud"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36825"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.36825v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      }
+    ],
+    "caveats": [],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "RGB-D incremental keyframe policy",
+      "baseModel": "PerAct and other voxel-based policy backbones in comparative simulation",
+      "modelSize": "Not reported",
+      "inputs": "A single calibrated RGB-D view projected to colored 3D voxels, language and robot state; real observations from a RealSense D455.",
+      "outputs": "Next robot keyframe action, including end-effector and gripper commands.",
+      "trainingMethod": "Dual-horizon grounding and a bounded replay buffer; future-action auxiliary loss applies at training.",
+      "trainingData": "Skill sequences adapted from iManip/RLBench, and physical teleoperated demonstrations.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Skill-incremental simulation tests and a physical PerAct study with the external D455."
+    }
+  },
+  {
+    "id": "force-film-vla",
+    "name": "Force FiLM VLA",
+    "title": "How Force Enters Matters: FiLM Conditioning for Behavior-Cloned VLA Policies",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "tactile-il",
+      "generalist-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Routes observed contact, force magnitude and vacuum seal through compact FiLM conditioning for force-sensitive suction picking.",
+    "institution": "LG CNS",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception",
+      "Force/torque"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [
+      "Mobile manipulator"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36786"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.36786v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      }
+    ],
+    "caveats": [
+      "The force signal is a wrist/end-effector wrench-derived input, distinct from fingertip taxel sensing."
+    ],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "Force-conditioned behavior-cloned VLA",
+      "baseModel": "Pretrained VLA with state-path FiLM retrofit",
+      "modelSize": "Not reported",
+      "inputs": "Vision, task context and robot state; contact, force magnitude and vacuum seal are computed from existing signals.",
+      "outputs": "Force-sensitive descent, stopping and retreat within the observed state/action pathway.",
+      "trainingMethod": "Behavior cloning followed by a FiLM retrofit on the same demonstrations; held-out force magnitudes and height tested separately.",
+      "trainingData": "Physical demonstrations from the reported suction-picking setup.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Controlled physical picking, stack-height transfer, and force counterfactual probes."
+    }
+  },
+  {
+    "id": "leaf-bench",
+    "name": "LEAF",
+    "title": "LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?",
+    "date": "2026-11-26",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "general-manipulation",
+      "robustness-evaluation"
+    ],
+    "resourceType": "benchmark",
+    "summary": "Measures whether agent-as-policy robots diagnose manipulation failures and improve subsequent attempts with the same scene.",
+    "institution": "The Chinese University of Hong Kong, Shenzhen; COCOMatrix; Tsinghua University; University of California San Diego",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36670",
+      "project": "https://peter-cuhk.github.io/LEAF/",
+      "data": "https://huggingface.co/datasets/COCOMatrix/LEAF-Bench"
+    },
+    "release": {
+      "code": "See author project for harness availability",
+      "weights": "Not verified",
+      "data": "Available — public replay dataset files and documentation",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.36670v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      },
+      {
+        "url": "https://peter-cuhk.github.io/LEAF/",
+        "label": "Author project page and demonstrations",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/datasets/COCOMatrix/LEAF-Bench",
+        "label": "Author data files and readme",
+        "fields": [
+          "links.data",
+          "release.data"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [],
+    "verified": "2026-11-30",
+    "benchmark": {
+      "simulator": "LIBERO / robosuite / MuJoCo",
+      "simulatorVersion": "Not reported",
+      "taskCount": "40 task designs across five failure-cause groups, each with multiple instances.",
+      "tasks": [
+        "Command-tool perturbations",
+        "Perceptual and execution traps",
+        "Obstructed grasps",
+        "Long-horizon recovery",
+        "Multi-cause failures"
+      ],
+      "taskListScope": "Representative failure scenarios; see the official trap catalog for the full exact taxonomy.",
+      "capabilities": [
+        "Failure detection",
+        "Grounded diagnosis",
+        "Retry adaptation",
+        "Closed-loop recovery"
+      ],
+      "metrics": "First-attempt success, final success, recovery between attempts and intervention-derived feedback measures.",
+      "robots": "Franka Panda in the reported simulation harness.",
+      "sensors": "Standardized robot tool returns current scene views and state; disclosed hidden-cause conditions are ablations.",
+      "dataCollection": "Agent execution logs and human-verified or annotated failure/recovery replay with tool calls, actions, observations and reasoning as described in the dataset.",
+      "data": "Public replay dataset with more than six million labeled frames. Closed-loop evaluation episodes are separate.",
+      "protocol": "Matched retries and feedback ablations distinguish incidental resampling from improvement following a failure; fine-tuned VLA/WAM comparisons use held-out task instances.",
+      "baselines": "Multiple direct agent policies, π0.5, DM0.5-MEM, FastWAM and OpenWAM-α; episode coverage differs by control interface."
+    },
+    "relatedIds": [
+      "libero",
+      "fast-wam"
+    ]
+  },
+  {
+    "id": "leap-lean-policy",
+    "name": "LEAP",
+    "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+    "date": "2026-11-26",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "agent-rsi-icl",
+      "rgbd-3d"
+    ],
+    "resourceType": "policy",
+    "summary": "Turns task-specific action constraints into solver-checkable Lean specifications and uses feedback to revise and execute robot plans.",
+    "institution": "S-Lab, Nanyang Technological University",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception",
+      "Estimated depth",
+      "Point cloud"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36564",
+      "project": "https://lean-as-policy.github.io/"
+    },
+    "release": {
+      "code": "Author documentation is public; full method implementation not established by that repository.",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.36564v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      },
+      {
+        "url": "https://lean-as-policy.github.io/",
+        "label": "Author project page and demonstrations",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Depth Anything 3 geometry is inferred from images in the general path. The physical and simulator observation interfaces remain distinct."
+    ],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "Formal robot agent harness",
+      "baseModel": "Lean4 constraints, solver and pretrained perception tools",
+      "modelSize": "Not reported",
+      "inputs": "Language, camera images, robot state and geometric queries; Depth Anything 3 provides inferred depth in the general perception path.",
+      "outputs": "Verified and selected action candidates sent to the robot action interface, with feedback-triggered revisions.",
+      "trainingMethod": "No task-specific policy fine-tuning claimed for the solver. Agent specifications and search incorporate execution feedback.",
+      "trainingData": "Public RoboDojo data supply the fixed-bench cases. Task examples and constraints are separate from model training.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "RoboDojo benchmark subset drawn from 420 public episodes, RoboCasa365 / LIBERO-PRO and physical cup-related demonstration."
+    },
+    "relatedIds": [
+      "robodojo",
+      "robocasa365",
+      "libero-pro"
+    ]
+  },
+  {
+    "id": "hoiworld",
+    "name": "HOIWorld",
+    "title": "Peeled Depth as a Unified Action Interface for Dexterous World Models",
+    "date": "2026-11-26",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Uses rendered peeled depth to condition an egocentric interaction world model on hand motion, object motion or both.",
+    "institution": "Imperial College London",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Rendered depth"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [
+      "Dexterous hand"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36535"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.36535v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "model",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      }
+    ],
+    "caveats": [
+      "Peeled depth is rendered conditioning from action geometry. The paper does not use live depth sensing as a robot observation or output commands to a robot."
+    ],
+    "verified": "2026-11-30",
+    "model": {
+      "role": "Hand–object interaction world model",
+      "family": "Action-conditioned human interaction video model",
+      "baseModel": "Video diffusion conditioning with layered rendered geometry",
+      "modelSize": "Not reported",
+      "inputs": "Initial RGB observation with bimanual hand trajectories, 6-DoF object trajectories, or both rendered as peeled-depth layers.",
+      "outputs": "Predicted hand–object interaction video under the geometric conditioning.",
+      "trainingMethod": "Learn from reconstructed egocentric interactions with alternative action-conditioning streams.",
+      "trainingData": "Dexterous human hand–object interactions and reconstructed layered geometry; dataset identity and calibration detailed in the paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "Video prediction and controls for hand-driven, object-driven and combined interaction conditioning."
+    }
+  },
+  {
+    "id": "save-wam",
+    "name": "SAVE-WAM",
+    "title": "SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models",
+    "date": "2026-11-26",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "generalist-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Verifies prefetched asynchronous robot actions against new observations and adjusts execution when predicted and observed consequences diverge.",
+    "institution": "Tsinghua University; Striding AI",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Bimanual",
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36361"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.36361v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      }
+    ],
+    "caveats": [],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "Observation-verifying asynchronous world-action execution",
+      "baseModel": "LingBot-VA and FastWAM",
+      "modelSize": "Not reported",
+      "inputs": "Current and newer visual observations, action history and robot state according to the base policy.",
+      "outputs": "Executes, shortens or replans an action chunk after checking it against more recent observations.",
+      "trainingMethod": "Runtime adaptation over the underlying WAM. Compares blocking and asynchronous execution and consistency checks.",
+      "trainingData": "Uses the underlying WAM’s training, with simulation and physical evaluation trajectories reported separately.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "RoboTwin 2.0 and LIBERO simulation plus physical tests; success, continuity and wall-clock performance are measured separately."
+    },
+    "relatedIds": [
+      "lingbot-va",
+      "robotwin2"
+    ]
+  },
+  {
+    "id": "vpla",
+    "name": "VPLA",
+    "title": "Grasping in the Dark with In-Hand Proximity: Integrating and Verifying a New Modality in VLAs",
+    "date": "2026-11-26",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "rgbd-3d"
+    ],
+    "resourceType": "policy",
+    "summary": "Adds local palm and finger time-of-flight proximity arrays to image-conditioned policies for grasping when scene cameras lose visibility.",
+    "institution": "KAIST",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception",
+      "Proximity"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [
+      "Dexterous hand"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36143"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.36143v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      }
+    ],
+    "caveats": [
+      "Range arrays sense local proximity before contact. External RGB-D used to aid teleoperation is separate from the policy observations."
+    ],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "Vision–proximity action policy",
+      "baseModel": "VLA with dedicated local proximity fusion",
+      "modelSize": "Not reported",
+      "inputs": "Egocentric, wrist and palm RGB plus robot state and three selected 16×16 short-range ToF arrays on the palm and two fingertips.",
+      "outputs": "Closed-loop end-effector and gripper actions for physical grasping.",
+      "trainingMethod": "Learn from real demonstrations and compare combination of vision and local proximity under lighting shifts.",
+      "trainingData": "Physical grasp demonstrations across reported lighting conditions. External depth cameras assist the operator during data collection.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Physical grasp tests in normal and dark conditions, including grasping a Pringles can."
+    }
+  },
+  {
+    "id": "stage-by-stage",
+    "name": "Stage by Stage",
+    "title": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+    "date": "2026-11-26",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "agent-rsi-icl",
+      "generalist-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Coordinates a VLA and generated robot code through skill-phase supervision to handle long-horizon execution and tool-assisted transitions.",
+    "institution": "University of Science and Technology of China; Shanghai Artificial Intelligence Laboratory and collaborators",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.35981",
+      "code": "https://github.com/embodied-manipulation/stage-robotics"
+    },
+    "release": {
+      "code": "Available — author repository contains implementation and dataset utilities",
+      "weights": "See author repository release instructions",
+      "data": "Author dataset materials in code repository",
+      "license": "See author repository",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.35981v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      },
+      {
+        "url": "https://github.com/embodied-manipulation/stage-robotics",
+        "label": "Public author implementation",
+        "fields": [
+          "links.code",
+          "release.code"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "Hierarchical VLA and Code-as-Policy controller",
+      "baseModel": "Pretrained visual-language planner and low-level VLA with task programs",
+      "modelSize": "Not reported",
+      "inputs": "RGB, instruction and robot state as available in the execution interface, plus tool feedback and stage context.",
+      "outputs": "Stage sequences, generated robot programs and low-level action chunks, routed by task progress.",
+      "trainingMethod": "Learns or prepares reactive VLA skills separately; uses program and VLA scheduling at inference time.",
+      "trainingData": "Author dataset materials and stage supervision are available through the repository.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Long-horizon simulation and real manipulation trials, with stage transitions and failure handling examined separately."
+    }
+  },
+  {
+    "id": "geoalign-vggt",
+    "name": "GeoAlign (VGGT)",
+    "title": "GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation",
+    "date": "2026-11-26",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "rgbd-3d",
+      "generalist-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Adds a compact VGGT-distilled geometry tokenizer to an RGB policy for sub-second geometric feedback in manipulation.",
+    "institution": "Beijing Institute of Technology; The Hong Kong University of Science and Technology",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Bimanual",
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.35867"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.35867v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      }
+    ],
+    "caveats": [
+      "Depth shown in the paper uses a separate frozen teacher head to visualize student features. Live D435 depth is not used by the deployed policy."
+    ],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "RGB-only geometric-distillation policy",
+      "baseModel": "SigLIP perception and RDT action backbone",
+      "modelSize": "Not reported",
+      "inputs": "Head and wrist RGB, joint state and end-effector pose. The real setup uses the color stream of D435 cameras.",
+      "outputs": "Robot arm and gripper actions conditioned by compact RGB-derived geometric features.",
+      "trainingMethod": "Distills teacher features without carrying over VGGT’s depth, point-map or camera heads, then trains downstream visual imitation policies.",
+      "trainingData": "Multi-view imagery for geometric distillation and simulated and real action demonstrations.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Simulation and physical tasks compare task success, geometric robustness and runtime."
+    }
+  },
+  {
+    "id": "libero-selftest",
+    "name": "LIBERO-SelfTest",
+    "title": "Boundary Fragility in Chunked Robot Manipulation and Post-Training",
+    "date": "2026-11-26",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "supporting-resources",
+      "robustness-evaluation"
+    ],
+    "resourceType": "evaluation-tool",
+    "summary": "Adds replay-verified nominal and recovery trajectories to LIBERO to diagnose failure at post-contact action-chunk boundaries.",
+    "institution": "Shanghai University",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.35684",
+      "code": "https://github.com/ershiyidian/libero-selftest",
+      "data": "https://huggingface.co/datasets/esyd/libero-selftest"
+    },
+    "release": {
+      "code": "Available — repository includes diagnostics, dataset and experimental utilities",
+      "weights": "Not verified",
+      "data": "Available — author dataset and probe annotations",
+      "license": "See author code and data license files",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.35684v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      },
+      {
+        "url": "https://github.com/ershiyidian/libero-selftest",
+        "label": "Public author implementation",
+        "fields": [
+          "links.code",
+          "release.code"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/datasets/esyd/libero-selftest",
+        "label": "Author data files and readme",
+        "fields": [
+          "links.data",
+          "release.data"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [],
+    "verified": "2026-11-30",
+    "benchmark": {
+      "simulator": "LIBERO / robosuite / MuJoCo",
+      "simulatorVersion": "Not reported",
+      "taskCount": "130 upstream LIBERO tasks with added diagnostic cases; 1,040 nominal and recovery episodes.",
+      "tasks": [
+        "Nominal passage",
+        "Induced contact perturbation",
+        "Post-contact corrective recovery"
+      ],
+      "taskListScope": "Diagnostic episode branches applied to existing LIBERO tasks.",
+      "capabilities": [
+        "Chunk boundary localization",
+        "Contact-triggered branches",
+        "Replay-verified recovery"
+      ],
+      "metrics": "Success/recovery behavior, annotated causal boundaries, and chunk truncation or replanning ablations.",
+      "robots": "Upstream LIBERO Franka Panda simulator.",
+      "sensors": "LIBERO camera and state channels. Dedicated probe and episode annotations track boundary events.",
+      "dataCollection": "Construct nominal and induced-failure branches, run corrective interventions and retain replay-verified pass and recovery episodes.",
+      "data": "532 nominal completions and 508 failure-and-recovery episodes; author dataset and diagnostics files are public.",
+      "protocol": "Compare learning and replanning with or without causal chunk truncation, controlling for perturbation and model family.",
+      "baselines": "QueST, OpenVLA-OFT and SmolVLA in the scoped study."
+    },
+    "relatedIds": [
+      "libero"
+    ]
+  },
+  {
+    "id": "sgmr",
+    "name": "SGMR",
+    "title": "SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation",
+    "date": "2026-11-26",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "rgbd-3d",
+      "generalist-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Aligns a VLA’s features with sparse motion-focused geometric supervision to improve robustness under observation and task shifts.",
+    "institution": "Huazhong University of Science and Technology",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.35591"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.35591v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "policy"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      }
+    ],
+    "caveats": [
+      "RGB-derived training features do not indicate deployment with measured sensor depth."
+    ],
+    "verified": "2026-11-30",
+    "policy": {
+      "family": "Geometry-distilled VLA",
+      "baseModel": "VLA with SAM 3 / VGGT-based teacher features",
+      "modelSize": "Not reported",
+      "inputs": "Images, task language and robot state. Sparse teacher geometry supervises internal representations during training.",
+      "outputs": "Robot action chunks from the visual-language-action policy.",
+      "trainingMethod": "Builds sparse task-relevant motion representations and distills geometric teacher supervision during training.",
+      "trainingData": "Benchmarked demonstrations plus geometric cues derived by pretrained image models.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Simulated robustness variation and physical manipulation in the scopes described by the authors."
+    }
+  },
+  {
+    "id": "robotrack",
+    "name": "RoboTracker",
+    "title": "RoboTrack: Point Tracking for Real-World Robotic Manipulation",
+    "date": "2026-11-25",
+    "year": 2026,
+    "collections": [
+      "policy",
+      "benchmark"
+    ],
+    "categories": [
+      "geometry-models",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Tracks points in robot interaction videos, with a manipulation-specific benchmark, 15M synthetic training tracks and public checkpoints.",
+    "institution": "Ai2; University of Washington; and collaborators",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper",
+      "Bimanual"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.35306",
+      "project": "https://robotrack.allen.ai",
+      "code": "https://github.com/allenai/robotrack",
+      "data": "https://huggingface.co/datasets/allenai/RoboTrack-Bench",
+      "weights": "https://huggingface.co/allenai/RoboTracker"
+    },
+    "release": {
+      "code": "Available — public implementation and evaluation repository",
+      "weights": "Available — RoboTracker and RoboTracker-Warp checkpoint files",
+      "data": "Available — real benchmark and synthetic training archives",
+      "license": "Code Apache-2.0; use respective data and checkpoint terms",
+      "notes": "Original paper and available author artifacts reviewed. Code, weights and data are tracked independently."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.35306v1",
+        "label": "Author paper and scoped implementation/evaluation",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "model",
+          "policy",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary",
+        "note": "Paper experimental, method and release statements. Physical sensor inputs, generated features, training labels and benchmark scale are labeled separately in the record."
+      },
+      {
+        "url": "https://huggingface.co/allenai/RoboTracker-Warp",
+        "label": "RoboTracker-Warp checkpoint",
+        "fields": [
+          "release.weights"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/datasets/allenai/RoboTrack-15M",
+        "label": "RoboTrack-15M synthetic training files",
+        "fields": [
+          "release.data",
+          "model.trainingData"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://robotrack.allen.ai",
+        "label": "Author project page and demonstrations",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/allenai/robotrack",
+        "label": "Public author implementation",
+        "fields": [
+          "links.code",
+          "release.code"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/datasets/allenai/RoboTrack-Bench",
+        "label": "Author data files and readme",
+        "fields": [
+          "links.data",
+          "release.data"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/allenai/RoboTracker",
+        "label": "Author checkpoint files and license",
+        "fields": [
+          "links.weights",
+          "release.weights"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Image-space tracking takes RGB and query points. Depth used for a downstream pipette experiment is outside the tracker model interface."
+    ],
+    "verified": "2026-11-30",
+    "model": {
+      "role": "Image-plane correspondences for robotic manipulation",
+      "family": "Point trajectory prediction",
+      "baseModel": "RoboTracker based on AllTracker; RoboTracker-Warp based on CoWTracker",
+      "modelSize": "Not reported",
+      "inputs": "RGB video and query points.",
+      "outputs": "2D point tracks and visibility predictions through robot and object occlusion.",
+      "trainingMethod": "Adapt point trackers using simulated manipulation videos with synthetic point tracks.",
+      "trainingData": "RoboTrack-15M uses 15 million tracks synthesized in simulated Franka manipulation scenes.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "RoboTrack-Bench, other tracking datasets and downstream manipulation including a physical pipette example."
+    },
+    "benchmark": {
+      "simulator": "Real videos from four source corpora; simulated training data tracked separately.",
+      "simulatorVersion": "Not reported",
+      "taskCount": "307 real video clips / 2,522 human-verified point tracks.",
+      "tasks": [
+        "DROID",
+        "Ego-Exo4D",
+        "EgoVerse",
+        "MolmoAct2"
+      ],
+      "taskListScope": "Source-corpus list, not new manipulation task categories.",
+      "capabilities": [
+        "Robot and human manipulation correspondence",
+        "Occlusion robustness",
+        "Cross-view diversity"
+      ],
+      "metrics": "Tracking position and occlusion scores using the paper’s evaluation protocol.",
+      "robots": "Four robot embodiments and human hand footage in evaluation; simulated Franka in training.",
+      "sensors": "RGB videos and labeled image points; downstream RGB-D experiments use extra inputs outside the tracker.",
+      "dataCollection": "Select diverse real interaction clips with human-verified point trajectories; synthetic training tracks are generated separately.",
+      "data": "Public RoboTrack-Bench clip and point files, and public RoboTrack-15M synthetic data.",
+      "protocol": "Evaluate point trackers on matched clips/queries and separate downstream manipulation tests.",
+      "baselines": "AllTracker, CoWTracker and additional tracking baselines."
+    },
+    "benchmarkSummary": "Robot and human manipulation video point tracking under viewpoint change and occlusion.",
+    "benchmarkName": "RoboTrack-Bench"
+  },
+  {
     "id": "rle-bench",
     "name": "RLE-Bench",
     "title": "RLE-Bench: A Qualifying Exam for Coding Agents as Robot Learning Engineers",
@@ -5630,6 +8102,15 @@
           "benchmark.dataCollection"
         ],
         "note": "Original method/data protocol reviewed for the collection mechanism. Data volume, evaluation rollouts and downstream training remain separate; undisclosed or unresolved interfaces are labeled explicitly."
+      },
+      {
+        "url": "https://arxiv.org/html/2611.37034v1",
+        "label": "MXI-ReTac external tactile evaluation",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "Independent evaluation uses a selected task subset. The upstream release scope and official result set are separate."
       }
     ],
     "caveats": [
@@ -5662,7 +8143,7 @@
         "note": "Author method diagram: observation processing, multimodal learning and action/control pathways."
       }
     ],
-    "verified": "2026-10-17",
+    "verified": "2026-11-30",
     "releaseByCollection": {
       "benchmark": {
         "code": "Available",
@@ -5692,7 +8173,9 @@
       "trainingMethod": "Task adaptation with temporal tactile tokens concatenated into VLM input; optional sim–real co-training",
       "evaluation": "OpenViTac11 simulation/8 real tasks; co-training on Insert USB and Gear Assembly"
     },
-    "relatedIds": [],
+    "relatedIds": [
+      "mxi-retac"
+    ],
     "policyName": "OpenVTLA",
     "benchmarkName": "OpenViTac",
     "benchmarkSummary": "Paired simulation and physical evaluation across property perception, fragility, sustained contact and precision insertion. The study compares VLA, world-action and tactile-enabled policies.",
@@ -16429,6 +18912,23 @@
           "relatedIds"
         ],
         "sourceType": "primary"
+      },
+      {
+        "url": "https://arxiv.org/html/2611.37509v1",
+        "label": "RoboElo cross-benchmark meta-analysis includes RoboDojo",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://arxiv.org/html/2611.36564v1",
+        "label": "Independent LEAP fixed-protocol RoboDojo trial",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "420 benchmark episodes are paper evaluation and not an official live leaderboard entry."
       }
     ],
     "caveats": [
@@ -16446,7 +18946,7 @@
         "pdfPage": 6
       }
     ],
-    "verified": "2026-11-28",
+    "verified": "2026-11-30",
     "releaseByCollection": {
       "benchmark": {
         "code": "Available",
@@ -16457,7 +18957,9 @@
       }
     },
     "relatedIds": [
-      "robodojo-mirror"
+      "robodojo-mirror",
+      "roboelo",
+      "leap-lean-policy"
     ]
   },
   {
@@ -25618,6 +28120,15 @@
           "benchmark.dataCollection"
         ],
         "note": "Original method/data protocol reviewed for the collection mechanism. Data volume, evaluation rollouts and downstream training remain separate; undisclosed or unresolved interfaces are labeled explicitly."
+      },
+      {
+        "url": "https://arxiv.org/html/2611.37034v1",
+        "label": "MXI-ReTac external tactile evaluation",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "Independent evaluation uses a selected task subset. The upstream release scope and official result set are separate."
       }
     ],
     "caveats": [
@@ -25642,7 +28153,7 @@
         "note": "Real transfer tasks; separate scope from simulation suite."
       }
     ],
-    "verified": "2026-10-17",
+    "verified": "2026-11-30",
     "releaseByCollection": {
       "benchmark": {
         "code": "Available",
@@ -25652,7 +28163,9 @@
         "notes": "Code, task data for two simulator stacks and representation/policy artifacts public. Released policy checkpoints are for Isaac Sim 4.5 only."
       }
     },
-    "relatedIds": []
+    "relatedIds": [
+      "mxi-retac"
+    ]
   },
   {
     "id": "step",
@@ -30879,6 +33392,38 @@
           "benchmark.dataCollection"
         ],
         "note": "Original task-program generation and embodiment-adaptation sections; MLLM generates programs while cuRobo plans robot motion."
+      },
+      {
+        "url": "https://arxiv.org/html/2611.36361v1",
+        "label": "Scope-specific SAVE-WAM external experiments",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://arxiv.org/html/2611.37674v1",
+        "label": "Scope-specific M-WAM external experiments",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://arxiv.org/html/2611.37396v1",
+        "label": "Scope-specific CoDex external experiments",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://arxiv.org/html/2611.37509v1",
+        "label": "RoboElo cross-benchmark meta-analysis",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary"
       }
     ],
     "caveats": [
@@ -30894,7 +33439,7 @@
         "note": "Official complete 50-task montage."
       }
     ],
-    "verified": "2026-10-17",
+    "verified": "2026-11-30",
     "releaseByCollection": {
       "benchmark": {
         "code": "Available",
@@ -30904,7 +33449,12 @@
         "notes": "Task experts, training/evaluation adapters, object assets and generated-data resources public."
       }
     },
-    "relatedIds": []
+    "relatedIds": [
+      "save-wam",
+      "m-wam",
+      "codex-bimanual",
+      "roboelo"
+    ]
   },
   {
     "id": "vitacformer",
@@ -39596,6 +42146,30 @@
           "benchmark.dataCollection"
         ],
         "note": "Original data-collection section: 3Dconnexion SpaceMouse; not inferred from another benchmark comparison table."
+      },
+      {
+        "url": "https://arxiv.org/html/2611.37830v1",
+        "label": "Separate LIBERO-Pose extension",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://arxiv.org/html/2611.36670v1",
+        "label": "Separate LEAF benchmark based on LIBERO",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://arxiv.org/html/2611.35684v1",
+        "label": "Separate LIBERO-SelfTest diagnostic extension",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary"
       }
     ],
     "caveats": [
@@ -39612,7 +42186,7 @@
         "pdfPage": 2
       }
     ],
-    "verified": "2026-10-17",
+    "verified": "2026-11-30",
     "releaseByCollection": {
       "benchmark": {
         "code": "Available",
@@ -39622,7 +42196,11 @@
         "notes": "Official task definitions, HDF5 demonstration downloads and benchmark scripts public."
       }
     },
-    "relatedIds": []
+    "relatedIds": [
+      "metric-vla",
+      "leaf-bench",
+      "libero-selftest"
+    ]
   },
   {
     "id": "industreal",
@@ -98009,9 +100587,9 @@
     },
     "release": {
       "code": "Available — RoboTwin and RoboCasa training and evaluation guides",
-      "weights": "Author model collection; checkpoint scope varies by encoder and benchmark track",
-      "data": "Author data collection links and release metadata",
-      "license": "Check source and individual third-party components",
+      "weights": "Available — public .pt encoder/policy checkpoints and configurations for published tracks",
+      "data": "Available — public trajectory PKLs and archives in the author dataset",
+      "license": "Author Hugging Face data/model cards use MIT; third-party components and simulator assets retain their terms",
       "notes": "Paper or official project reviewed. Code, weights and data are tracked independently."
     },
     "evidence": [
@@ -98037,12 +100615,32 @@
           "benchmark"
         ],
         "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/datasets/zhengtu666/HIVE-Bench-Data/tree/main",
+        "label": "Author dataset files",
+        "fields": [
+          "release.data",
+          "release.license"
+        ],
+        "sourceType": "primary",
+        "note": "Public, MIT-labeled file manifest includes trajectory PKLs and task archives. Upstream simulator assets carry separate terms."
+      },
+      {
+        "url": "https://huggingface.co/zhengtu666/HIVE-Bench/tree/main",
+        "label": "Author model files",
+        "fields": [
+          "release.weights",
+          "release.license"
+        ],
+        "sourceType": "primary",
+        "note": "Public model repository lists actual .pt files and encoder configurations. Availability varies by encoder/track."
       }
     ],
     "caveats": [
       "Depth and pointmap pretraining objectives of some encoders are not measured-depth streams for the shared action policy. Public checks are simulated."
     ],
-    "verified": "2026-11-28",
+    "verified": "2026-11-30",
     "benchmark": {
       "simulator": "RoboCasa-GR1 and RoboTwin 2.0",
       "simulatorVersion": "Not reported",

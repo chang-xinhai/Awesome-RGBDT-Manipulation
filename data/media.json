@@ -14349,5 +14349,451 @@
       "reviewed": "2026-11-28",
       "note": "Original figure by the authors, optimized for the catalog. Original rights retained."
     }
+  },
+  "cogact2": {
+    "policy": {
+      "path": "/images/catalog/cogact2-policy.webp",
+      "original": "https://arxiv.org/html/2611.37948v1/teaser-new-new.png",
+      "page": "https://arxiv.org/html/2611.37948v1",
+      "credit": "Yaobo Liang and coauthors",
+      "alt": "Author overview connects CogACT2 pretraining and camera-calibrated actions to simulated and physical manipulation.",
+      "kind": "author-figure",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 674,
+      "sourceSha256": "98ee55602458c0930f701c36c0fde074383801b2cd7ffd89a6240a8fd11ddacb",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "compass-field": {
+    "policy": {
+      "path": "/images/catalog/compass-field-policy.webp",
+      "original": "https://arxiv.org/html/2611.37941v1/figure2-puzzle-overview-v23.png",
+      "page": "https://arxiv.org/html/2611.37941v1",
+      "credit": "Xiaoshen Han and coauthors",
+      "alt": "The COMPASS runtime panel shows the frozen policy and task field deciding whether to execute or correct an action chunk.",
+      "kind": "architecture",
+      "reviewed": "2026-11-30",
+      "width": 448,
+      "height": 204,
+      "sourceSha256": "426538be2bb35b0fa1a96e6078d7e7c75beaff24b47fa3e5299e192d90adc111",
+      "note": "Runtime panel cropped from the original author figure for legibility. Follow the source for the full architecture. Original rights retained."
+    }
+  },
+  "parvulus": {
+    "policy": {
+      "path": "/images/catalog/parvulus-policy.webp",
+      "original": "https://arxiv.org/html/2611.37870v1/figures/model_architecture_and_decoders.png",
+      "page": "https://arxiv.org/html/2611.37870v1",
+      "credit": "Abdullah Ali Sivas and coauthors",
+      "alt": "Architecture separates the compact deployed Parvulus policy from three auxiliary supervision heads.",
+      "kind": "architecture",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 834,
+      "sourceSha256": "68240e62d2942e8586eae99ca8ddae6184d19ba21892809d1c8d0cd9cc8cb4fa",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "metric-vla": {
+    "policy": {
+      "path": "/images/catalog/metric-vla-policy.webp",
+      "original": "https://arxiv.org/pdf/2611.37830#page=3",
+      "page": "https://arxiv.org/html/2611.37830v1",
+      "credit": "Weihang Li and coauthors",
+      "alt": "The Metric-VLA action-generation panel shows policy conditioning and feedback from external RGB-D and gripper kinematics.",
+      "kind": "architecture",
+      "reviewed": "2026-11-30",
+      "width": 443,
+      "height": 310,
+      "sourceSha256": "bbf6bdda4139fe8defee708bb33992aa1360bf4c83409d4798358a1174c3a009",
+      "note": "Runtime panel cropped from the original author figure for legibility. Follow the source for the full architecture. Original rights retained."
+    },
+    "benchmark": {
+      "path": "/images/catalog/metric-vla-benchmark.webp",
+      "original": "https://arxiv.org/pdf/2611.37830#page=6",
+      "page": "https://arxiv.org/html/2611.37830v1",
+      "credit": "Weihang Li and coauthors",
+      "alt": "Author task examples compare LIBERO-Pose simulated scenarios and corresponding ROP physical tasks.",
+      "kind": "task-overview",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 633,
+      "sourceSha256": "3e1ea8b2aabf6b0fa0503512dbf8f1dcbd940e1f3d3c6f6cf0b93bef97293b89",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "m-wam": {
+    "policy": {
+      "path": "/images/catalog/m-wam-policy.webp",
+      "original": "https://arxiv.org/html/2611.37674v1/method.png",
+      "page": "https://arxiv.org/html/2611.37674v1",
+      "credit": "Guangyang Wu and coauthors",
+      "alt": "M-WAM architecture shows RGB and XYZ conditions, dense motion supervision and the separate action branch.",
+      "kind": "architecture",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 557,
+      "sourceSha256": "11565a4c78fda2f59ebdb5d900756b6d88ac5514ddd6ed0765bd8611bd32f21b",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "mxi-retac": {
+    "policy": {
+      "path": "/images/catalog/mxi-retac-policy.webp",
+      "original": "https://arxiv.org/html/2611.37034v1/real-world-tasks-html.png",
+      "page": "https://arxiv.org/html/2611.37034v1",
+      "credit": "Wen Xiao and coauthors",
+      "alt": "MXI-ReTac physical task rollouts show potato-chip grasping and bag-based medication handling, with measured task outcomes below.",
+      "kind": "author-demo",
+      "reviewed": "2026-11-30",
+      "width": 1290,
+      "height": 1060,
+      "sourceSha256": "396f6d9888256adf7762a15e97bd26f959bc0a104e6864969dc52c7f8d8f9df6",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "tactile-jamming-prevention": {
+    "policy": {
+      "path": "/images/catalog/tactile-jamming-prevention-policy.webp",
+      "original": "https://arxiv.org/html/2611.37232v1/figures/teaser.png",
+      "page": "https://arxiv.org/html/2611.37232v1",
+      "credit": "Yijia Lei and coauthors",
+      "alt": "Author diagram maps bilateral tactile field shifts to insertion correction directions and authority.",
+      "kind": "architecture",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 917,
+      "sourceSha256": "e8c532a895614ba4672cf67e0a7c132dee8424a5ff1352d8c52a1bfc4b63f131",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "force-film-vla": {
+    "policy": {
+      "path": "/images/catalog/force-film-vla-policy.webp",
+      "original": "https://arxiv.org/html/2611.36786v1/figs/setup_robot.jpg",
+      "page": "https://arxiv.org/html/2611.36786v1",
+      "credit": "Chanho Lee and coauthors",
+      "alt": "Physical robot and suction end effector used to test force-conditioned picking.",
+      "kind": "author-demo",
+      "reviewed": "2026-11-30",
+      "width": 960,
+      "height": 1060,
+      "sourceSha256": "9e884cf497bffe8a6855a6a5415e2b95b6903cb86e8eb8b37be466bb55ab2625",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "codex-bimanual": {
+    "policy": {
+      "path": "/images/catalog/codex-bimanual-policy.webp",
+      "original": "https://arxiv.org/html/2611.37396v1/images/qual_sim_1_third.png",
+      "page": "https://arxiv.org/html/2611.37396v1",
+      "credit": "Ningze Sun and coauthors",
+      "alt": "RoboTwin simulation view from the authors’ CoDex bimanual affordance experiments.",
+      "kind": "author-demo",
+      "reviewed": "2026-11-30",
+      "width": 1413,
+      "height": 1060,
+      "sourceSha256": "58084a64526616318fb5f3468d3af8509caa9cdfee22833bf2cbcf1f79443072",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "cmc-wam": {
+    "policy": {
+      "path": "/images/catalog/cmc-wam-policy.webp",
+      "original": "https://arxiv.org/html/2611.37450v1/Main.png",
+      "page": "https://arxiv.org/html/2611.37450v1",
+      "credit": "Yao Zhou and coauthors",
+      "alt": "Author architecture diagram separates world/action shared information from action-specific features.",
+      "kind": "architecture",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 715,
+      "sourceSha256": "cc9a1c85eb4449c418efb8fe37bba930bbedac95520988c6da3125958ca1384a",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "grow-skill-incremental": {
+    "policy": {
+      "path": "/images/catalog/grow-skill-incremental-policy.webp",
+      "original": "https://arxiv.org/html/2611.36825v1/Main_Method_v2.png",
+      "page": "https://arxiv.org/html/2611.36825v1",
+      "credit": "Haozhi Cao and coauthors",
+      "alt": "Author diagram shows GROW’s dual-horizon keyframe prediction and incremental supervision.",
+      "kind": "architecture",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 489,
+      "sourceSha256": "e49d3ef6706422f33430f1b52981865d02e3548399c94026db6bf5f54321d8d8",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "leap-lean-policy": {
+    "policy": {
+      "path": "/images/catalog/leap-lean-policy-policy.webp",
+      "original": "https://arxiv.org/html/2611.36564v1/harness.png",
+      "page": "https://arxiv.org/html/2611.36564v1",
+      "credit": "Weichen Fan and coauthors",
+      "alt": "LEAP harness diagram shows perception, action specification, solver checks and execution feedback.",
+      "kind": "architecture",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 477,
+      "sourceSha256": "ec95bb5755ec7c011901b6f59b47cc89ef37acfa4321b57d8749ba1adb57b5c7",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "vpla": {
+    "policy": {
+      "path": "/images/catalog/vpla-policy.webp",
+      "original": "https://arxiv.org/html/2611.36143v1/fig3_architecture.png",
+      "page": "https://arxiv.org/html/2611.36143v1",
+      "credit": "Simon Won-Jin Kim and coauthors",
+      "alt": "VPLA architecture shows separate camera images and short-range proximity observations of a dexterous hand.",
+      "kind": "architecture",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 572,
+      "sourceSha256": "8596f470cb9319bd865a8615b4be53edb06844f1ba7a783da1a3538d11405954",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "save-wam": {
+    "policy": {
+      "path": "/images/catalog/save-wam-policy.webp",
+      "original": "https://arxiv.org/html/2611.36361v1/method.png",
+      "page": "https://arxiv.org/html/2611.36361v1",
+      "credit": "Ruiqi Xie and coauthors",
+      "alt": "Author diagram shows SAVE-WAM’s action prefetching and observation-driven verification during execution.",
+      "kind": "architecture",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 816,
+      "sourceSha256": "b204ee1150f2ab2af66a0b60824d461880f57a3681e4a6a22de1415565ce8b48",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "stage-by-stage": {
+    "policy": {
+      "path": "/images/catalog/stage-by-stage-policy.webp",
+      "original": "https://arxiv.org/html/2611.35981v1/Method_overview.png",
+      "page": "https://arxiv.org/html/2611.35981v1",
+      "credit": "Yuchen Sun and coauthors",
+      "alt": "Stage by Stage diagram depicts the hierarchy scheduling generated programs and a learned VLA.",
+      "kind": "architecture",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 756,
+      "sourceSha256": "879af9b2d229eb4a31ab314d146bb875a365bcc933353e8b2e3efe548ef1a8c8",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "sgmr": {
+    "policy": {
+      "path": "/images/catalog/sgmr-policy.webp",
+      "original": "https://arxiv.org/html/2611.35591v1/sgmr_architecture.png",
+      "page": "https://arxiv.org/html/2611.35591v1",
+      "credit": "Hu Fu and coauthors",
+      "alt": "SGMR author diagram distinguishes motion-focused teacher supervision and deployed robotic actions.",
+      "kind": "architecture",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 926,
+      "sourceSha256": "b734d266b205313eda8085ca7746dbba0d0f6a7b25090fc85c0a0d0a10224d75",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "geoalign-vggt": {
+    "policy": {
+      "path": "/images/catalog/geoalign-vggt-policy.webp",
+      "original": "https://arxiv.org/html/2611.35867v1/overview.png",
+      "page": "https://arxiv.org/html/2611.35867v1",
+      "credit": "Xiangyang Liu and coauthors",
+      "alt": "GeoAlign overview shows a compact RGB geometry tokenizer feeding the robot action model.",
+      "kind": "architecture",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 794,
+      "sourceSha256": "b64bbaadcfca500f9ea6dc8d20f059f5d4646730c63942dda06e4a931dfcdd85",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "groundeddream": {
+    "policy": {
+      "path": "/images/catalog/groundeddream-policy.webp",
+      "original": "https://arxiv.org/html/2611.36926v1/method.png",
+      "page": "https://arxiv.org/html/2611.36926v1",
+      "credit": "Hui Liu and coauthors",
+      "alt": "GroundedDream figure relates physical action verification to video-model post-training and imagined policy optimization.",
+      "kind": "architecture",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 483,
+      "sourceSha256": "60791aae0940e7ad9cab2e497e7d027bbe4f36ea4202cae7e105ec6544125523",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "hoiworld": {
+    "policy": {
+      "path": "/images/catalog/hoiworld-policy.webp",
+      "original": "https://arxiv.org/html/2611.36535v1/images/pipeline.png",
+      "page": "https://arxiv.org/html/2611.36535v1",
+      "credit": "Alara Dirik and coauthors",
+      "alt": "HOIWorld pipeline shows hand/object trajectories rendered into peeled-depth action channels.",
+      "kind": "architecture",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 498,
+      "sourceSha256": "337e1423655fbde2d7a179a5074e610b986862b7c0a5d0451d7151406e81dd4d",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "robohome": {
+    "benchmark": {
+      "path": "/images/catalog/robohome-benchmark.webp",
+      "original": "https://arxiv.org/html/2611.37700v1/fig2_pipeline.png",
+      "page": "https://arxiv.org/html/2611.37700v1",
+      "credit": "Haifeng Zhang and coauthors",
+      "alt": "RoboHome author figure shows whole-home scene construction and simulated robot demo generation.",
+      "kind": "author-figure",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 750,
+      "sourceSha256": "724901adc5356f46f9367593321528d37910f360704fc284795dc0a3ea73baa9",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "roboelo": {
+    "policy": {
+      "path": "/images/catalog/roboelo-policy.webp",
+      "original": "https://arxiv.org/html/2611.37509v1/fig4_method.png",
+      "page": "https://arxiv.org/html/2611.37509v1",
+      "credit": "Gang Yang and coauthors",
+      "alt": "Author method figure shows the policy–task score matrix and fitted capability/difficulty scale.",
+      "kind": "author-figure",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 473,
+      "sourceSha256": "cd26fb0012b0e178e7b9232f690bc05567dbc2055da0f15ed1a429a273093867",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "right-history-dexterous": {
+    "benchmark": {
+      "path": "/images/catalog/right-history-dexterous-benchmark.webp",
+      "original": "https://arxiv.org/html/2611.37173v1/overview.png",
+      "page": "https://arxiv.org/html/2611.37173v1",
+      "credit": "Ji Pei and coauthors",
+      "alt": "Author overview shows stages, dexterous hardware and offline comparison in the bimanual protocol.",
+      "kind": "author-figure",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 907,
+      "sourceSha256": "374f965c062ba770070e807c64e0ef1404f3926b53728c1fdeb25d4a8deeeaf8",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "bi-trace": {
+    "benchmark": {
+      "path": "/images/catalog/bi-trace-benchmark.webp",
+      "original": "https://arxiv.org/html/2611.37091v1/method-arch.png",
+      "page": "https://arxiv.org/html/2611.37091v1",
+      "credit": "Haodi Liu and coauthors",
+      "alt": "Bi-TRACE overview shows the independently evaluated mechanism, progress and precision stages.",
+      "kind": "author-figure",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 809,
+      "sourceSha256": "cf99ef8ef040ade0879d324c026cd8eb8f3305ac93edbb68fa717708baadda87",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "robomite": {
+    "benchmark": {
+      "path": "/images/catalog/robomite-benchmark.webp",
+      "original": "https://arxiv.org/html/2611.37041v1/_data.png",
+      "page": "https://arxiv.org/html/2611.37041v1",
+      "credit": "Shilin Ma and coauthors",
+      "alt": "Author data figure explains how multi-turn RoboMite tasks are generated, refined and annotated.",
+      "kind": "author-figure",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 511,
+      "sourceSha256": "eca5deaf1b8ff49dfb58c83200375cccc377118fb6c974c32425ed77befeec91",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "leaf-bench": {
+    "benchmark": {
+      "path": "/images/catalog/leaf-bench-benchmark.webp",
+      "original": "https://arxiv.org/html/2611.36670v1/lff-key-v3-desktop-cropped.png",
+      "page": "https://arxiv.org/html/2611.36670v1",
+      "credit": "Yuxiang Xie and coauthors",
+      "alt": "Author sequence shows the original attempt, diagnosed failure and subsequent recovery in representative LEAF tasks.",
+      "kind": "task-overview",
+      "reviewed": "2026-11-30",
+      "width": 1101,
+      "height": 1060,
+      "sourceSha256": "0892a4579dcf921553f5a3f866e87a52b83236f08024e59ba29d2665db01895a",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "touchatlas": {
+    "benchmark": {
+      "path": "/images/catalog/touchatlas-benchmark.webp",
+      "original": "https://arxiv.org/html/2611.37083v1/results_grid.png",
+      "page": "https://arxiv.org/html/2611.37083v1",
+      "credit": "Gongbo Yang and coauthors",
+      "alt": "World-registered pressure maps as touch accumulates on a desk, a chair and a tag board.",
+      "kind": "author-figure",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 635,
+      "sourceSha256": "546d7cb7a4f5df2cf8c258aa4d4ee05a0cabb6ca36c54b801c77a917c74d543a",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "libero-selftest": {
+    "benchmark": {
+      "path": "/images/catalog/libero-selftest-benchmark.webp",
+      "original": "https://arxiv.org/html/2611.35684v1/fig02_approach_contact.png",
+      "page": "https://arxiv.org/html/2611.35684v1",
+      "credit": "Qiancheng Zhou and coauthors",
+      "alt": "Author figure separates contact approach and boundary events in chunked manipulation.",
+      "kind": "author-figure",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 525,
+      "sourceSha256": "c5e99b5bcacf3d22d1f399834a322331f10895e0ae09816c7aa62c7e25e4a340",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
+  },
+  "robotrack": {
+    "policy": {
+      "path": "/images/catalog/robotrack-policy.webp",
+      "original": "https://arxiv.org/html/2611.35306v1/teaser_branded.png",
+      "page": "https://arxiv.org/html/2611.35306v1",
+      "credit": "Vincent Shao and coauthors",
+      "alt": "RoboTrack author overview shows object point tracks in robot manipulation video.",
+      "kind": "author-figure",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 1036,
+      "sourceSha256": "fa40ba028f4de61150a7994d9a4adaf1be9a87c99cd2fc6f6fe73ce84fce817e",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    },
+    "benchmark": {
+      "path": "/images/catalog/robotrack-benchmark.webp",
+      "original": "https://arxiv.org/html/2611.35306v1/benchmark_examples_styled.png",
+      "page": "https://arxiv.org/html/2611.35306v1",
+      "credit": "Vincent Shao and coauthors",
+      "alt": "RoboTrack-Bench examples from each of the four real video collection sources.",
+      "kind": "task-overview",
+      "reviewed": "2026-11-30",
+      "width": 1450,
+      "height": 776,
+      "sourceSha256": "1d23d8d8ac21f54158dd79f4fea1055c860666484dbacd446ec7916457554112",
+      "note": "Author figure, optimized for the catalog. Original rights retained."
+    }
   }
 }

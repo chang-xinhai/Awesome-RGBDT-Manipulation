@@ -1,7 +1,82 @@
 {
   "purpose": "Official sources for future reviewed updates; no automatic publishing",
-  "reviewed": "2026-11-28",
+  "reviewed": "2026-11-30",
   "sources": [
+    {
+      "work": "cogact2",
+      "kind": "project",
+      "url": "https://microsoft.github.io/CogACT2/"
+    },
+    {
+      "work": "cogact2",
+      "kind": "code",
+      "url": "https://github.com/microsoft/cogact2"
+    },
+    {
+      "work": "compass-field",
+      "kind": "project",
+      "url": "https://compass-field.github.io/"
+    },
+    {
+      "work": "parvulus",
+      "kind": "project",
+      "url": "https://aasivas.github.io/Parvulus/"
+    },
+    {
+      "work": "parvulus",
+      "kind": "code",
+      "url": "https://github.com/aasivas/Parvulus"
+    },
+    {
+      "work": "metric-vla",
+      "kind": "project",
+      "url": "https://colin-de.github.io/Metric-VLA/"
+    },
+    {
+      "work": "m-wam",
+      "kind": "project",
+      "url": "https://whuzhaodingyi.github.io/M-WAM/"
+    },
+    {
+      "work": "roboelo",
+      "kind": "project",
+      "url": "https://lalayang123456-ctrl.github.io/roboelo-web/"
+    },
+    {
+      "work": "codex-bimanual",
+      "kind": "project",
+      "url": "https://ningzesun.github.io/codex/"
+    },
+    {
+      "work": "leaf-bench",
+      "kind": "project",
+      "url": "https://peter-cuhk.github.io/LEAF/"
+    },
+    {
+      "work": "leap-lean-policy",
+      "kind": "project",
+      "url": "https://lean-as-policy.github.io/"
+    },
+    {
+      "work": "stage-by-stage",
+      "kind": "code",
+      "url": "https://github.com/embodied-manipulation/stage-robotics"
+    },
+    {
+      "work": "libero-selftest",
+      "kind": "code",
+      "url": "https://github.com/ershiyidian/libero-selftest"
+    },
+    {
+      "work": "robotrack",
+      "kind": "project",
+      "url": "https://robotrack.allen.ai"
+    },
+    {
+      "work": "robotrack",
+      "kind": "code",
+      "url": "https://github.com/allenai/robotrack"
+    },
     {
       "work": "rle-bench",
       "kind": "project",

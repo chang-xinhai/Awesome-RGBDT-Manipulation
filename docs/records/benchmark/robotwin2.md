@@ -105,3 +105,7 @@ Automated dual-arm task/data generation with embodiment-adaptive experts, 50 tas
 3. [Official repository](https://github.com/robotwin-Platform/RoboTwin) — Current public repository; implementation scope may differ from paper.
 4. [Official implementation / documentation](https://github.com/robotwin-Platform/RoboTwin/blob/main/scripts/requirements.txt) — Current released simulator dependency pin.
 5. [Data collection method and scope](https://arxiv.org/abs/2506.18088) — Original task-program generation and embodiment-adaptation sections; MLLM generates programs while cuRobo plans robot motion.
+6. [Scope-specific SAVE-WAM external experiments](https://arxiv.org/html/2611.36361v1)
+7. [Scope-specific M-WAM external experiments](https://arxiv.org/html/2611.37674v1)
+8. [Scope-specific CoDex external experiments](https://arxiv.org/html/2611.37396v1)
+9. [RoboElo cross-benchmark meta-analysis](https://arxiv.org/html/2611.37509v1)

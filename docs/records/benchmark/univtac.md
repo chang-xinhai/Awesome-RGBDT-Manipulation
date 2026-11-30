@@ -65,3 +65,4 @@ Contact-rich data synthesis, tactile representation learning and an eight-task c
 3. [Official repository](https://github.com/univtac/UniVTAC) — Current public repository; implementation scope may differ from paper.
 4. [Official source](https://github.com/univtac/UniVTAC/blob/main/LICENSE) — License text read directly; code license does not automatically cover models, data or simulator.
 5. [Data collection method and scope](https://arxiv.org/abs/2602.10093) — Original method/data protocol reviewed for the collection mechanism. Data volume, evaluation rollouts and downstream training remain separate; undisclosed or unresolved interfaces are labeled explicitly.
+6. [MXI-ReTac external tactile evaluation](https://arxiv.org/html/2611.37034v1) — Independent evaluation uses a selected task subset. The upstream release scope and official result set are separate.

@@ -185,3 +185,6 @@ Language-conditioned manipulation suites for controlled knowledge-transfer studi
 3. [Official repository](https://github.com/Lifelong-Robot-Learning/LIBERO) — Current public repository; implementation scope may differ from paper.
 4. [Official implementation / documentation](https://github.com/Lifelong-Robot-Learning/LIBERO/blob/master/libero/libero/benchmark/libero_suite_task_map.py) — Complete official suite map; counts scoped explicitly.
 5. [Data collection method and scope](https://arxiv.org/abs/2306.03310) — Original data-collection section: 3Dconnexion SpaceMouse; not inferred from another benchmark comparison table.
+6. [Separate LIBERO-Pose extension](https://arxiv.org/html/2611.37830v1)
+7. [Separate LEAF benchmark based on LIBERO](https://arxiv.org/html/2611.36670v1)
+8. [Separate LIBERO-SelfTest diagnostic extension](https://arxiv.org/html/2611.35684v1)

@@ -35,9 +35,9 @@ Holds a patch-conditioned action head fixed to compare visual encoders across eg
 | Evaluation domain | Simulation |
 | Embodiment | Dexterous hand · Bimanual · Parallel-jaw gripper |
 | Release: code | Available — RoboTwin and RoboCasa training and evaluation guides [2](https://github.com/KolaKivy/HIVE-Bench#readme)  |
-| Release: weights | Author model collection; checkpoint scope varies by encoder and benchmark track [2](https://github.com/KolaKivy/HIVE-Bench#readme)  |
-| Release: data | Author data collection links and release metadata [2](https://github.com/KolaKivy/HIVE-Bench#readme)  |
-| Release: license | Check source and individual third-party components [2](https://github.com/KolaKivy/HIVE-Bench#readme)  |
+| Release: weights | Available — public .pt encoder/policy checkpoints and configurations for published tracks [2](https://github.com/KolaKivy/HIVE-Bench#readme) [4](https://huggingface.co/zhengtu666/HIVE-Bench/tree/main)  |
+| Release: data | Available — public trajectory PKLs and archives in the author dataset [2](https://github.com/KolaKivy/HIVE-Bench#readme) [3](https://huggingface.co/datasets/zhengtu666/HIVE-Bench-Data/tree/main)  |
+| Release: license | Author Hugging Face data/model cards use MIT; third-party components and simulator assets retain their terms [2](https://github.com/KolaKivy/HIVE-Bench#readme) [3](https://huggingface.co/datasets/zhengtu666/HIVE-Bench-Data/tree/main) [4](https://huggingface.co/zhengtu666/HIVE-Bench/tree/main)  |
 | Release: notes | Paper or official project reviewed. Code, weights and data are tracked independently. [2](https://github.com/KolaKivy/HIVE-Bench#readme)  |
 
 **Task names — Examples from the two suites. Encoder and ablation counts are not task counts.:**
@@ -55,3 +55,5 @@ Holds a patch-conditioned action head fixed to compare visual encoders across eg
 
 1. [Original paper and evaluation settings](https://arxiv.org/html/2611.30813v1)
 2. [Public implementation, evaluation families, data and model bundle links](https://github.com/KolaKivy/HIVE-Bench#readme)
+3. [Author dataset files](https://huggingface.co/datasets/zhengtu666/HIVE-Bench-Data/tree/main) — Public, MIT-labeled file manifest includes trajectory PKLs and task archives. Upstream simulator assets carry separate terms.
+4. [Author model files](https://huggingface.co/zhengtu666/HIVE-Bench/tree/main) — Public model repository lists actual .pt files and encoder configurations. Availability varies by encoder/track.
