@@ -49,3 +49,5 @@ Builds an interaction-ready articulated object and aligned 3D hand motion from a
 1. [Primary paper and author experiments](https://arxiv.org/html/2609.19119v1)
 2. [Official source and environment dependencies](https://github.com/brains-bots-n-behavior/track-articulate-act)
 3. [Author visualization and contact replay](https://track-articulate-act.github.io/)
+4. [Related RGB articulation affordance estimation using egocentric hand motion supervision.](https://arxiv.org/html/2612.04728v1) — Independent publication or evaluation, not an upstream leaderboard update.
+5. [Related object-centric hand reconstruction with downstream robot retargeting.](https://hand2robot.github.io/) — Independent publication or evaluation, not an upstream leaderboard update.

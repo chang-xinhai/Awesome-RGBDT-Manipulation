@@ -15158,5 +15158,468 @@
       "sourceSha256": "1d23d8d8ac21f54158dd79f4fea1055c860666484dbacd446ec7916457554112",
       "note": "Author figure, optimized for the catalog. Original rights retained."
     }
+  },
+  "slam3r-v2": {
+    "policy": {
+      "path": "/images/catalog/slam3r-v2-policy.webp",
+      "original": "https://arxiv.org/html/2612.05911v1/fig/teaser_v0.png",
+      "page": "https://arxiv.org/html/2612.05911v1#S0.F1",
+      "credit": "Yuzheng Liu, Siyan Dong and coauthors",
+      "alt": "Indoor and outdoor point-map reconstructions from monocular videos, with camera trajectories.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-04",
+      "width": 1320,
+      "height": 741,
+      "sourceSha256": "0e4f9e77a5824deae9db8170e8cc55335287db7772cb36f0534e2d466fa88c90",
+      "note": "Published author example optimized for the catalog; original rights retained."
+    }
+  },
+  "cr-gs-slam": {
+    "policy": {
+      "path": "/images/catalog/cr-gs-slam-policy.webp",
+      "original": "https://arxiv.org/html/2612.06255v1/figures/system_overview.png",
+      "page": "https://arxiv.org/html/2612.06255v1",
+      "credit": "Gaia Borghi, João Carlos Virgolino Soares and Claudio Semini",
+      "alt": "RGB-D registration, photometric tracking and motion priors undergo reliability correction before fusion.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 567,
+      "sourceSha256": "e82e66c1fb32cff2675568627ed7ecfa0334f77c25ff865af7d53c123f087896",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "stagecraft": {
+    "policy": {
+      "path": "/images/catalog/stagecraft-policy.webp",
+      "original": "https://arxiv.org/html/2612.04330v1/eva-env-rsi-architecture.png",
+      "page": "https://arxiv.org/html/2612.04330v1",
+      "credit": "Yang Yi and coauthors",
+      "alt": "Reconstruction from observations, rehearsal and revision, followed by gated execution.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 700,
+      "sourceSha256": "3a3d8c16610ccd2ad3a6ba4bb633867c4581f33450e13e76df3d6513ef1ab0ad",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "wand3d": {
+    "policy": {
+      "path": "/images/catalog/wand3d-policy.webp",
+      "original": "https://arxiv.org/html/2612.04817v1/method_overview_v5.png",
+      "page": "https://arxiv.org/html/2612.04817v1",
+      "credit": "Cheng Niu and Sheng-Jen Hsieh",
+      "alt": "Arm-as-wand camera calibration and projective lifting into a robot-frame feature volume.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 860,
+      "height": 405,
+      "sourceSha256": "1ab50968da523c48e57c963c801d866ca1754059dbb894bc1a6ccc7e733ce84a",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "egoart": {
+    "policy": {
+      "path": "/images/catalog/egoart-policy.webp",
+      "original": "https://arxiv.org/html/2612.04728v1/teaser.png",
+      "page": "https://arxiv.org/html/2612.04728v1",
+      "credit": "Andrew Sangwoo Ye, Jiaqi Chen, Marc Pollefeys and Taein Kwon",
+      "alt": "How 2D egocentric hand tracks and 3D articulation labels support a model that predicts a laptop hinge from RGB.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-04",
+      "width": 1250,
+      "height": 1013,
+      "sourceSha256": "9f72a25e749c5ca2199cba6d60516bdadad87b6d02603866a5b47444dd169278",
+      "note": "Published author example optimized for the catalog; original rights retained."
+    }
+  },
+  "catch-hoi": {
+    "policy": {
+      "path": "/images/catalog/catch-hoi-policy.webp",
+      "original": "https://arxiv.org/html/2611.40662v1/fig/fig2_overall_pipeline.jpg",
+      "page": "https://arxiv.org/html/2611.40662v1",
+      "credit": "Sangjun Noh and coauthors",
+      "alt": "Context encoding, hand and object streams in the diffusion model, and contact-guided refinement.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 621,
+      "sourceSha256": "22f5dbf4cbe9537b1a17e14d44ffbc1c12f2f83b384bd72caa8c7c3137cf698c",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "s3al": {
+    "policy": {
+      "path": "/images/catalog/s3al-policy.webp",
+      "original": "https://arxiv.org/html/2611.38666v1/overview_annotation.png",
+      "page": "https://arxiv.org/html/2611.38666v1",
+      "credit": "Weibo Li and coauthors",
+      "alt": "Pretrained hand, depth and mesh priors produce candidate estimates before contact-aware refinement and video filtering.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 498,
+      "sourceSha256": "0ca917e6188d905a58dccc806089d6464c3f3542c411147b411431cad3de2334",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "tachinpose-vet": {
+    "policy": {
+      "path": "/images/catalog/tachinpose-vet-policy.webp",
+      "original": "https://arxiv.org/html/2612.04906v1/fig02_architecture_compact.png",
+      "page": "https://arxiv.org/html/2612.04906v1",
+      "credit": "Baojun Guo and coauthors",
+      "alt": "Stereo hand tracking augmented with wrist-local electromagnetic observations and hand-glove tactile channels.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 792,
+      "sourceSha256": "99bf6d82dac6fd81592e4f5e546933a369bb63f58e357f4d6e440a4e275c9e9e",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    },
+    "benchmark": {
+      "path": "/images/catalog/tachinpose-vet-benchmark.webp",
+      "original": "https://arxiv.org/html/2612.04906v1/fig_data_collection.png",
+      "page": "https://arxiv.org/html/2612.04906v1",
+      "credit": "Baojun Guo and coauthors",
+      "alt": "Synchronized motion-capture setup and wearable tactile and electromagnetic instrumentation.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 861,
+      "sourceSha256": "34fa8dd4872a8add8724e778b9078509eab7f7ce009be85e89ed022398e50e2d",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "dexhoi": {
+    "benchmark": {
+      "path": "/images/catalog/dexhoi-benchmark.webp",
+      "original": "https://arxiv.org/html/2611.39826v1/object.png",
+      "page": "https://arxiv.org/html/2611.39826v1",
+      "credit": "Leiyao Cui, Lifang Liang, Lecheng Ruan and Zihang Zhao",
+      "alt": "The authors’ manipulated object collection and object scans.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-04",
+      "width": 396,
+      "height": 254,
+      "sourceSha256": "048806077b6348f1ff453b3cd9fad44d57d373ec7355e66c97ed6a460702b145",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "dexunison": {
+    "benchmark": {
+      "path": "/images/catalog/dexunison-benchmark.webp",
+      "original": "https://arxiv.org/html/2612.03165v1/fig_teaser_ace.png",
+      "page": "https://arxiv.org/html/2612.03165v1",
+      "credit": "Zhongjin Luo and coauthors",
+      "alt": "Author examples spanning industrial, office, domestic and recreation dexterous tasks.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-04",
+      "width": 1200,
+      "height": 820,
+      "sourceSha256": "a8f481232b5c7716c8053f78c682d484307afd30e0ab99516cd0233eaa0569f2",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "finest": {
+    "benchmark": {
+      "path": "/images/catalog/finest-benchmark.webp",
+      "original": "https://arxiv.org/html/2612.04960v1/fig2.png",
+      "page": "https://arxiv.org/html/2612.04960v1",
+      "credit": "FINEST authors",
+      "alt": "Author task suite with regular solids, connector insertion and assembly stages.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-04",
+      "width": 688,
+      "height": 327,
+      "sourceSha256": "19ccba58e05ebbdd9f63036c4190ee3474b8865242d130ae66d18f46841b7592",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "seeingtouch": {
+    "policy": {
+      "path": "/images/catalog/seeingtouch-policy.webp",
+      "original": "https://arxiv.org/html/2612.06044v1/fig2_method.png",
+      "page": "https://arxiv.org/html/2612.06044v1",
+      "credit": "Zhiyuan Zhang and coauthors",
+      "alt": "Conventional sensor-encoder fusion compared with camera-visible tactile rendering and the training-only prediction branch.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 860,
+      "height": 327,
+      "sourceSha256": "ec514e39ce4dacd6c6385a8cfbb5fb51bd03da63e67bbeafcdce8dbfb73fb545",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "guidedvtla": {
+    "policy": {
+      "path": "/images/catalog/guidedvtla-policy.webp",
+      "original": "https://arxiv.org/html/2612.05631v1/Figure2.png",
+      "page": "https://arxiv.org/html/2612.05631v1",
+      "credit": "Shengqi Xu and coauthors",
+      "alt": "Slow contact-aware routing, fast refinement and the temporal dynamics of optical tactile images.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 618,
+      "sourceSha256": "b6592f483c9b7c2343060777cc0dd267ee54bf1132747de653675f712616175c",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "contact-wam": {
+    "policy": {
+      "path": "/images/catalog/contact-wam-policy.webp",
+      "original": "https://arxiv.org/html/2612.01086v1/architecture_diagram_v8.png",
+      "page": "https://arxiv.org/html/2612.01086v1",
+      "credit": "Arman Akbari and coauthors",
+      "alt": "A transformer and tactile expert integrate appearance, semantics, geometry, touch and action channels.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 682,
+      "sourceSha256": "059bc182ae21eeaa974f5f2be02c639fc455e39b52138254a2fac1b5bfd9ad7a",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "tacmi": {
+    "policy": {
+      "path": "/images/catalog/tacmi-policy.webp",
+      "original": "https://arxiv.org/html/2612.05625v1/teaser.png",
+      "page": "https://arxiv.org/html/2612.05625v1",
+      "credit": "Takuma Tsukakoshi and coauthors",
+      "alt": "Frozen action candidates compared against force-and-tactile demonstrations in an external retrieval verifier.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 545,
+      "height": 605,
+      "sourceSha256": "1512b0d910b36fbfe85ebdf125e83858a361d0083148c9907b554ef4bd5d57d5",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "dexify": {
+    "policy": {
+      "path": "/images/catalog/dexify-policy.webp",
+      "original": "https://sanbens.github.io/dexify/static/web/method4.png?v=d12d",
+      "page": "https://sanbens.github.io/dexify/",
+      "credit": "Tenghui Wang and coauthors",
+      "alt": "A differentiable world model propagates gradients through consecutive dexterous hand–object states.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 587,
+      "sourceSha256": "5fe9dd389097c17ff667ff019c3331bffae861826b3580c628b3018190ecc971",
+      "note": "Author project method figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "toccata": {
+    "policy": {
+      "path": "/images/catalog/toccata-policy.webp",
+      "original": "https://arxiv.org/pdf/2612.06199v1#page=1",
+      "page": "https://arxiv.org/html/2612.06199v1",
+      "credit": "Tianhao Zang and coauthors",
+      "alt": "Author overview: human hand–object motion references train one tracker, which runs with various objects and physics.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 888,
+      "height": 331,
+      "sourceSha256": "256e28689069408e0f92327ebadb60d956fe859d459492b2a0b46ac0af47efc1",
+      "note": "Cropped from the authors’ figure in arXiv’s paper PDF for card legibility. Original rights retained."
+    }
+  },
+  "dexfaith": {
+    "policy": {
+      "path": "/images/catalog/dexfaith-policy.webp",
+      "original": "https://arxiv.org/pdf/2612.01407v1#page=1",
+      "page": "https://arxiv.org/html/2612.01407v1",
+      "credit": "Ruitong Tian and coauthors",
+      "alt": "Monocular reference, metric scene alignment and verification of dexterous robot replay candidates.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 830,
+      "height": 205,
+      "sourceSha256": "298db324c1ea61cd4a2ec428831b92312e8cdd5366ee94982cc80ac8f29ea5d5",
+      "note": "Cropped from the authors’ figure in arXiv’s paper PDF for card legibility. Original rights retained."
+    }
+  },
+  "hand2robot-4d": {
+    "policy": {
+      "path": "/images/catalog/hand2robot-4d-policy.webp",
+      "original": "https://arxiv.org/html/2610.15769v1/hoi.png",
+      "page": "https://arxiv.org/html/2610.15769v1",
+      "credit": "Zetao Du and coauthors",
+      "alt": "Object trajectory recovery, object-centric hand contact refinement, and retargeting for downstream robot policy learning.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 810,
+      "sourceSha256": "80cbd75dc5666bd240ac74b33ba13aa13a042a955eaa775bc7251b6a87f14309",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "map2slam": {
+    "policy": {
+      "path": "/images/catalog/map2slam-policy.webp",
+      "original": "https://robbyant-research.github.io/Map2SLAM/assets/images/pipeline_v2.png",
+      "page": "https://robbyant-research.github.io/Map2SLAM/",
+      "credit": "Jian Gao and coauthors",
+      "alt": "Streaming frame-to-map tracking followed by place recognition and loop-driven map revision.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 469,
+      "sourceSha256": "d45b97554ce8a3c2e42149e2a0f68e0b4b1ab73e5d43d25e737843ad1d93b5fe",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "stereohand": {
+    "policy": {
+      "path": "/images/catalog/stereohand-policy.webp",
+      "original": "https://stereohand.github.io/assets/figures/method.webp",
+      "page": "https://stereohand.github.io/",
+      "credit": "Kerui Ren and coauthors",
+      "alt": "Joint metric camera-space hand reconstruction and world-space stereo tracking.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 697,
+      "sourceSha256": "7539c7b41ac23ad5e244089c14778f275ffb8d71894a56a5acd839236e4f418f",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "handquery": {
+    "policy": {
+      "path": "/images/catalog/handquery-policy.webp",
+      "original": "https://reconworldlab.github.io/handquery/static/images/pipeline.png",
+      "page": "https://reconworldlab.github.io/handquery/",
+      "credit": "Yi Gu and coauthors",
+      "alt": "Multiview hand features decoded by vertex queries into a temporally consistent hand mesh.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 494,
+      "sourceSha256": "77a76e74253f90213c801c05f7870f6c12c1a1b9cb9d19bea228e76856276b6a",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "tac-hoi": {
+    "policy": {
+      "path": "/images/catalog/tac-hoi-policy.webp",
+      "original": "https://arxiv.org/html/2611.26764v1/method_overview.png",
+      "page": "https://arxiv.org/html/2611.26764v1",
+      "credit": "Jackson Codd, Haoyu Li and Xianyi Cheng",
+      "alt": "Hand, object and camera initialization with occlusion-aware and tactile geometric refinement.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 696,
+      "height": 300,
+      "sourceSha256": "fb6652ff28d0eec45ed65a135d21f61b2f400abe2260c658b82eb936bb40fa75",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "gelslam": {
+    "policy": {
+      "path": "/images/catalog/gelslam-policy.webp",
+      "original": "https://joehjhuang.github.io/gelslam/static/method_figure.jpg?v=2",
+      "page": "https://joehjhuang.github.io/gelslam/",
+      "credit": "Hung-Jui Huang, Mohammad Amin Mirzaee, Michael Kaess and Wenzhen Yuan",
+      "alt": "Normal and curvature observations guide tactile tracking, loop closure and tactile surface reconstruction.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 935,
+      "height": 1060,
+      "sourceSha256": "40e0b80d9f147b3c4469bc63eff734ce25a092921883841853b8ce4814070d18",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "demo2skill": {
+    "policy": {
+      "path": "/images/catalog/demo2skill-policy.webp",
+      "original": "https://orangerangeangenge.github.io/Demo2Skill/assets/method-skill-dark.webp",
+      "page": "https://orangerangeangenge.github.io/Demo2Skill/",
+      "credit": "Zijian Xiao and coauthors",
+      "alt": "Author pipeline for demo motion decomposition, dexterous trajectory refinement and reusable skills.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 597,
+      "sourceSha256": "5f0c926d5201a09db430f408521cee8d405b62f8c96fe3ab403fcf3831853d61",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "dexmimicanything": {
+    "policy": {
+      "path": "/images/catalog/dexmimicanything-policy.webp",
+      "original": "https://arxiv.org/html/2611.39288v1/figures/dma_overview_v23.png",
+      "page": "https://arxiv.org/html/2611.39288v1",
+      "credit": "Han Yang and coauthors",
+      "alt": "Retargeted human motion from DexEmpla feeds model-based RL and subsequent real robot deployment.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 678,
+      "sourceSha256": "1b0a661815705bf3762fb6dd5e60d2b731e9d55c3d98c3b47496a23b1f924272",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "dexwm-bench": {
+    "benchmark": {
+      "path": "/images/catalog/dexwm-bench-benchmark.webp",
+      "original": "https://arxiv.org/html/2611.38699v1/dexworld-bench-teasor-arxiv.png",
+      "page": "https://arxiv.org/html/2611.38699v1",
+      "credit": "Xinyi Chen and coauthors",
+      "alt": "Three evaluation branches for control fidelity, hand–object interaction and downstream action decoding.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 675,
+      "sourceSha256": "2afe0cfff5ea2088e34bec99d5a197c52216771635fbee252aaab1a150ebb85f",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "rosetta-touch": {
+    "benchmark": {
+      "path": "/images/catalog/rosetta-touch-benchmark.webp",
+      "original": "https://arxiv.org/html/2611.41552v1/teaser.png",
+      "page": "https://arxiv.org/html/2611.41552v1",
+      "credit": "Jingchao Hou and coauthors",
+      "alt": "The same contact on DIGIT, GelSight Mini and Daimon, alongside the matched force trace.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-04",
+      "width": 715,
+      "height": 308,
+      "sourceSha256": "0a1ac88529ee7fecce1d85899ccd8cfb735dcecdb1fe556d1e414e2f69d8407c",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "cats": {
+    "policy": {
+      "path": "/images/catalog/cats-policy.webp",
+      "original": "https://arxiv.org/html/2611.38632v1/figures/image.png",
+      "page": "https://arxiv.org/html/2611.38632v1",
+      "credit": "Zhuoran Li and coauthors",
+      "alt": "From RGB-D demonstration-derived context to stage-specific tactile supervision and compiled robot execution.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 1440,
+      "height": 797,
+      "sourceSha256": "78361fb8c5ff5f8b37fbd7183cf7616ac817b5b1ec161f46f78b547fe95061b6",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "kinefuse": {
+    "policy": {
+      "path": "/images/catalog/kinefuse-policy.webp",
+      "original": "https://arxiv.org/html/2607.14842v1/fig/f2_overview.png",
+      "page": "https://arxiv.org/html/2607.14842v1",
+      "credit": "Chanyoung Ahn, Jaesung Lee, Sungwoo Park and Donghyun Hwang",
+      "alt": "FoundationPose visual encodings fused with finger-level force, contact and configuration tokens.",
+      "kind": "architecture",
+      "reviewed": "2026-12-04",
+      "width": 1158,
+      "height": 438,
+      "sourceSha256": "aba179c0a90fc8e51c063b43080e57b89f28d1369e84dbf0083f6ecdf1896bc9",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
   }
 }

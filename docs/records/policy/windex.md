@@ -48,3 +48,5 @@ Recovers metric world-frame hand trajectories from synchronized fisheye stereo a
 
 1. [Primary paper and author experiments](https://arxiv.org/html/2611.21143v1)
 2. [Author capture, world tracking and robot teleoperation examples](https://fruitrabbit.github.io/WinDEX/)
+3. [Related calibrated stereo hand reconstruction project with public code and checkpoint.](https://stereohand.github.io/) — Independent publication or evaluation, not an upstream leaderboard update.
+4. [Related multiview hand reconstruction with author checkpoint; independent of WinDEX release.](https://reconworldlab.github.io/handquery/) — Independent publication or evaluation, not an upstream leaderboard update.

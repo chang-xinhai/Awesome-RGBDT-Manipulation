@@ -49,3 +49,5 @@ Builds trackable mesh surfaces in real time from RGB-D for downstream geometry q
 1. [Primary paper and author experiments](https://arxiv.org/html/2611.23935v1)
 2. [Runnable implementation and live camera workflow](https://github.com/edward62740/Facet-SLAM#readme)
 3. [Author licensing notice and third-party components](https://github.com/edward62740/Facet-SLAM#licence-and-acknowledgements)
+4. [Related measured-depth SLAM robustness study.](https://arxiv.org/abs/2612.06255) — Independent publication or evaluation, not an upstream leaderboard update.
+5. [Related monocular reconstruction and loop refinement; its current author repository is a publication tracker.](https://github.com/PKU-VCL-3DV/SLAM3R-V2) — Independent publication or evaluation, not an upstream leaderboard update.

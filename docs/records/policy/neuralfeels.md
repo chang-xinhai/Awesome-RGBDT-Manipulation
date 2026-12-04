@@ -51,3 +51,5 @@ Fuses RGB-D, tactile images and joint states to track handled objects and recons
 3. [Actual archive inventory and dataset metadata](https://huggingface.co/datasets/suddhu/Feelsight/tree/main)
 4. [Actual sim and real tactile transformer files](https://huggingface.co/suddhu/tactile_transformer/tree/main)
 5. [Author primary project and physical/virtual interaction demonstrations](https://suddhu.github.io/neural-feels/)
+6. [Related published tactile-only object mapper with public tactile tracking/reconstruction data.](https://joehjhuang.github.io/gelslam/) — Independent publication or evaluation, not an upstream leaderboard update.
+7. [Related vision and sparse haptic in-hand pose tracking under occlusion.](https://cold-young.github.io/kine-fuse/) — Independent publication or evaluation, not an upstream leaderboard update.

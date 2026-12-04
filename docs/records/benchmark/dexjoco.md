@@ -66,3 +66,5 @@ Task-oriented arm-hand benchmark emphasizing tool use, bimanual coordination, lo
 3. [Official repository](https://github.com/brave-eai/dexjoco) — Current public repository; implementation scope may differ from paper.
 4. [Official source](https://github.com/brave-eai/dexjoco/blob/main/dexjoco/pyproject.toml) — MuJoCo==3.4.0 pin read from actual package dependency.
 5. [Data collection method and scope](https://arxiv.org/abs/2605.16257) — Original method/data protocol reviewed for the collection mechanism. Data volume, evaluation rollouts and downstream training remain separate; undisclosed or unresolved interfaces are labeled explicitly.
+6. [Related independent dexterous world-model interaction and decoding benchmark.](https://arxiv.org/abs/2611.38699) — Independent publication or evaluation, not an upstream leaderboard update.
+7. [Related independent dexterous simulation benchmark and data engine.](https://dexunison.github.io/) — Independent publication or evaluation, not an upstream leaderboard update.

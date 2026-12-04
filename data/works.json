@@ -1,5 +1,2745 @@
 [
   {
+    "id": "slam3r-v2",
+    "name": "SLAM3R-V2",
+    "title": "SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Builds dense maps from monocular RGB and revises accumulated drift when a camera revisits mapped areas.",
+    "institution": "Peking University and The University of Hong Kong",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.05911",
+      "repo": "https://github.com/PKU-VCL-3DV/SLAM3R-V2"
+    },
+    "release": {
+      "code": "Announced — author repository is README-only; no implementation verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.05911v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/PKU-VCL-3DV/SLAM3R-V2",
+        "label": "Author repository contents at review",
+        "fields": [
+          "release.code"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Scene-localization and geometry tool for downstream applications. Depth and point maps are inferred from RGB. No closed-loop manipulation policy is evaluated."
+    ],
+    "verified": "2026-12-04",
+    "model": {
+      "role": "Dense scene reconstruction and localization",
+      "family": "Feed-forward monocular dense SLAM",
+      "baseModel": "Updated SLAM3R Image-to-Points and Local-to-World with a Global-to-Closure module",
+      "modelSize": "Not reported",
+      "inputs": "Sequential monocular RGB video.",
+      "outputs": "Camera trajectory and dense point-map reconstruction with revisit-based correction.",
+      "trainingMethod": "A common transformer backbone receives module-specific adaptation. Global drift is corrected through a hierarchical feed-forward refinement.",
+      "trainingData": "Paper distinguishes the training sources of individual components and the held-out reconstruction evaluations.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "The paper evaluates camera trajectory and scene reconstruction on multiple indoor and outdoor datasets."
+    },
+    "relatedIds": [
+      "facet-slam"
+    ]
+  },
+  {
+    "id": "cr-gs-slam",
+    "name": "CR-GS SLAM",
+    "title": "Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Downweights unreliable RGB-D registration constraints before integrating a Gaussian scene map.",
+    "institution": "Italian Institute of Technology",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Depth"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06255"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.06255v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Uses sensor depth. OpenLORIS and TUM RGB-D evidence is about tracking and mapping in degenerate scenes. No manipulation rollout is reported."
+    ],
+    "verified": "2026-12-04",
+    "model": {
+      "role": "Dense RGB-D SLAM for scenes with poor texture or geometry",
+      "family": "Cluster-robust registration and Gaussian mapping",
+      "baseModel": "G-ICP, map-to-frame photometric residuals and constant-velocity prediction",
+      "modelSize": "Not reported",
+      "inputs": "RGB-D frames and the previously estimated map and camera states.",
+      "outputs": "Estimated camera poses, registration reliability and updated Gaussian scene geometry.",
+      "trainingMethod": "Analytic residual and confidence correction over image tiles and innovation checks.",
+      "trainingData": "No task-policy training.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "27 FPS on the authors’ laptop GPU",
+      "evaluation": "TUM RGB-D and OpenLORIS scene sequences. The paper reports the largest corridor gains separately from the remaining sequences."
+    },
+    "relatedIds": [
+      "facet-slam",
+      "slam3r-v2"
+    ]
+  },
+  {
+    "id": "stagecraft",
+    "name": "StageCraft",
+    "title": "Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation",
+    "date": "2026-12-02",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "agent-rsi-icl",
+      "rgbd-3d"
+    ],
+    "resourceType": "policy",
+    "summary": "Lets a manipulation agent rehearse in a reconstructed scene, inspect failures and revise the scene or motion before guarded execution.",
+    "institution": "Beihang University",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [
+      "Bimanual",
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.04330",
+      "code": "https://github.com/yy-yi/StageCraft"
+    },
+    "release": {
+      "code": "Available — author tools, runtime integrations and configuration",
+      "weights": "No StageCraft-specific trained checkpoint; external models required",
+      "data": "Public evaluation summaries and implementation examples; full recorded archive not verified",
+      "license": "Apache-2.0 for original repository; separate third-party notices",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.04330v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/yy-yi/StageCraft#readme",
+        "label": "Runnable author package and external requirements",
+        "fields": [
+          "release.code"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Depth Anything 3 infers depth from the calibrated RGB views; there is no depth-sensor input. Rehearsal and source execution are simulation stages in the reported RoboDojo aggregate, and reusable state/assets change without weight updates."
+    ],
+    "verified": "2026-12-04",
+    "policy": {
+      "family": "Observation-grounded agentic reconstruction and guarded task execution",
+      "baseModel": "GPT-6 Astra, Depth Anything 3 and SAM 3 with RoboDojo and rehearsal integration",
+      "modelSize": "Not reported",
+      "inputs": "Calibrated head and wrist RGB, task instructions and current robot state; depth is predicted by DA3.",
+      "outputs": "Candidate arm/gripper trajectories, repaired articulated scene state and reusable skill assets.",
+      "trainingMethod": "Training-free observe–reconstruct–rehearse–revise loop with source freshness and velocity checks.",
+      "trainingData": "No policy training corpus. Repository provides configurations and released evaluation summaries.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Succeeded on 21 of 46 layout-0/seed-0 benchmark instances spanning 34 task families. Rehearsal represented 61.6% of logged control steps."
+    },
+    "relatedIds": [
+      "robodojo",
+      "artreveal",
+      "support2sim"
+    ]
+  },
+  {
+    "id": "wand3d",
+    "name": "Wand3D",
+    "title": "Wand3D: Arm-as-Wand Calibration and Canonical 3D Lifting for Camera-Transferable Robot Manipulation",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "rgbd-3d",
+      "visual-precision-rl"
+    ],
+    "resourceType": "policy",
+    "summary": "Calibrates a moved camera from a robot-arm sweep and preserves the policy’s canonical 3D observation frame.",
+    "institution": "Texas A&M University",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Depth",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.04817"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.04817v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Results are simulation-only. Depth is supplied by the simulated cameras; external placement is estimated at test time without policy updates."
+    ],
+    "verified": "2026-12-04",
+    "policy": {
+      "family": "Camera-transferable 3D visuomotor policy",
+      "baseModel": "Arm-as-wand extrinsic calibration and robot-frame feature lifting",
+      "modelSize": "Not reported",
+      "inputs": "External and wrist RGB-D observations, robot kinematics and image observations of an initial calibration sweep.",
+      "outputs": "Closed-loop manipulation actions from a fixed policy operating on aligned robot-frame visual features.",
+      "trainingMethod": "Train over a range of source camera placements; recover target extrinsics with a task-independent arm sweep without fine-tuning.",
+      "trainingData": "RLBench demonstrations in the training camera range.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Five RLBench tasks over 40 new camera placements. Average success 72.8%, with 20 placements outside the training range."
+    },
+    "relatedIds": [
+      "libero",
+      "metric-vla"
+    ]
+  },
+  {
+    "id": "egoart",
+    "name": "EgoArt",
+    "title": "EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos",
+    "date": "2026-12-02",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Predicts where and how an instruction-relevant articulated part can move from one RGB image.",
+    "institution": "ETH Zurich and University of Oxford",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.04728"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.04728v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Monocular RGB inference; hand tracks from egocentric video supply training supervision. Predicted interaction trajectories are affordance outputs."
+    ],
+    "verified": "2026-12-04",
+    "model": {
+      "role": "3D articulation affordances for selecting a manipulation trajectory",
+      "family": "RGB-to-part articulation and analytic trajectory supervision",
+      "baseModel": "Instruction-conditioned visual encoder with part/trajectory heads",
+      "modelSize": "Not reported",
+      "inputs": "One RGB image and a language instruction.",
+      "outputs": "Part mask, contact point, motion type, axis, hinge and travel extent.",
+      "trainingMethod": "Train jointly with 2D projected human-hand trajectories and explicit 3D labels wherever available.",
+      "trainingData": "SceneFun3D, HOI4D, EPIC-KITCHENS and ARCTIC.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "SceneFun3D axis and hinge estimation and transfer to categories observed only in 2D human videos."
+    },
+    "relatedIds": [
+      "artkit",
+      "geart",
+      "track-articulate-act"
+    ]
+  },
+  {
+    "id": "catch-hoi",
+    "name": "CATCH",
+    "title": "CATCH: Contact-Aware Trajectory Diffusion for Coupled Hand-Object Reconstruction from Egocentric Video",
+    "date": "2026-11-30",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Jointly refines hands, object motion and contact when an object is occluded in egocentric video.",
+    "institution": "Korea Institute of Science and Technology and GIST",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB"
+    ],
+    "environments": [
+      "Real world",
+      "Simulation"
+    ],
+    "embodiments": [
+      "Bimanual"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.40662",
+      "project": "https://dinnno.github.io/catch/"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.40662v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://dinnno.github.io/catch/",
+        "label": "Author project and demonstrations",
+        "fields": [
+          "links.project"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Requires an object template, camera trajectory, masks and a starting hand track. Contact is estimated from RGB and geometry; touch sensors are not deployed. Robot evidence is physics-based retargeting."
+    ],
+    "verified": "2026-12-04",
+    "model": {
+      "role": "Coupled 4D hand–object reconstruction for downstream retargeting",
+      "family": "Contact-aware trajectory diffusion",
+      "baseModel": "Frozen π³ geometric features and DINOv2 appearance features plus a context transformer",
+      "modelSize": "Not reported",
+      "inputs": "Egocentric RGB, object template and camera trajectory, masks and an external hand track.",
+      "outputs": "Refined two-hand motion, six-degree-of-freedom object trajectory and per-hand contact.",
+      "trainingMethod": "Generate a coupled trajectory using diffusion and refine it using projected masks and sampled contact.",
+      "trainingData": "HOT3D for primary reconstruction training/evaluation; H2O separately used for zero-shot transfer.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "HOT3D tracking/contact, zero-shot H2O and physics-based downstream robot retargeting against a dedicated object pose estimator."
+    },
+    "relatedIds": [
+      "windex",
+      "toysrus",
+      "dexify"
+    ]
+  },
+  {
+    "id": "s3al",
+    "name": "S3AL",
+    "title": "S3AL: Scaling 3D Hand-Object Annotation for Mesh-Free Learning",
+    "date": "2026-11-28",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Scales monocular hand–object geometry annotation and learns a predictor that does not require an output mesh.",
+    "institution": "Peking University, BeingBeyond and Tsinghua University",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.38666",
+      "project": "https://research.beingbeyond.com/s3al"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.38666v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://research.beingbeyond.com/s3al",
+        "label": "Author project and demonstrations",
+        "fields": [
+          "links.project"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Uses inferred geometric priors. Website visualizations and a paper-reported million-frame annotation effort do not establish a public dataset download."
+    ],
+    "verified": "2026-12-04",
+    "model": {
+      "role": "Metric scene labels and mesh-free hand–object state for robot learning",
+      "family": "Monocular annotation and feed-forward geometry prediction",
+      "baseModel": "Pretrained hand, depth and mesh priors with VLM verification",
+      "modelSize": "Not reported",
+      "inputs": "Annotation from monocular videos. The feed-forward predictor takes a single RGB image, object mask and initial hand estimates.",
+      "outputs": "Canonical object frame, metric pose and extent, refined hand poses and signed hand-to-object surface distances.",
+      "trainingMethod": "Verify/select pose and scale, refine with contact and temporal constraints, then train the mesh-free predictor.",
+      "trainingData": "Over one million annotated in-the-wild frames reported in the paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "Evaluates annotation quality, cost and mesh-free prediction with unseen objects and third-person views."
+    },
+    "relatedIds": [
+      "catch-hoi",
+      "windex"
+    ]
+  },
+  {
+    "id": "tachinpose-vet",
+    "name": "TachinPose-VET",
+    "title": "TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "policy",
+      "benchmark"
+    ],
+    "categories": [
+      "geometry-models",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Fuses stereo wrist/hand observations with electromagnetic channels and glove tactile signals to recover 3D hand motion.",
+    "institution": "TachinTech",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Tactile",
+      "Electromagnetic tracking"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.04906",
+      "project": "https://tachintech.github.io/TachinPose-VET/",
+      "data": "https://huggingface.co/datasets/Tachin-TachinTech/TachinGlove_Pro-E"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Available — separate author LeRobot multimodal data with inferred hand poses",
+      "license": "CC BY-NC 4.0 for the published dataset",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.04906v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://tachintech.github.io/TachinPose-VET/",
+        "label": "Author project and demonstrations",
+        "fields": [
+          "links.project"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/datasets/Tachin-TachinTech/TachinGlove_Pro-E/tree/main",
+        "label": "Public archive files and metadata",
+        "fields": [
+          "release.data"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "The public Pro-E LeRobot archive contains inferred poses and is distinct from the 161-session, optical motion-capture-supervised evaluation corpus. Stereo geometry is recovered from images."
+    ],
+    "verified": "2026-12-04",
+    "model": {
+      "role": "Wearable multimodal 3D hand tracking",
+      "family": "Stereo hand reconstruction with residual glove-sensor refinement",
+      "baseModel": "EgoHand-based stereo initialization with electromagnetic and tactile fusion",
+      "modelSize": "Not reported",
+      "inputs": "Calibrated stereo RGB, wrist-local electromagnetic signals and whole-hand tactile glove feedback.",
+      "outputs": "Three-dimensional hand joint positions in the camera coordinate frame.",
+      "trainingMethod": "Train with synchronized optical motion capture, using session-disjoint evaluation.",
+      "trainingData": "161 lab motion-capture sessions. The public Pro-E release is a separate inferred-pose dataset.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "Against its stereo baseline, the full model reports 27.47% lower Procrustes-aligned MPJPE and 4.63% lower absolute camera-space MPJPE."
+    },
+    "benchmark": {
+      "simulator": "Not applicable",
+      "simulatorVersion": "Not reported",
+      "taskCount": "Public dataset episode count is release-specific; 161 sessions belong to the paper’s separate lab corpus.",
+      "tasks": [],
+      "taskListScope": "Supporting data and perception reference, with no robot task list.",
+      "capabilities": [
+        "Egocentric hand tracking",
+        "Multimodal sensing"
+      ],
+      "metrics": "Paper reports PA-MPJPE, wrist-relative MPJPE and absolute camera-space MPJPE against capture ground truth.",
+      "robots": "Not applicable",
+      "sensors": "Stereo head cameras, electromagnetic wrist/hand sensing and tactile glove channels.",
+      "dataCollection": "Hardware and pose estimates are time-aligned. The public release exports inferred poses; the paper uses separately synchronized optical motion capture for evaluation.",
+      "data": "Downloadable LeRobot archives and bilingual format notes.",
+      "protocol": "Dataset inspection and the paper’s modality ablations are separate procedures.",
+      "baselines": "EgoHand stereo initialization is the paper baseline."
+    },
+    "benchmarkName": "Ego-TachinPose Pro-E",
+    "relatedIds": [
+      "windex",
+      "catch-hoi"
+    ]
+  },
+  {
+    "id": "dexhoi",
+    "name": "DexHOI",
+    "title": "DexHOI: A Dataset of High-Speed Hand-Object Interactions for Understanding and Learning Dexterous Manipulation",
+    "date": "2026-11-29",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "supporting-resources"
+    ],
+    "resourceType": "dataset",
+    "summary": "Captures rapid dexterous hand–object motion at 400 Hz with synchronized ego and external RGB.",
+    "institution": "HEC Future Lab",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB"
+    ],
+    "environments": [
+      "Real world",
+      "Simulation"
+    ],
+    "embodiments": [
+      "Dexterous hand"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.39826",
+      "project": "https://dexhoi27.github.io/",
+      "data": "https://huggingface.co/datasets/Leiyao-Cui/DexHOI"
+    },
+    "release": {
+      "code": "Available — dataset loader and auxiliary model configuration inside the data repository",
+      "weights": "Bundled third-party MHR assist files; no method-specific policy weight payload verified",
+      "data": "Available with access request — actual high-speed MKVs, mask/annotation NPZs and assets",
+      "license": "CC BY-NC 4.0 dataset; separate upstream model terms",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.39826v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://dexhoi27.github.io/",
+        "label": "Author project and demonstrations",
+        "fields": [
+          "links.project"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/datasets/Leiyao-Cui/DexHOI",
+        "label": "Official dataset manifest and gated access and license",
+        "fields": [
+          "release"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Film and annotation files are gated, with CC BY-NC 4.0 terms and separate third-party MHR assets. Robot experiments are simulation sequences; the recorded high-speed motion is human."
+    ],
+    "verified": "2026-12-04",
+    "benchmark": {
+      "simulator": "MuJoCo Warp for the downstream replay demonstration",
+      "simulatorVersion": "Not reported",
+      "taskCount": "17 human manipulation tasks and 272 captured sequences; not a robot task registry.",
+      "tasks": [
+        "Egocentric hand reconstruction",
+        "Hand-conditioned object dynamics prediction",
+        "Dexterous policy learning"
+      ],
+      "taskListScope": "Paper-defined uses of the dataset. These are distinct protocols, not executable tasks.",
+      "capabilities": [
+        "Hand–object geometry",
+        "Dynamic interaction",
+        "Dexterous replay"
+      ],
+      "metrics": "Hand reconstruction and dynamic state error metrics, plus a separate simulated tracking-duration metric.",
+      "robots": "Human capture; Sharpa Wave W01 and Wuji Hand 2 in the downstream simulation experiment.",
+      "sensors": "Seven synchronized exocentric cameras and one egocentric camera capturing RGB at 400 Hz.",
+      "dataCollection": "Calibrate cameras and reconstruct 3D hands with multiview silhouettes, then estimate object pose and apply temporal refinement.",
+      "data": "11 million frames reported across the camera streams, 272 sequences, and 30 object models.",
+      "protocol": "Report held-out egocentric reconstruction, future object dynamics given hand motion, and sequence-specific simulated replay separately.",
+      "baselines": "The source compares pretrained hand reconstruction methods before/after fine-tuning and separate downstream model variants."
+    },
+    "relatedIds": [
+      "dexify",
+      "catch-hoi",
+      "dexwm-bench"
+    ]
+  },
+  {
+    "id": "dexunison",
+    "name": "DexUnison",
+    "title": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation",
+    "date": "2026-12-02",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "dexterous-benchmarks",
+      "general-manipulation"
+    ],
+    "resourceType": "benchmark",
+    "summary": "Pairs dexterous simulation tasks with a data engine that builds scenes, learns contact skills from hand–object references and generates evaluators.",
+    "institution": "ACE Robotics and The Chinese University of Hong Kong",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [
+      "Dexterous hand"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.03165",
+      "project": "https://dexunison.github.io/"
+    },
+    "release": {
+      "code": "Announced; public payload pending",
+      "weights": "Not verified",
+      "data": "Announced; public payload pending",
+      "license": "Not verified",
+      "notes": "The author site disabled code and data controls pending release."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.03165v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://dexunison.github.io/",
+        "label": "Official task gallery and release state",
+        "fields": [
+          "links.project",
+          "release"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "The quoted 100 tasks are paper scope. Executable environments and public demonstrations are announced; no active code/data download was verified."
+    ],
+    "verified": "2026-12-04",
+    "benchmark": {
+      "simulator": "Isaac Sim",
+      "simulatorVersion": "Not reported",
+      "taskCount": "100 paper-defined tabletop tasks.",
+      "tasks": [
+        "Sustained in-hand manipulation",
+        "Independent finger actuation",
+        "Functional object manipulation"
+      ],
+      "taskListScope": "Representative capability groups from the paper. Not a reconstructed 100-task registry.",
+      "capabilities": [
+        "Dexterous tabletop control",
+        "Contact execution",
+        "Automated evaluation"
+      ],
+      "metrics": "Task-specific success and repeated execution. See benchmark paper for per-category scores.",
+      "robots": "Simulated robot-mounted multi-fingered hand.",
+      "sensors": "Simulation-rendered imagery and available robot states; the benchmark defines observations per policy.",
+      "dataCollection": "DexFactory uses Blender and Isaac Sim, generates task scenes and evaluators, fits reusable tracking policies to retargeted human interactions, and uses validated code and knowledge in later tasks.",
+      "data": "Task demonstrations and evaluation assets described by the paper.",
+      "protocol": "Compare representative policies using executable scenes, configurable initial states and per-task evaluations; report the benchmark paper split.",
+      "baselines": "Reference policy comparisons are listed in the paper."
+    },
+    "relatedIds": [
+      "dexjoco",
+      "dexwm-bench"
+    ]
+  },
+  {
+    "id": "finest",
+    "name": "FINEST",
+    "title": "FINEST: A Benchmark for Submillimeter Robotic Insertion with Exploratory Demonstrations and Force Feedback",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "precision-assembly",
+      "tactile-benchmarks"
+    ],
+    "resourceType": "benchmark",
+    "summary": "Measures how exploratory demonstrations and wrist force–torque feedback affect submillimeter insertion across controlled clearances.",
+    "institution": "Institute of Automation, Chinese Academy of Sciences and collaborators",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Force/Torque",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.04960",
+      "project": "https://awilekong.github.io/FINEST-Paper/",
+      "code": "https://github.com/Awilekong/FINEST"
+    },
+    "release": {
+      "code": "Available — tasks, registry, data-generation and evaluation scripts.",
+      "weights": "Not verified",
+      "data": "Generation tooling and shipped assets verified; separate corpus downloads not verified",
+      "license": "MIT for original code; third-party assets and packages have independent terms",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.04960v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://awilekong.github.io/FINEST-Paper/",
+        "label": "Author project and demonstrations",
+        "fields": [
+          "links.project"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/Awilekong/FINEST#readme",
+        "label": "Official environment and evaluation payload",
+        "fields": [
+          "release"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "The primary benchmark is simulated. Physical experiments separately check whether the benefit of adding exploratory demonstrations and wrench feedback transfers. Wrist force–torque is distinct from tactile skin."
+    ],
+    "verified": "2026-12-04",
+    "benchmark": {
+      "simulator": "MuJoCo and MJLab",
+      "simulatorVersion": "Not reported",
+      "taskCount": "See source suite for object and clearance variants; the names below are paper task families.",
+      "tasks": [
+        "Regular solid insertion",
+        "Connector insertion",
+        "Gear assembly"
+      ],
+      "taskListScope": "Paper-defined task families, with clearance and demonstration variants in the environment.",
+      "capabilities": [
+        "Submillimeter insertion",
+        "Force-based contact refinement",
+        "Exploratory demonstrations"
+      ],
+      "metrics": "Task success; tail mean contact force and torque.",
+      "robots": "Parallel-jaw manipulator in benchmark; physical proof-of-concept in paper.",
+      "sensors": "Robot state, image observations and a unified wrist force–torque interface.",
+      "dataCollection": "Generate direct insertion and exploratory contact-based demonstrations under controlled assembly clearance.",
+      "data": "Public generator and assets. Physical training/evaluation traces remain a separate scope.",
+      "protocol": "Vary clearance, exploration during demonstrations and force–torque during inference across policies; physical transfer experiment reported separately.",
+      "baselines": "ACT and other policy baselines with and without force and exploration."
+    },
+    "relatedIds": [
+      "libero",
+      "univtac"
+    ]
+  },
+  {
+    "id": "seeingtouch",
+    "name": "SeeingTouch",
+    "title": "SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "tactile-il",
+      "tactile-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Renders tactile geometry on a gripper-mounted display so a camera-based manipulation policy can observe contact.",
+    "institution": "Purdue University and collaborators",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Tactile",
+      "Proprioception"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06044",
+      "project": "https://seeingtouch.github.io/",
+      "code": "https://github.com/ZhangZhiyuanZhang/SeeingTouch",
+      "data": "https://huggingface.co/datasets/ZhiyuanZhangZhiyuan/SeeingTouch",
+      "weights": "https://huggingface.co/ZhiyuanZhangZhiyuan/SeeingTouch-Models"
+    },
+    "release": {
+      "code": "Available — standalone source, configs, source adapters and training/evaluation scripts",
+      "weights": "Available — per-task ACT/VAE/WAM checkpoints are available as pt and safetensors",
+      "data": "Available — public episode archive and split files",
+      "license": "CC BY 4.0 for data and checkpoint releases; original code terms are in the GitHub license.",
+      "notes": "Third-party tactile baselines and on-robot vendor dependencies are outside the standalone package."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.06044v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://seeingtouch.github.io/",
+        "label": "Author project and demonstrations",
+        "fields": [
+          "links.project"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/ZhangZhiyuanZhang/SeeingTouch#readme",
+        "label": "Actual standalone source and hardware scope",
+        "fields": [
+          "release.code"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/datasets/ZhiyuanZhangZhiyuan/SeeingTouch/tree/main",
+        "label": "Author data files",
+        "fields": [
+          "release.data"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/ZhiyuanZhangZhiyuan/SeeingTouch-Models/tree/main",
+        "label": "Named task weights",
+        "fields": [
+          "release.weights"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Tactile measurements are acquired physically and mapped to an RGB LED display. The deployed policy sees the rendered display through its cameras. Hardware firmware and the physical controller are separate from the standalone public package."
+    ],
+    "verified": "2026-12-04",
+    "policy": {
+      "family": "Tactile-to-visual grounding and tactile-supervised action learning",
+      "baseModel": "Common contact map, gripper-mounted LED renderer and visual policy",
+      "modelSize": "Not reported",
+      "inputs": "RGB views of the scene and gripper-mounted tactile display, plus policy state. Sensor adapters translate optical tactile signals into contact maps.",
+      "outputs": "Continuous manipulation actions; the world-model variant uses tactile target prediction during training.",
+      "trainingMethod": "Train a vision policy on display-visible images; optional action-conditioned predictive supervision encourages contact awareness.",
+      "trainingData": "Six physical tasks, with LeRobot demonstration episodes for multiple released observation configurations.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "The paper reports 1,400 physical comparison trials across protocol variants and tests zero-shot sensor adapter replacement with GelSight Mini and FlexiTac."
+    },
+    "relatedIds": [
+      "univtac",
+      "guidedvtla",
+      "contact-wam"
+    ]
+  },
+  {
+    "id": "guidedvtla",
+    "name": "GuidedVTLA",
+    "title": "GuidedVTLA: Where Proactive Tactile Guidance Meets Reactive Tactile Refinement",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "tactile-il",
+      "tactile-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Uses slow tactile stage cues for action generation and fast tactile cues for within-chunk contact correction.",
+    "institution": "Fudan University and collaborators",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Tactile",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.05631",
+      "project": "https://shengqi77.github.io/GuidedVTLA-Web/",
+      "code": "https://github.com/Shengqi77/GuidedVTLA",
+      "data": "https://huggingface.co/datasets/XSQ77/GuidedVTLA-UniVTAC",
+      "weights": "https://huggingface.co/XSQ77/GuidedVTLA-UniVTAC-CKPT"
+    },
+    "release": {
+      "code": "Available — training, preprocessing and deployment source",
+      "weights": "Available — UniVTAC OCDBT checkpoint files",
+      "data": "Available — eight task archives and checksum manifest",
+      "license": "Repository terms and upstream dependencies are documented separately. HF data/model cards did not declare a license at review.",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.05631v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://shengqi77.github.io/GuidedVTLA-Web/",
+        "label": "Author project and demonstrations",
+        "fields": [
+          "links.project"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/Shengqi77/GuidedVTLA#readme",
+        "label": "Official repository and training commands",
+        "fields": [
+          "release.code"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/datasets/XSQ77/GuidedVTLA-UniVTAC/tree/main",
+        "label": "Eight actual data archives",
+        "fields": [
+          "release.data"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/XSQ77/GuidedVTLA-UniVTAC-CKPT/tree/main",
+        "label": "Actual Orbax checkpoint hierarchy",
+        "fields": [
+          "release.weights"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "The eight verified downloadable archives and checkpoints are UniVTAC simulation releases. The paper’s two physical platforms and sensors are separate implementation/evaluation evidence."
+    ],
+    "verified": "2026-12-04",
+    "policy": {
+      "family": "Slow-fast phase-aware vision–tactile–language–action policy",
+      "baseModel": "Contact-aware MoE slow VLA and compact spectral fast residual expert",
+      "modelSize": "Not reported",
+      "inputs": "Robot visual and language observations, proprioceptive state and temporal optical tactile dynamics.",
+      "outputs": "Contact-conditioned action chunks whose execution is refined over a compact spectral subspace.",
+      "trainingMethod": "Summarize persistent/transient tactile motion, route the slow expert by contact stage, and learn fast corrections modulated by tactile dynamics.",
+      "trainingData": "Released UniVTAC task datasets; separate physical demonstration groups described in the paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Paper evaluates simulation and real multistage contact on two platforms and reports cross-sensor ablations."
+    },
+    "relatedIds": [
+      "univtac",
+      "seeingtouch",
+      "contact-wam"
+    ]
+  },
+  {
+    "id": "contact-wam",
+    "name": "Contact-WAM",
+    "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
+    "date": "2026-12-01",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "tactile-il",
+      "tactile-foundation",
+      "generalist-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Predicts appearance, RGB-inferred geometry, touch and actions jointly for contact-rich manipulation.",
+    "institution": "Northeastern University and collaborators",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Tactile",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01086",
+      "project": "https://roboforce-ai.github.io/contact-wam/"
+    },
+    "release": {
+      "code": "Announced; public payload pending",
+      "weights": "Announced; public payload pending",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper demos available. No downloadable Contact-WAM source or model payload verified at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.01086v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://roboforce-ai.github.io/contact-wam/",
+        "label": "Author benchmark and physical demos",
+        "fields": [
+          "links.project",
+          "release"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Depth Anything 3 training point maps are predictions from RGB. Touch may be omitted at inference but has a material effect in reported hardware ablations. A single checkpoint is evaluated across tasks within a benchmark."
+    ],
+    "verified": "2026-12-04",
+    "policy": {
+      "family": "Multimodal contact-conditioned world action model",
+      "baseModel": "Shared world-action transformer, tactile expert and one-step ODE action decoder",
+      "modelSize": "10.5B parameters",
+      "inputs": "Current RGB views, instructions and control state; optical tactile images are an optional sensor input.",
+      "outputs": "Future RGB, 3D geometry/semantic features, tactile prediction and executable action chunks.",
+      "trainingMethod": "Mid-train across embodiments, then train on contact-rich datasets and distill a single-pass action decoder.",
+      "trainingData": "1,354 hours of curated multi-embodiment mid-training data reported; later contact-rich task mixtures are distinct.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "90.3% UniVTAC and 77.1% OpenViTac under the paper protocol. Physical USB/Ethernet insertion reached 90%/80%, dropping to 30%/27% without touch."
+    },
+    "relatedIds": [
+      "univtac",
+      "openvitac",
+      "guidedvtla"
+    ]
+  },
+  {
+    "id": "tacmi",
+    "name": "TACMI",
+    "title": "Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "tactile-il",
+      "tactile-foundation",
+      "agent-rsi-icl"
+    ],
+    "resourceType": "policy",
+    "summary": "Re-ranks candidate insertion actions using a retrieved force–tactile memory from demonstrations.",
+    "institution": "OMRON SINIC X and collaborators",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Tactile",
+      "Force/Torque",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.05625"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.05625v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Tactile and wrist wrench reach the external verifier. The underlying VLA itself receives vision and language and does not read these channels directly."
+    ],
+    "verified": "2026-12-04",
+    "policy": {
+      "family": "Test-time tactile retrieval verifier",
+      "baseModel": "Fine-tuned vision–language–action proposer and force/tactile embedding memory",
+      "modelSize": "Not reported",
+      "inputs": "Image and task inputs to the VLA; current wrist wrench and tactile feedback to the separate verifier.",
+      "outputs": "Chooses a candidate corrective action by matching contact state to stored demonstrations.",
+      "trainingMethod": "Fine-tune the VLA on demonstrations and save force/tactile primitives; no verifier weight updates during the insertion rollout.",
+      "trainingData": "A small set of physical insertion demonstrations stores force/tactile trajectories by primitive.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Physical peg insertion ablations report 84.4% versus 65.6% for the demonstrated shape and 75.0% versus 18.8% for an unseen shape."
+    },
+    "relatedIds": [
+      "finest",
+      "univtac"
+    ]
+  },
+  {
+    "id": "dexify",
+    "name": "Dexify",
+    "title": "Dexify: Dexterous Hand–Object Retargeting Made Easy with a Differentiable World Model",
+    "date": "2026-11-30",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "rgbd-3d",
+      "generalist-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Converts reconstructed hand–object demonstrations into physically feasible simulated dexterous robot trajectories.",
+    "institution": "Shanghai Jiao Tong University and Shanghai AI Laboratory",
+    "venue": "Preprint",
+    "modalities": [
+      "Proprioception",
+      "Object geometry"
+    ],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [
+      "Dexterous hand",
+      "Bimanual"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41056",
+      "project": "https://sanbens.github.io/dexify/",
+      "data": "https://huggingface.co/datasets/sanbens/Dexify",
+      "repo": "https://github.com/sanbens/dexify"
+    },
+    "release": {
+      "code": "Author project repository contains release documentation; dataset includes a loader, not the full trainer.",
+      "weights": "Not verified",
+      "data": "Available — actual source-specific mesh archives and retargeted HDF5 replays.",
+      "license": "Mixed source-specific licenses; use the dataset license manifest rather than a blanket grant.",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.41056v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://sanbens.github.io/dexify/",
+        "label": "Author project and demonstrations",
+        "fields": [
+          "links.project"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/datasets/sanbens/Dexify/tree/main",
+        "label": "Actual object archives and hand–object replay files",
+        "fields": [
+          "release.data"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/sanbens/dexify",
+        "label": "Author website and code release scope",
+        "fields": [
+          "release.code"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "The input to retargeting is a reconstructed motion reference and object geometry. RGB videos contribute upstream data; the replay controller does not directly ingest a depth stream."
+    ],
+    "verified": "2026-12-04",
+    "policy": {
+      "family": "Differentiable-world-model dexterous trajectory retargeting",
+      "baseModel": "Mirrored per-hand tracking module and hand-relative object/contact features",
+      "modelSize": "Not reported",
+      "inputs": "Reference hand–object motions, geometric descriptions and simulated state for each hand.",
+      "outputs": "Dexterous single-hand or bimanual simulated robot trajectories.",
+      "trainingMethod": "Train the shared tracker by backpropagating through a learned object geometry–conditioned world model.",
+      "trainingData": "37 hours of references across 3,406 objects; the paper reports 84% of objects originate from egocentric reconstruction.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "69.4% reference conversion for training clips and 51.0% on the reported unseen-object zero-shot set."
+    },
+    "relatedIds": [
+      "catch-hoi",
+      "toccata",
+      "dexhoi"
+    ]
+  },
+  {
+    "id": "toccata",
+    "name": "Toccata",
+    "title": "Toccata: Scaling Dexterous Hand–Object Tracking with Physics Simulation Gradients",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "rgbd-3d",
+      "generalist-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Tracks human dexterous hand–object demonstrations in simulation by optimizing through a learned contact world model.",
+    "institution": "University of Maryland and collaborators",
+    "venue": "Preprint",
+    "modalities": [
+      "Proprioception",
+      "Object geometry"
+    ],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [
+      "Dexterous hand",
+      "Bimanual"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06199"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.06199v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Wuji tracking is demonstrated in simulation. Hand and object geometry and motion references are inputs to the tracker. Training gradients are provided by a learned dynamics model."
+    ],
+    "verified": "2026-12-04",
+    "policy": {
+      "family": "Contact-conditioned dexterous trajectory tracking",
+      "baseModel": "Object-conditioned differentiable model with contact wrench prediction and signed-distance guidance",
+      "modelSize": "Not reported",
+      "inputs": "Retargeted human hand/object pose references and joint/object simulator state.",
+      "outputs": "Commands for one or two simulated Wuji hands tracking motion references.",
+      "trainingMethod": "Alternate simulation rollout collection, contact-world-model fitting and policy improvement through smooth model gradients.",
+      "trainingData": "Data include references derived from HOT3D and OakInk2, screened for physical feasibility.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Randomized dynamics evaluation on 1,944 trajectories. The same-model policy comparison reports a 19 point loss when swapping gradient optimization for PPO."
+    },
+    "relatedIds": [
+      "dexify",
+      "dexmimicanything",
+      "dexhoi"
+    ]
+  },
+  {
+    "id": "dexfaith",
+    "name": "DexFaith",
+    "title": "DexFaith: Faithful Dexterous Replay from Monocular Videos via Metric Anchoring and Replay Verification",
+    "date": "2026-12-01",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d"
+    ],
+    "resourceType": "model",
+    "summary": "Uses a metric anchor and simulated grasp verification to reproduce object motion from monocular hand–object video.",
+    "institution": "University of Florida",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Object geometry"
+    ],
+    "environments": [
+      "Real world",
+      "Simulation"
+    ],
+    "embodiments": [
+      "Dexterous hand"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01407"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.01407v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "RGB frames and an object mesh provide the metric anchor. Separate executability and faithfulness checks distinguish reproducing object motion from simply completing the replay."
+    ],
+    "verified": "2026-12-04",
+    "model": {
+      "role": "Monocular scene and grasp reconstruction for faithful dexterous replay",
+      "family": "Metric anchor plus simulation-based pose selection",
+      "baseModel": "Corrected focal estimate, image silhouette and mesh projection",
+      "modelSize": "Not reported",
+      "inputs": "Monocular RGB video, object mesh and reconstructed geometric observations.",
+      "outputs": "Metric hand/object states and replay candidates scored for faithfulness in simulation.",
+      "trainingMethod": "No task-specific policy training; surface alignment and candidate verification are computed for each video.",
+      "trainingData": "DexYCB clips for confirmation and analysis.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "224 DexYCB confirmation clips. At matched grasp candidates the method doubles faithful success relative to the learned scene prior."
+    },
+    "relatedIds": [
+      "toysrus",
+      "catch-hoi",
+      "dexify"
+    ]
+  },
+  {
+    "id": "hand2robot-4d",
+    "name": "Hand2Robot",
+    "title": "Hand2Robot: Object-Centric 4D Hand Reconstruction from Human Demonstrations for Robotics",
+    "date": "2026-10-11",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Reconstructs hand and object motion jointly enough to retarget human RGB demonstrations into dexterous post-training supervision.",
+    "institution": "ShanghaiTech University and collaborators",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [
+      "Dexterous hand"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2610.15769",
+      "project": "https://hand2robot.github.io/"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2610.15769v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://hand2robot.github.io/",
+        "label": "Author project and demonstrations",
+        "fields": [
+          "links.project"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "This record describes the input reconstruction tool. The downstream policy experiments supplement small physical robot demonstration datasets. Neither touch nor measured depth is inferred to be a policy sensor from contact optimization."
+    ],
+    "verified": "2026-12-04",
+    "model": {
+      "role": "Object-centric 4D hand motion and robot retargeting",
+      "family": "Hand–object contact refinement and temporally consistent object pose selection",
+      "baseModel": "Object geometry/pose estimation and hand mesh/kinematics initialization",
+      "modelSize": "Not reported",
+      "inputs": "RGB human demonstration clips, optical observations of hands and objects, and estimated geometric priors.",
+      "outputs": "Refined hand articulation, per-frame object trajectory and retargeted robot action supervision.",
+      "trainingMethod": "Optimize visible 2D alignment and object-local contact with a globally consistent object trajectory.",
+      "trainingData": "DexYCB and HO3D-v3 for reconstruction evaluation; physical robot data for policy post-training comparisons.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "Improved object and hand–object geometry on DexYCB and HO3D-v3 and downstream experiments on three physical robot tasks."
+    },
+    "relatedIds": [
+      "catch-hoi",
+      "s3al",
+      "dexfaith"
+    ]
+  },
+  {
+    "id": "map2slam",
+    "name": "Map2SLAM",
+    "title": "Map2SLAM: From Streaming Map Prediction to Real-Time SLAM",
+    "date": "2026-11-08",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Adds revisable loop updates to streaming monocular 3D reconstruction for long-horizon camera localization and persistent geometry.",
+    "institution": "Nanjing University and Robbyant",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.11169",
+      "project": "https://robbyant-research.github.io/Map2SLAM/",
+      "code": "https://github.com/robbyant-research/Map2SLAM",
+      "weights": "https://huggingface.co/robbyant/lingbot-map"
+    },
+    "release": {
+      "code": "Available — source, scripts and configurations are present in the author repository",
+      "weights": "Author repository documents the checkpoint setup; downloaded checkpoints and applicable terms depend on the chosen component.",
+      "data": "Not verified",
+      "license": "Apache-2.0 for original contributions; GPL-3.0-only adapted SALAD and other separately licensed upstream model components.",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.11169v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://robbyant-research.github.io/Map2SLAM/",
+        "label": "Author project and demonstrations",
+        "fields": [
+          "links.project"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/robbyant-research/Map2SLAM#readme",
+        "label": "Implemented wrapper and checkpoint setup",
+        "fields": [
+          "release.code"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Only RGB frames are input to the reported mapper. Map2SLAM is an upstream geometry resource with no robot policy outputs."
+    ],
+    "verified": "2026-12-04",
+    "model": {
+      "role": "Revisable metric mapping for mobile observation streams",
+      "family": "Streaming visual geometry with loop closure",
+      "baseModel": "LingBot-Map geometry with retrieval, relative geometry and global refinement",
+      "modelSize": "Not reported",
+      "inputs": "Streaming monocular RGB.",
+      "outputs": "Revisable camera trajectory and global scene point maps.",
+      "trainingMethod": "Combines model inference with online geometric loop verification and correction.",
+      "trainingData": "Refer to the source for geometry backbone and loop training scope.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "Trajectory and mapping benchmarks include KITTI and VBR protocols with separate scene assumptions."
+    },
+    "relatedIds": [
+      "slam3r-v2",
+      "facet-slam"
+    ]
+  },
+  {
+    "id": "stereohand",
+    "name": "StereoHand",
+    "title": "StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos",
+    "date": "2026-11-26",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Recovers metric hand meshes and moving stereo-camera pose in the same persistent world coordinates.",
+    "institution": "Shanghai Jiao Tong University and collaborators",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36203",
+      "project": "https://stereohand.github.io/",
+      "code": "https://github.com/stereohand/StereoHand",
+      "weights": "https://huggingface.co/cskrren/StereoHand"
+    },
+    "release": {
+      "code": "Available — training and inference for hand and camera reconstruction",
+      "weights": "Available — joint hand and stereo-motion inference bundle",
+      "data": "Not verified",
+      "license": "Verify model terms and separately required MANO and geometry assets.",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.36203v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://stereohand.github.io/",
+        "label": "Author project and demonstrations",
+        "fields": [
+          "links.project"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/stereohand/StereoHand#readme",
+        "label": "Official implementation and instructions",
+        "fields": [
+          "release.code"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/cskrren/StereoHand/tree/main",
+        "label": "Published inference bundle",
+        "fields": [
+          "release.weights"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Calibrated stereo provides physical baseline geometry. No RGB-D camera stream or tactile measurements are required."
+    ],
+    "verified": "2026-12-04",
+    "model": {
+      "role": "Stereo hand reconstruction for metric human motion targets",
+      "family": "Stereo hand geometry plus dense localization and loop closure",
+      "baseModel": "Shared geometry features, stereo-temporal matching and MANO estimates",
+      "modelSize": "Not reported",
+      "inputs": "Synchronized calibrated egocentric stereo RGB video.",
+      "outputs": "Metric camera and world trajectories plus 3D MANO hand reconstruction.",
+      "trainingMethod": "Use stereo-derived metric depth and relative pose to anchor hand joints and optimize the camera rig trajectory.",
+      "trainingData": "Author paper references EgoSuite and Gen-HumanEgo, with evaluation and supervision roles distinguished there.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "Reports camera- and world-space hand metrics in-domain and on unseen datasets."
+    },
+    "relatedIds": [
+      "windex",
+      "tachinpose-vet",
+      "catch-hoi"
+    ]
+  },
+  {
+    "id": "handquery",
+    "name": "HandQuery",
+    "title": "HandQuery: Dense Vertex Queries for Multi-View 4D Hand Reconstruction",
+    "date": "2026-11-26",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Predicts dense 4D hand surface trajectories from synchronized calibrated RGB cameras.",
+    "institution": "HKUST (Guangzhou) and collaborators",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Multi-view"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36369",
+      "project": "https://reconworldlab.github.io/handquery/",
+      "code": "https://github.com/ReconWorldLab/handquery",
+      "weights": "https://huggingface.co/ReconWorldLab/HandQuery"
+    },
+    "release": {
+      "code": "Available — author implementation",
+      "weights": "Available — handquery_vitb.pt",
+      "data": "Not verified",
+      "license": "Apache-2.0 original code; MANO and required third-party assets use their separate terms.",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.36369v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://reconworldlab.github.io/handquery/",
+        "label": "Author project and demonstrations",
+        "fields": [
+          "links.project"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/ReconWorldLab/handquery#readme",
+        "label": "Official implementation",
+        "fields": [
+          "release.code"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/ReconWorldLab/HandQuery/tree/main",
+        "label": "Author model artifact tree",
+        "fields": [
+          "release.weights"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Calibrated multiview RGB observation is essential. Outputs are mesh tracks for capture and manipulation supervision, not control actions."
+    ],
+    "verified": "2026-12-04",
+    "model": {
+      "role": "Dense 4D hand reconstruction for capture and robot learning",
+      "family": "Multiview vertex-query mesh reconstruction",
+      "baseModel": "Dense per-vertex queries and geometric cross-view feature aggregation",
+      "modelSize": "Not reported",
+      "inputs": "Synchronized calibrated multiview RGB video.",
+      "outputs": "Per-frame 3D hand meshes with stable vertex correspondence across time.",
+      "trainingMethod": "Learn direct dense vertex decoding and fuse multiview observations to reduce occlusion errors.",
+      "trainingData": "Multiview hand training data and separate HandQuery-Eval, ARCTIC-MV and DexYCB-MV analyses as reported.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "Multi-view reconstruction and zero-shot tests on HandQuery-Eval, GigaHands and SHOW3D."
+    },
+    "relatedIds": [
+      "stereohand",
+      "dexhoi",
+      "catch-hoi"
+    ]
+  },
+  {
+    "id": "tac-hoi",
+    "name": "TacHOI",
+    "title": "TacHOI: Contact-Aware Object Reconstruction and Tracking for Egocentric Videos",
+    "date": "2026-11-19",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "tactile-representation"
+    ],
+    "resourceType": "model",
+    "summary": "Uses hand–object contact as an additional geometric ruler when refining object scale, 6-DoF pose and hand motion.",
+    "institution": "Not reported",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Tactile"
+    ],
+    "environments": [
+      "Real world",
+      "Simulation"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.26764"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.26764v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Quantitative ARCTIC/HO3D comparisons use synthesized touch. A separate small OpenTouch demonstration uses measured touch. The method does not require a depth camera."
+    ],
+    "verified": "2026-12-04",
+    "model": {
+      "role": "Tactile-constrained hand–object pose and shape refinement",
+      "family": "Monocular contact-aware geometry optimization",
+      "baseModel": "Pretrained hand tracking, object mesh/pose priors and amodal masks",
+      "modelSize": "Not reported",
+      "inputs": "Monocular RGB with touch/contact evidence, initialized shape, camera trajectory and hand/object states.",
+      "outputs": "Refined object geometry and metric extent, six-DoF pose trajectory, and 3D hand pose.",
+      "trainingMethod": "Test-time optimization including tactile-surface constraints and mask/geometry correspondence, without task-specific training.",
+      "trainingData": "No training on these sequences. Evaluation uses ARCTIC and HO3D with synthetic tactile contacts and a separate measured OpenTouch demonstration.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "ADD-S and qualitative hand/object reconstruction and tracking, reporting simulated versus real contact evidence separately."
+    },
+    "relatedIds": [
+      "catch-hoi",
+      "gelslam",
+      "neuralfeels"
+    ]
+  },
+  {
+    "id": "gelslam",
+    "name": "GelSLAM",
+    "title": "GelSLAM: A Real-time, High-Fidelity, and Robust 3D Tactile SLAM System",
+    "date": "2025-08-21",
+    "year": 2025,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "tactile-representation"
+    ],
+    "resourceType": "model",
+    "summary": "Tracks object pose and reconstructs global surface shape using local contact measurements from optical tactile sensors.",
+    "institution": "Carnegie Mellon University and University of Illinois Urbana-Champaign",
+    "venue": "IEEE Transactions on Robotics 2026",
+    "modalities": [
+      "Tactile"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [
+      "Dexterous hand"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2508.15990",
+      "project": "https://joehjhuang.github.io/gelslam/",
+      "code": "https://github.com/rpl-cmu/gelslam",
+      "data": "https://huggingface.co/datasets/joehjhuang/GelSLAM_dataset"
+    },
+    "release": {
+      "code": "Available — source and sample data scripts",
+      "weights": "Not applicable to the analytic SLAM core",
+      "data": "Available — released tactile tracking and reconstruction recordings",
+      "license": "Consult the dataset card and source terms; repository license not independently verified",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2508.15990v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://joehjhuang.github.io/gelslam/",
+        "label": "Author project and demonstrations",
+        "fields": [
+          "links.project"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/rpl-cmu/gelslam#readme",
+        "label": "Official tactile SLAM payload",
+        "fields": [
+          "release.code"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/datasets/joehjhuang/GelSLAM_dataset/tree/main",
+        "label": "Author reconstruction and tracking sets",
+        "fields": [
+          "release.data"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://joehjhuang.github.io/gelslam/",
+        "label": "Author project lists Transactions on Robotics publication",
+        "fields": [
+          "venue"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Sensor images come from inside the tactile sensor. Neither conventional RGB cameras nor measured depth images are used to estimate the object in the tactile SLAM pipeline."
+    ],
+    "verified": "2026-12-04",
+    "model": {
+      "role": "Object-level tactile SLAM for precise in-hand and contact manipulation",
+      "family": "Surface-normal and curvature–based registration and loop closure",
+      "baseModel": "GelSight geometry, feature matching, graph optimization and surface fusion",
+      "modelSize": "Not reported",
+      "inputs": "A sequence of GelSight-family tactile images capturing contact patches.",
+      "outputs": "Object-relative sensor pose trajectory and reconstructed global object surface.",
+      "trainingMethod": "Geometric registration and fusion without task-specific policy learning.",
+      "trainingData": "Author tracking and reconstruction datasets plus sensor-calibration files.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "Object pose/shape experiments over diverse objects including smooth/weak-texture surfaces and an in-hand demonstration."
+    },
+    "relatedIds": [
+      "neuralfeels",
+      "tac-hoi"
+    ]
+  },
+  {
+    "id": "demo2skill",
+    "name": "Demo2Skill",
+    "title": "Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation",
+    "date": "2026-11-29",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "rgbd-3d",
+      "agent-rsi-icl"
+    ],
+    "resourceType": "policy",
+    "summary": "Reconstructs interactive simulated scenes from human demonstrations and converts dexterous contacts into reusable robot skills.",
+    "institution": "Shanghai Jiao Tong University and collaborators",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Dexterous hand"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.39453",
+      "project": "https://orangerangeangenge.github.io/Demo2Skill/",
+      "repo": "https://github.com/OrangeRangeAngeNge/Demo2Skill"
+    },
+    "release": {
+      "code": "Announced; public payload pending",
+      "weights": "Not verified",
+      "data": "Announced; public payload pending",
+      "license": "Not verified",
+      "notes": "Author repository contains release documentation and examples, with the implementation and resources explicitly announced."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.39453v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://orangerangeangenge.github.io/Demo2Skill/",
+        "label": "Author project and demonstrations",
+        "fields": [
+          "links.project"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/OrangeRangeAngeNge/Demo2Skill#readme",
+        "label": "Official release tracker and stated availability",
+        "fields": [
+          "release"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Object geometry is inferred; the paper separates reconstructed MuJoCo scene tests, physical replay and simulated-to-physical policy transfer."
+    ],
+    "verified": "2026-12-04",
+    "policy": {
+      "family": "Real-to-sim-to-real agent and reusable dexterous skill pipeline",
+      "baseModel": "VLM-driven scene specification, MuJoCo verification and dexterous motion retargeting",
+      "modelSize": "Not reported",
+      "inputs": "Egocentric RGB demonstration, inferred scene geometry, task constraints and robot state.",
+      "outputs": "Reconstructed contact-aware task scenes, executable hand trajectories and reusable skills.",
+      "trainingMethod": "Refine scene shape through multiview comparison and MuJoCo tests; recover contact-driven robot motion and train downstream VLA policies from successful rollouts.",
+      "trainingData": "Human egocentric demonstrations and synthesized/replayed simulation tracks.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Reconstruction comparisons, simulated execution, real-robot transfer, and skill reuse demonstrations evaluated separately."
+    },
+    "relatedIds": [
+      "stagecraft",
+      "dexify",
+      "support2sim"
+    ]
+  },
+  {
+    "id": "dexmimicanything",
+    "name": "DexMimicAnything",
+    "title": "DexMimicAnything: Learning Generalizable In-Hand Manipulation Skills from Human Demonstrations",
+    "date": "2026-11-29",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "rgbd-3d",
+      "generalist-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Tracks diverse reference motions with one dexterous hand controller and transfers to unseen physical tools.",
+    "institution": "Not reported",
+    "venue": "Preprint",
+    "modalities": [
+      "Proprioception",
+      "Object geometry"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Dexterous hand"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.39288",
+      "project": "https://dexmimicanything.github.io/"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Announced; public payload pending",
+      "license": "Not verified",
+      "notes": "Author site presents videos and marks datasets coming soon."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.39288v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://dexmimicanything.github.io/",
+        "label": "Official results and dataset release state",
+        "fields": [
+          "links.project",
+          "release.data"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Input is a geometric motion reference with estimated object and robot state. This is not reported as a policy using direct wrist-depth observations."
+    ],
+    "verified": "2026-12-04",
+    "policy": {
+      "family": "Shared in-hand reference tracker",
+      "baseModel": "DexEmpla retargeting and model-based reinforcement learning with local object geometry",
+      "modelSize": "Not reported",
+      "inputs": "Hand pose and object trajectories, local surface point pairs and observed robot/world state.",
+      "outputs": "Dexterous hand control for rotations, translations, regrasping and tool use.",
+      "trainingMethod": "Train one shared model-based controller with interaction-aware reward and replay resampling.",
+      "trainingData": "40.1 hours of human demonstrations in the paper’s DexEmpla corpus.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Reported 80.4% unseen motions and 69.7% novel objects in simulation; physical trials cover six unseen-tool tasks on Wuji Hand 2."
+    },
+    "relatedIds": [
+      "dexify",
+      "toccata"
+    ]
+  },
+  {
+    "id": "dexwm-bench",
+    "name": "DexWM-Bench",
+    "title": "DexWM-Bench: Evaluating Fine-Grained Control and Interaction Fidelity for Dexterous World Models",
+    "date": "2026-11-28",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "dexterous-benchmarks",
+      "robustness-evaluation"
+    ],
+    "resourceType": "benchmark",
+    "summary": "Tests whether action-conditioned predictions preserve individual finger motion, object interactions and downstream dexterous execution.",
+    "institution": "Not reported",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Dexterous hand",
+      "Bimanual"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.38699"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.38699v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Control/interaction tracking metrics are video-based. Action-decoder deployment is a distinct downstream protocol."
+    ],
+    "verified": "2026-12-04",
+    "benchmark": {
+      "simulator": "Refer to the paper’s dexterous simulator setup.",
+      "simulatorVersion": "Not reported",
+      "taskCount": "Full-task sequences, short critical clips and action-contrast pairs are distinct sets.",
+      "tasks": [
+        "Finger and arm action control",
+        "Contact/outcome fidelity",
+        "Downstream action decoding",
+        "Appearance, object and task generalization"
+      ],
+      "taskListScope": "Paper evaluation axes, not unique executable tasks or corpus total.",
+      "capabilities": [
+        "Fine-grained dexterous control",
+        "State and contact persistence",
+        "Action-conditioned video fidelity"
+      ],
+      "metrics": "Hand pose / geometry, trajectory and outcome consistency, and decoded execution success.",
+      "robots": "Simulated Allegro hand with a separate physical downstream setup.",
+      "sensors": "Initial RGB, action sequences and task instructions; simulator metadata provides target states.",
+      "dataCollection": "Collect full-task trajectories, outcome-labelled interaction clips and matched counterfactual action pairs in separate protocol splits.",
+      "data": "Paper-defined evaluation data and action comparisons.",
+      "protocol": "Evaluate world model outputs under common conditions and separately compare decoded execution utility.",
+      "baselines": "Paper-defined video-generator, action-conditioned world-model and world-action-model baselines."
+    },
+    "relatedIds": [
+      "dexjoco",
+      "dexunison",
+      "dexhoi"
+    ]
+  },
+  {
+    "id": "rosetta-touch",
+    "name": "Rosetta Touch",
+    "title": "Rosetta Touch: a force-matched tactile dataset across sensors",
+    "date": "2026-11-30",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "supporting-resources"
+    ],
+    "resourceType": "dataset",
+    "summary": "Matches contact forces across tactile sensor designs to measure transfer under controlled inputs.",
+    "institution": "Italian Institute of Technology and collaborators",
+    "venue": "Preprint",
+    "modalities": [
+      "Tactile",
+      "Force/Torque"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.41552",
+      "repo": "https://github.com/hsp-iit/rosetta-touch"
+    },
+    "release": {
+      "code": "Announced; public payload pending",
+      "weights": "Announced; public payload pending",
+      "data": "Partial recordings by author request; full archive announced",
+      "license": "CC BY 4.0 planned for the complete dataset, not independently verified for currently requested files.",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.41552v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/hsp-iit/rosetta-touch#readme",
+        "label": "Official availability statement and dataset counts",
+        "fields": [
+          "release.data"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "This is a sensing dataset and force-transfer diagnostic. Current partial recordings require request; future magnetic sensor expansion and complete archive are distinct."
+    ],
+    "verified": "2026-12-04",
+    "benchmark": {
+      "simulator": "Not applicable",
+      "simulatorVersion": "Not reported",
+      "taskCount": "23 indenters and 945 commanded force trajectories per indenter; approximately 65,000 matched presses across the initial three sensor families.",
+      "tasks": [],
+      "taskListScope": "Supporting physical sensing data rather than robot task labels.",
+      "capabilities": [
+        "Cross-sensor force transfer",
+        "Tactile calibration"
+      ],
+      "metrics": "Force prediction within and across sensors, with distinct unseen-object and held-out-sensor-unit checks.",
+      "robots": "Admittance-controlled delta robot.",
+      "sensors": "DIGIT, GelSight Mini, Daimon and a six-axis force–torque reference.",
+      "dataCollection": "Replay seeded force trajectories at the same contacts across multiple tactile sensors and retain a separate held-out sensor-unit subset.",
+      "data": "Source describes early recordings plus plans for additional units and a magnetic family.",
+      "protocol": "Compare force readout across sensor types and held-out units while preserving matched contact geometry and force history.",
+      "baselines": "Preliminary author cross-sensor encoder and within-sensor reference."
+    }
+  },
+  {
+    "id": "cats",
+    "name": "CaTS",
+    "title": "Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision",
+    "date": "2026-11-28",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "agent-rsi-icl",
+      "tactile-il",
+      "rgbd-3d"
+    ],
+    "resourceType": "policy",
+    "summary": "Compiles a demonstration-grounded robot program with local tactile supervision at contact transitions.",
+    "institution": "The University of Hong Kong and ViTai Robotics",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Depth",
+      "Tactile",
+      "Language",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.38632",
+      "project": "https://iairplane.github.io/tactile_agent_page/"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.38632v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://iairplane.github.io/tactile_agent_page/",
+        "label": "Author project and demonstrations",
+        "fields": [
+          "links.project"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "The human reference is RGB-D. Tactile observations during robot execution drive local checks and bounded adjustments. Foundation-model planning happens before the compiled program runs."
+    ],
+    "verified": "2026-12-04",
+    "policy": {
+      "family": "Code-as-policy with tactile supervision",
+      "baseModel": "Demonstration-conditioned planning and synthesized per-stage contact supervisors",
+      "modelSize": "Not reported",
+      "inputs": "One RGB-D human demonstration, task context and raw robot tactile feedback during execution.",
+      "outputs": "Stage programs, contact-conditioned bounded adjustments and transition events.",
+      "trainingMethod": "Generate stage plans and executable contact supervisors before a rollout; uses no foundation-model calls during the authored local execution path.",
+      "trainingData": "Single human demonstration as task prior; various real and simulated evaluation instances.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Six physical and twenty simulation tasks plus transfer across tactile sensors."
+    },
+    "relatedIds": [
+      "stagecraft",
+      "tacmi",
+      "guidedvtla"
+    ]
+  },
+  {
+    "id": "kinefuse",
+    "name": "KineFuse",
+    "title": "KineFuse: Kinematic-Aware Haptic Fusion for In-Hand Occluded-Object Pose Tracking",
+    "date": "2026-07-16",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "tactile-representation"
+    ],
+    "resourceType": "model",
+    "summary": "Combines vision with finger-aligned haptic observations to track objects when the fingers occlude a camera.",
+    "institution": "Korea Institute of Science and Technology and Korea University",
+    "venue": "IROS 2026",
+    "modalities": [
+      "RGB",
+      "Depth",
+      "Tactile",
+      "Force/Torque",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Dexterous hand"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2607.14842",
+      "project": "https://cold-young.github.io/kine-fuse/",
+      "repo": "https://github.com/cold-young/kine-fuse"
+    },
+    "release": {
+      "code": "Author repository contains project materials; no method source payload found",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2607.14842v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://cold-young.github.io/kine-fuse/",
+        "label": "Author project and demonstrations",
+        "fields": [
+          "links.project"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/cold-young/kine-fuse",
+        "label": "Official repository and paper context",
+        "fields": [
+          "release.code"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Haptic inputs are sparse binary contacts, proximal force–torque and joint readings. The pose tracker itself does not issue reorientation actions."
+    ],
+    "verified": "2026-12-04",
+    "model": {
+      "role": "In-hand 6D object pose tracking under occlusion",
+      "family": "Kinematics-aligned vision and haptic fusion",
+      "baseModel": "Frozen FoundationPose features and structured finger-token attention",
+      "modelSize": "Not reported",
+      "inputs": "RGB-D visual features, previous pose, hand joint angles, proximal wrench and binary contact.",
+      "outputs": "Object pose refined using temporally persistent visual and fingertip/body contact evidence.",
+      "trainingMethod": "Learn a structured finger token representation over combined clean and occluded synthetic reorientation sequences.",
+      "trainingData": "Paper-reported clean and occluded training sequence variants.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "Framewise, open-loop tracking and closed-loop simulated reorientation comparisons, plus physical demonstration videos."
+    },
+    "relatedIds": [
+      "neuralfeels",
+      "gelslam"
+    ]
+  },
+  {
     "id": "dinbv-grasp",
     "name": "DiNBV-Grasp",
     "title": "DiNBV-Grasp: Real-Time, Distance-Aware Two-Stage Next-Best-View Planning for Robotic Grasping",
@@ -1000,12 +3740,30 @@
           "model.evaluation"
         ],
         "sourceType": "primary"
+      },
+      {
+        "url": "https://stereohand.github.io/",
+        "label": "Related calibrated stereo hand reconstruction project with public code and checkpoint.",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "Independent publication or evaluation, not an upstream leaderboard update."
+      },
+      {
+        "url": "https://reconworldlab.github.io/handquery/",
+        "label": "Related multiview hand reconstruction with author checkpoint; independent of WinDEX release.",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "Independent publication or evaluation, not an upstream leaderboard update."
       }
     ],
     "caveats": [
       "The camera inputs are fisheye stereo RGB and inertial data. World scale follows calibration and VIO. The site illustrates capture categories, but a download of the full paper-reported training corpus was not verified."
     ],
-    "verified": "2026-12-01",
+    "verified": "2026-12-04",
     "model": {
       "role": "Metric hand pose and motion for dexterous retargeting",
       "family": "Fisheye stereo–inertial hand reconstruction",
@@ -1021,7 +3779,9 @@
       "evaluation": "Offline accuracy plus real-time coordinated arm/hand teleoperation and trajectory-based policy training experiments."
     },
     "relatedIds": [
-      "track-articulate-act"
+      "track-articulate-act",
+      "stereohand",
+      "handquery"
     ]
   },
   {
@@ -1182,12 +3942,30 @@
           "model.evaluation"
         ],
         "sourceType": "primary"
+      },
+      {
+        "url": "https://arxiv.org/html/2612.04728v1",
+        "label": "Related RGB articulation affordance estimation using egocentric hand motion supervision.",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "Independent publication or evaluation, not an upstream leaderboard update."
+      },
+      {
+        "url": "https://hand2robot.github.io/",
+        "label": "Related object-centric hand reconstruction with downstream robot retargeting.",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "Independent publication or evaluation, not an upstream leaderboard update."
       }
     ],
     "caveats": [
       "Real video is used as input; demonstrated interaction replay runs in MuJoCo. Any downstream robot policy would be a separate system."
     ],
-    "verified": "2026-12-01",
+    "verified": "2026-12-04",
     "model": {
       "role": "Real-to-simulation articulated geometry and human motion",
       "family": "Motion-grounded digital twin reconstruction",
@@ -1204,7 +3982,9 @@
     },
     "relatedIds": [
       "artkit",
-      "artreveal"
+      "artreveal",
+      "egoart",
+      "hand2robot-4d"
     ]
   },
   {
@@ -1632,12 +4412,30 @@
           "release.license"
         ],
         "sourceType": "primary"
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.06255",
+        "label": "Related measured-depth SLAM robustness study.",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "Independent publication or evaluation, not an upstream leaderboard update."
+      },
+      {
+        "url": "https://github.com/PKU-VCL-3DV/SLAM3R-V2",
+        "label": "Related monocular reconstruction and loop refinement; its current author repository is a publication tracker.",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "Independent publication or evaluation, not an upstream leaderboard update."
       }
     ],
     "caveats": [
       "Reusable mapping reference for RGB-D workspace geometry. The paper evaluates SLAM and mesh output without a manipulation policy. The upstream README advises non-commercial research use across the integrated stack."
     ],
-    "verified": "2026-12-01",
+    "verified": "2026-12-04",
     "model": {
       "role": "Live measured RGB-D geometry for workspace mapping",
       "family": "Directly optimized triangle-splatting SLAM",
@@ -1654,7 +4452,9 @@
     },
     "relatedIds": [
       "gazesplat",
-      "geart"
+      "geart",
+      "cr-gs-slam",
+      "slam3r-v2"
     ]
   },
   {
@@ -1840,12 +4640,30 @@
           "benchmark"
         ],
         "sourceType": "primary"
+      },
+      {
+        "url": "https://joehjhuang.github.io/gelslam/",
+        "label": "Related published tactile-only object mapper with public tactile tracking/reconstruction data.",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "Independent publication or evaluation, not an upstream leaderboard update."
+      },
+      {
+        "url": "https://cold-young.github.io/kine-fuse/",
+        "label": "Related vision and sparse haptic in-hand pose tracking under occlusion.",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "Independent publication or evaluation, not an upstream leaderboard update."
       }
     ],
     "caveats": [
       "The online estimator is a perception model. A separately trained proprioceptive rotation controller drives the hand. Public tactile transformers predict local contact geometry."
     ],
-    "verified": "2026-12-01",
+    "verified": "2026-12-04",
     "model": {
       "role": "Online visuotactile shape mapping and 6D object tracking during hand manipulation",
       "family": "Object-centric neural SDF and pose graph co-optimization",
@@ -1885,7 +4703,9 @@
     "benchmarkName": "FeelSight",
     "relatedIds": [
       "aurora-reconstruction",
-      "toysrus"
+      "toysrus",
+      "gelslam",
+      "kinefuse"
     ],
     "releaseByCollection": {
       "benchmark": {
@@ -10021,6 +12841,15 @@
         ],
         "sourceType": "primary",
         "note": "Independent evaluation uses a selected task subset. The upstream release scope and official result set are separate."
+      },
+      {
+        "url": "https://roboforce-ai.github.io/contact-wam/",
+        "label": "Independent Contact-WAM comparison and one-checkpoint benchmark protocol.",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "Independent publication or evaluation, not an upstream leaderboard update."
       }
     ],
     "caveats": [
@@ -10053,7 +12882,7 @@
         "note": "Author method diagram: observation processing, multimodal learning and action/control pathways."
       }
     ],
-    "verified": "2026-11-30",
+    "verified": "2026-12-04",
     "releaseByCollection": {
       "benchmark": {
         "code": "Available",
@@ -10084,7 +12913,8 @@
       "evaluation": "OpenViTac11 simulation/8 real tasks; co-training on Insert USB and Gear Assembly"
     },
     "relatedIds": [
-      "mxi-retac"
+      "mxi-retac",
+      "contact-wam"
     ],
     "policyName": "OpenVTLA",
     "benchmarkName": "OpenViTac",
@@ -20839,6 +23669,15 @@
         ],
         "sourceType": "primary",
         "note": "420 benchmark episodes are paper evaluation and not an official live leaderboard entry."
+      },
+      {
+        "url": "https://github.com/yy-yi/StageCraft#readme",
+        "label": "Independent StageCraft evaluation with layout 0, seed 0 and its paper-defined 46-instance protocol.",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "Independent publication or evaluation, not an upstream leaderboard update."
       }
     ],
     "caveats": [
@@ -20856,7 +23695,7 @@
         "pdfPage": 6
       }
     ],
-    "verified": "2026-11-30",
+    "verified": "2026-12-04",
     "releaseByCollection": {
       "benchmark": {
         "code": "Available",
@@ -20869,7 +23708,8 @@
     "relatedIds": [
       "robodojo-mirror",
       "roboelo",
-      "leap-lean-policy"
+      "leap-lean-policy",
+      "stagecraft"
     ]
   },
   {
@@ -24983,6 +27823,24 @@
           "benchmark.dataCollection"
         ],
         "note": "Original method/data protocol reviewed for the collection mechanism. Data volume, evaluation rollouts and downstream training remain separate; undisclosed or unresolved interfaces are labeled explicitly."
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.38699",
+        "label": "Related independent dexterous world-model interaction and decoding benchmark.",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "Independent publication or evaluation, not an upstream leaderboard update."
+      },
+      {
+        "url": "https://dexunison.github.io/",
+        "label": "Related independent dexterous simulation benchmark and data engine.",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "Independent publication or evaluation, not an upstream leaderboard update."
       }
     ],
     "caveats": [
@@ -24999,7 +27857,7 @@
         "pdfPage": 5
       }
     ],
-    "verified": "2026-10-17",
+    "verified": "2026-12-04",
     "releaseByCollection": {
       "benchmark": {
         "code": "Available",
@@ -25009,7 +27867,10 @@
         "notes": "Source, teleoperation and LeRobot datasets public; third-party components have distinct licenses."
       }
     },
-    "relatedIds": []
+    "relatedIds": [
+      "dexwm-bench",
+      "dexunison"
+    ]
   },
   {
     "id": "evo-depth",
@@ -30039,6 +32900,24 @@
         ],
         "sourceType": "primary",
         "note": "Independent evaluation uses a selected task subset. The upstream release scope and official result set are separate."
+      },
+      {
+        "url": "https://shengqi77.github.io/GuidedVTLA-Web/",
+        "label": "Independent GuidedVTLA results paired with public archives and per-task simulator checkpoints.",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "Independent publication or evaluation, not an upstream leaderboard update."
+      },
+      {
+        "url": "https://roboforce-ai.github.io/contact-wam/",
+        "label": "Independent Contact-WAM benchmark results from a single checkpoint across UniVTAC tasks.",
+        "fields": [
+          "relatedIds"
+        ],
+        "sourceType": "primary",
+        "note": "Independent publication or evaluation, not an upstream leaderboard update."
       }
     ],
     "caveats": [
@@ -30063,7 +32942,7 @@
         "note": "Real transfer tasks; separate scope from simulation suite."
       }
     ],
-    "verified": "2026-11-30",
+    "verified": "2026-12-04",
     "releaseByCollection": {
       "benchmark": {
         "code": "Available",
@@ -30074,7 +32953,9 @@
       }
     },
     "relatedIds": [
-      "mxi-retac"
+      "mxi-retac",
+      "guidedvtla",
+      "contact-wam"
     ]
   },
   {

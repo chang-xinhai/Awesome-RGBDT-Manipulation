@@ -66,3 +66,5 @@ Contact-rich data synthesis, tactile representation learning and an eight-task c
 4. [Official source](https://github.com/univtac/UniVTAC/blob/main/LICENSE) — License text read directly; code license does not automatically cover models, data or simulator.
 5. [Data collection method and scope](https://arxiv.org/abs/2602.10093) — Original method/data protocol reviewed for the collection mechanism. Data volume, evaluation rollouts and downstream training remain separate; undisclosed or unresolved interfaces are labeled explicitly.
 6. [MXI-ReTac external tactile evaluation](https://arxiv.org/html/2611.37034v1) — Independent evaluation uses a selected task subset. The upstream release scope and official result set are separate.
+7. [Independent GuidedVTLA results paired with public archives and per-task simulator checkpoints.](https://shengqi77.github.io/GuidedVTLA-Web/) — Independent publication or evaluation, not an upstream leaderboard update.
+8. [Independent Contact-WAM benchmark results from a single checkpoint across UniVTAC tasks.](https://roboforce-ai.github.io/contact-wam/) — Independent publication or evaluation, not an upstream leaderboard update.

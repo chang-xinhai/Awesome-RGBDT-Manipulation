@@ -1,7 +1,142 @@
 {
   "purpose": "Official sources for future reviewed updates; no automatic publishing",
-  "reviewed": "2026-12-01",
+  "reviewed": "2026-12-04",
   "sources": [
+    {
+      "work": "stagecraft",
+      "kind": "code",
+      "url": "https://github.com/yy-yi/StageCraft"
+    },
+    {
+      "work": "catch-hoi",
+      "kind": "project",
+      "url": "https://dinnno.github.io/catch/"
+    },
+    {
+      "work": "s3al",
+      "kind": "project",
+      "url": "https://research.beingbeyond.com/s3al"
+    },
+    {
+      "work": "tachinpose-vet",
+      "kind": "project",
+      "url": "https://tachintech.github.io/TachinPose-VET/"
+    },
+    {
+      "work": "dexhoi",
+      "kind": "project",
+      "url": "https://dexhoi27.github.io/"
+    },
+    {
+      "work": "dexunison",
+      "kind": "project",
+      "url": "https://dexunison.github.io/"
+    },
+    {
+      "work": "finest",
+      "kind": "project",
+      "url": "https://awilekong.github.io/FINEST-Paper/"
+    },
+    {
+      "work": "finest",
+      "kind": "code",
+      "url": "https://github.com/Awilekong/FINEST"
+    },
+    {
+      "work": "seeingtouch",
+      "kind": "project",
+      "url": "https://seeingtouch.github.io/"
+    },
+    {
+      "work": "seeingtouch",
+      "kind": "code",
+      "url": "https://github.com/ZhangZhiyuanZhang/SeeingTouch"
+    },
+    {
+      "work": "guidedvtla",
+      "kind": "project",
+      "url": "https://shengqi77.github.io/GuidedVTLA-Web/"
+    },
+    {
+      "work": "guidedvtla",
+      "kind": "code",
+      "url": "https://github.com/Shengqi77/GuidedVTLA"
+    },
+    {
+      "work": "contact-wam",
+      "kind": "project",
+      "url": "https://roboforce-ai.github.io/contact-wam/"
+    },
+    {
+      "work": "dexify",
+      "kind": "project",
+      "url": "https://sanbens.github.io/dexify/"
+    },
+    {
+      "work": "hand2robot-4d",
+      "kind": "project",
+      "url": "https://hand2robot.github.io/"
+    },
+    {
+      "work": "map2slam",
+      "kind": "project",
+      "url": "https://robbyant-research.github.io/Map2SLAM/"
+    },
+    {
+      "work": "map2slam",
+      "kind": "code",
+      "url": "https://github.com/robbyant-research/Map2SLAM"
+    },
+    {
+      "work": "stereohand",
+      "kind": "project",
+      "url": "https://stereohand.github.io/"
+    },
+    {
+      "work": "stereohand",
+      "kind": "code",
+      "url": "https://github.com/stereohand/StereoHand"
+    },
+    {
+      "work": "handquery",
+      "kind": "project",
+      "url": "https://reconworldlab.github.io/handquery/"
+    },
+    {
+      "work": "handquery",
+      "kind": "code",
+      "url": "https://github.com/ReconWorldLab/handquery"
+    },
+    {
+      "work": "gelslam",
+      "kind": "project",
+      "url": "https://joehjhuang.github.io/gelslam/"
+    },
+    {
+      "work": "gelslam",
+      "kind": "code",
+      "url": "https://github.com/rpl-cmu/gelslam"
+    },
+    {
+      "work": "demo2skill",
+      "kind": "project",
+      "url": "https://orangerangeangenge.github.io/Demo2Skill/"
+    },
+    {
+      "work": "dexmimicanything",
+      "kind": "project",
+      "url": "https://dexmimicanything.github.io/"
+    },
+    {
+      "work": "cats",
+      "kind": "project",
+      "url": "https://iairplane.github.io/tactile_agent_page/"
+    },
+    {
+      "work": "kinefuse",
+      "kind": "project",
+      "url": "https://cold-young.github.io/kine-fuse/"
+    },
     {
       "work": "dinbv-grasp",
       "kind": "code",

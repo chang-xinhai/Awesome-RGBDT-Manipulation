@@ -1,23 +1,23 @@
 # Coverage and evidence boundary
 
-Review cutoff: 2026-12-01. 990 unique records; 98 benchmark records; 751 policy records; 111 models; 10 surveys; 56 supporting resources. Collection and category counts overlap. Models have representation/prediction interfaces, surveys have review scope, and neither adds to the executable-policy count.
+Review cutoff: 2026-12-04. 1020 unique records; 101 benchmark records; 762 policy records; 125 models; 10 surveys; 59 supporting resources. Collection and category counts overlap. Models have representation/prediction interfaces, surveys have review scope, and neither adds to the executable-policy count.
 
 ## Search areas
 
-- Visuo-Tactile Benchmarks: 32 records with this classification.
-- Precision and Assembly: 36 records with this classification.
-- Dexterous Manipulation: 21 records with this classification.
-- General Manipulation: 44 records with this classification.
-- Robustness and Evaluation: 39 records with this classification.
-- Supporting Tools and Data: 56 records with this classification.
-- Visuo-Tactile Policy Learning: 116 records with this classification.
-- Tactile VLA and World-Action Models: 129 records with this classification.
-- RGB-D and 3D Policies: 256 records with this classification.
-- Tactile Representations and Pretraining: 54 records with this classification.
-- Geometry and Predictive Models: 72 records with this classification.
-- Visual Precision and Reinforcement Learning: 63 records with this classification.
-- Agent / RSI / ICL: 306 records with this classification.
-- Generalist Policy Foundations: 205 records with this classification.
+- Visuo-Tactile Benchmarks: 33 records with this classification.
+- Precision and Assembly: 37 records with this classification.
+- Dexterous Manipulation: 23 records with this classification.
+- General Manipulation: 45 records with this classification.
+- Robustness and Evaluation: 40 records with this classification.
+- Supporting Tools and Data: 59 records with this classification.
+- Visuo-Tactile Policy Learning: 121 records with this classification.
+- Tactile VLA and World-Action Models: 133 records with this classification.
+- RGB-D and 3D Policies: 264 records with this classification.
+- Tactile Representations and Pretraining: 57 records with this classification.
+- Geometry and Predictive Models: 86 records with this classification.
+- Visual Precision and Reinforcement Learning: 64 records with this classification.
+- Agent / RSI / ICL: 310 records with this classification.
+- Generalist Policy Foundations: 209 records with this classification.
 
 ## Benchmark-to-policy source audit
 

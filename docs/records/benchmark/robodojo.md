@@ -108,3 +108,4 @@ Unified simulation/physical benchmark with five capability dimensions and common
 13. [Extension uses RoboDojo scene and checkpoint interfaces; matched mirror controls have their own record](https://github.com/iPPLab/robodojo-mirror#readme)
 14. [RoboElo cross-benchmark meta-analysis includes RoboDojo](https://arxiv.org/html/2611.37509v1)
 15. [Independent LEAP fixed-protocol RoboDojo trial](https://arxiv.org/html/2611.36564v1) — 420 benchmark episodes are paper evaluation and not an official live leaderboard entry.
+16. [Independent StageCraft evaluation with layout 0, seed 0 and its paper-defined 46-instance protocol.](https://github.com/yy-yi/StageCraft#readme) — Independent publication or evaluation, not an upstream leaderboard update.
