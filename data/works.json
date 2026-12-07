@@ -109975,5 +109975,3663 @@
       "fmhr",
       "mt-hoi"
     ]
+  },
+  {
+    "id": "act-active-stereo-humanoid",
+    "name": "Active Stereo ACT Humanoid",
+    "title": "Active Stereo-Camera Outperforms Multi-Sensor Setup in ACT Imitation Learning for Humanoid Manipulation",
+    "date": "2026-03-30",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "rgbd-3d"
+    ],
+    "resourceType": "policy",
+    "summary": "Ablates stereo RGB, wrist monocular cameras, depth, and tactile inputs in ACT imitation learning on Unitree G1 with three-finger dexterous hands.",
+    "institution": "Leibniz University Hannover",
+    "venue": "arXiv",
+    "modalities": [
+      "RGB",
+      "Depth",
+      "Stereo",
+      "Tactile",
+      "Proprioception"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [
+      "Humanoid",
+      "Bimanual",
+      "Multi-finger hand"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2603.28422",
+      "code": "https://github.com/kuehnrobin/UAF_unitree_g1",
+      "data": "https://huggingface.co/datasets/kuehnrobin/uaf_g1_cubes_in_box"
+    },
+    "release": {
+      "code": "Available at kuehnrobin/UAF_unitree_g1",
+      "weights": "Training and evaluation framework provided",
+      "data": "Available at huggingface.co/datasets/kuehnrobin/uaf_g1_cubes_in_box",
+      "license": "See repository LICENSE file",
+      "notes": "Demonstrates active-stereo head sensor configuration outperforming redundant wrist and depth streams in humanoid ACT tasks."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2603.28422",
+        "label": "Primary paper and Unitree G1 humanoid ablation results",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "policy",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/kuehnrobin/UAF_unitree_g1",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      },
+      {
+        "url": "https://huggingface.co/datasets/kuehnrobin/uaf_g1_cubes_in_box",
+        "label": "Official manipulation dataset",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Single-camera active stereo advantage reflects task-specific capacity and overfitting tradeoffs on ACT humanoid manipulation benchmarks."
+    ],
+    "verified": "2026-12-07",
+    "policy": {
+      "family": "ACT",
+      "baseModel": "Action Chunking with Transformers (ACT)",
+      "modelSize": "Reported in paper",
+      "inputs": "Head active stereo RGB/depth streams, wrist views (ablated), joint state, and three-finger pressure sensors.",
+      "outputs": "Action chunks driving dual-arm Unitree G1 humanoid with three-finger hands.",
+      "trainingData": "Human teleoperated Unitree G1 cube sorting and manipulation demonstrations.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "GPU workstation training + physical Unitree G1 humanoid deployment.",
+      "controlRate": "Real-time teleoperation and deployment control loop",
+      "trainingMethod": "Behavioral cloning with ACT chunked sequence prediction and systematic sensor ablations.",
+      "evaluation": "Physical Unitree G1 cube placement and can-sorting tasks comparing single active stereo vs multi-sensor suites."
+    },
+    "relatedIds": [
+      "act-depth-failure",
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "xstereo-scaling",
+    "name": "XStereo (Scaling Laws)",
+    "title": "Data Scaling Laws in Stereo Matching: From In-domain Fitting to Cross-domain Generalization",
+    "date": "2026-10-28",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "supporting-resources"
+    ],
+    "resourceType": "dataset",
+    "summary": "Synthetic high-diversity stereo corpus investigating synthetic-to-real scaling laws for stereo foundation models.",
+    "institution": "XPENG Motors",
+    "venue": "WACV 2027",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2610.38600",
+      "data": "https://huggingface.co/datasets/Tong-Zhao/XStereo"
+    },
+    "release": {
+      "code": "Not released separately",
+      "weights": "See official repository",
+      "data": "Available (gated CC BY-NC 4.0) at huggingface.co/datasets/Tong-Zhao/XStereo",
+      "license": "CC BY-NC 4.0",
+      "notes": "Verified from primary paper and linked artifacts on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2610.38600",
+        "label": "Author paper and dataset/benchmark specification",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "modalities",
+          "caveats",
+          "benchmark",
+          "benchmark.dataCollection"
+        ]
+      },
+      {
+        "url": "https://huggingface.co/datasets/Tong-Zhao/XStereo",
+        "label": "Official dataset download",
+        "fields": [
+          "links",
+          "release",
+          "benchmark.data"
+        ]
+      }
+    ],
+    "caveats": [],
+    "verified": "2026-12-07",
+    "benchmark": {
+      "simulator": "Procedural synthetic renderer",
+      "simulatorVersion": "Not reported",
+      "taskCount": "Supporting stereo dataset or benchmark",
+      "tasks": [
+        "Zero-shot stereo scaling evaluation",
+        "Cross-domain generalization analysis"
+      ],
+      "taskListScope": "Perception and stereo matching evaluation scope; no closed-loop policy task count.",
+      "capabilities": "Stereo training and evaluation benchmark",
+      "metrics": "EPE, D1, bad-pixel threshold, AbsRel, or RMSE",
+      "robots": "Not applicable",
+      "sensors": "Synthetic rectified RGB stereo and rendered disparity",
+      "dataCollection": "Procedurally rendered synthetic stereo scenes with controlled object/texture/lighting diversity.",
+      "data": "Gated CC BY-NC 4.0 XStereo dataset hosted on Hugging Face.",
+      "protocol": "Standard cross-domain zero-shot or supervised stereo matching protocol.",
+      "baselines": "Evaluated against modern deep and foundation stereo matchers."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "eventkitchen",
+    "name": "EventKitchen",
+    "title": "Cooking beyond Frames: A Stereo Event Camera Dataset in the Kitchen",
+    "date": "2026-08-05",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "supporting-resources"
+    ],
+    "resourceType": "dataset",
+    "summary": "Wearable synchronized stereo event-camera and RGB egocentric dataset in unscripted kitchen manipulation.",
+    "institution": "TU Delft",
+    "venue": "ECCV 2026",
+    "modalities": [
+      "RGB",
+      "Stereo",
+      "Event"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2608.04865",
+      "project": "https://chengmingf.github.io/EventKitchen.github.io/",
+      "code": "https://github.com/ChengmingF/EventKitchen_toolkit"
+    },
+    "release": {
+      "code": "Available (EventKitchen_toolkit)",
+      "weights": "See official repository",
+      "data": "Published via project page",
+      "license": "See repository and project page terms",
+      "notes": "Verified from primary paper and linked artifacts on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2608.04865",
+        "label": "Author paper and dataset/benchmark specification",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "modalities",
+          "caveats",
+          "benchmark",
+          "benchmark.dataCollection"
+        ]
+      },
+      {
+        "url": "https://github.com/ChengmingF/EventKitchen_toolkit",
+        "label": "Official repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [],
+    "verified": "2026-12-07",
+    "benchmark": {
+      "simulator": "Physical egocentric wearable stereo rig",
+      "simulatorVersion": "Not reported",
+      "taskCount": "Supporting stereo dataset or benchmark",
+      "tasks": [
+        "Egocentric stereo event perception",
+        "Object detection and stereo depth in cooking"
+      ],
+      "taskListScope": "Perception and stereo matching evaluation scope; no closed-loop policy task count.",
+      "capabilities": "Stereo training and evaluation benchmark",
+      "metrics": "EPE, D1, bad-pixel threshold, AbsRel, or RMSE",
+      "robots": "Not applicable",
+      "sensors": "Synchronized stereo event streams and stereo RGB frames",
+      "dataCollection": "Real-world wearable helmet rig capturing synchronized binocular event and frame streams during cooking.",
+      "data": "Dataset download links and EventKitchen toolkit published via official project page.",
+      "protocol": "Standard cross-domain zero-shot or supervised stereo matching protocol.",
+      "baselines": "Evaluated against modern deep and foundation stereo matchers."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "orin-depth-benchmark",
+    "name": "Orin Depth Benchmark",
+    "title": "Which Depth Estimator for Jetson AGX Orin? A 2026 Benchmark of Monocular and Stereo Methods",
+    "date": "2026-10-19",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "supporting-resources"
+    ],
+    "resourceType": "benchmark",
+    "summary": "Embedded Jetson AGX Orin latency, memory, and edge accuracy benchmark comparing modern stereo and monocular estimators.",
+    "institution": "NODAR Inc.",
+    "venue": "arXiv",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2610.27199",
+      "code": "https://github.com/nodarhub/orin-depth-benchmark"
+    },
+    "release": {
+      "code": "Available (MIT) at nodarhub/orin-depth-benchmark",
+      "weights": "See official repository",
+      "data": "Uses public evaluation sets",
+      "license": "MIT",
+      "notes": "Verified from primary paper and linked artifacts on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2610.27199",
+        "label": "Author paper and dataset/benchmark specification",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "modalities",
+          "caveats",
+          "benchmark",
+          "benchmark.dataCollection"
+        ]
+      },
+      {
+        "url": "https://github.com/nodarhub/orin-depth-benchmark",
+        "label": "Official repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [],
+    "verified": "2026-12-07",
+    "benchmark": {
+      "simulator": "Embedded TensorRT/ONNX evaluation on Jetson AGX Orin",
+      "simulatorVersion": "Not reported",
+      "taskCount": "Supporting stereo dataset or benchmark",
+      "tasks": [
+        "Jetson AGX Orin latency and accuracy benchmarking",
+        "Boundary and edge point-cloud fidelity evaluation"
+      ],
+      "taskListScope": "Perception and stereo matching evaluation scope; no closed-loop policy task count.",
+      "capabilities": "Stereo training and evaluation benchmark",
+      "metrics": "EPE, D1, bad-pixel threshold, AbsRel, or RMSE",
+      "robots": "Not applicable",
+      "sensors": "Rectified RGB and stereo pairs",
+      "dataCollection": "Runs public stereo and monocular models on standardized Middlebury/ETH3D/KITTI and edge hardware inputs.",
+      "data": "Benchmark harness and scripts released under MIT license.",
+      "protocol": "Standard cross-domain zero-shot or supervised stereo matching protocol.",
+      "baselines": "Evaluated against modern deep and foundation stereo matchers."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "rgb-nir-stereo",
+    "name": "RGB-NIR Stereo",
+    "title": "Pixel-aligned RGB-NIR Stereo Imaging and Dataset for Robot Vision",
+    "date": "2024-11-27",
+    "year": 2024,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "supporting-resources"
+    ],
+    "resourceType": "dataset",
+    "summary": "Pixel-aligned RGB and near-infrared stereo capture rig and dataset with LiDAR ground truth for robot vision.",
+    "institution": "POSTECH",
+    "venue": "arXiv",
+    "modalities": [
+      "RGB",
+      "NIR",
+      "Stereo",
+      "Depth"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2411.18025"
+    },
+    "release": {
+      "code": "Not released",
+      "weights": "See official repository",
+      "data": "Paper documentation",
+      "license": "See paper",
+      "notes": "Verified from primary paper and linked artifacts on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2411.18025",
+        "label": "Author paper and dataset/benchmark specification",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "modalities",
+          "caveats",
+          "benchmark",
+          "benchmark.dataCollection"
+        ]
+      }
+    ],
+    "caveats": [],
+    "verified": "2026-12-07",
+    "benchmark": {
+      "simulator": "Physical dual-spectral beam-splitter stereo rig",
+      "simulatorVersion": "Not reported",
+      "taskCount": "Supporting stereo dataset or benchmark",
+      "tasks": [
+        "Cross-spectral RGB-NIR stereo matching",
+        "Challenging-lighting robot vision"
+      ],
+      "taskListScope": "Perception and stereo matching evaluation scope; no closed-loop policy task count.",
+      "capabilities": "Stereo training and evaluation benchmark",
+      "metrics": "EPE, D1, bad-pixel threshold, AbsRel, or RMSE",
+      "robots": "Not applicable",
+      "sensors": "Pixel-aligned RGB + NIR stereo pairs and registered LiDAR depth",
+      "dataCollection": "Custom PTP-synchronized beam-splitter RGB-NIR stereo camera rig calibrated with LiDAR.",
+      "data": "Hardware design, calibration protocol, and dataset benchmarks detailed in paper.",
+      "protocol": "Standard cross-domain zero-shot or supervised stereo matching protocol.",
+      "baselines": "Evaluated against modern deep and foundation stereo matchers."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "openstereo",
+    "name": "OpenStereo",
+    "title": "OpenStereo: A Comprehensive Benchmark for Stereo Matching and Strong Baseline",
+    "date": "2023-12-01",
+    "year": 2023,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "supporting-resources"
+    ],
+    "resourceType": "evaluation-tool",
+    "summary": "Unified PyTorch benchmark suite and StereoBase reference implementation covering major deep stereo architectures.",
+    "institution": "Wuhan University",
+    "venue": "arXiv",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2312.00343",
+      "code": "https://github.com/XiandaGuo/OpenStereo"
+    },
+    "release": {
+      "code": "Available at XiandaGuo/OpenStereo",
+      "weights": "See official repository",
+      "data": "Integrates public stereo benchmarks",
+      "license": "See repository terms",
+      "notes": "Verified from primary paper and linked artifacts on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2312.00343",
+        "label": "Author paper and dataset/benchmark specification",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "modalities",
+          "caveats",
+          "benchmark",
+          "benchmark.dataCollection"
+        ]
+      },
+      {
+        "url": "https://github.com/XiandaGuo/OpenStereo",
+        "label": "Official repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [],
+    "verified": "2026-12-07",
+    "benchmark": {
+      "simulator": "PyTorch distributed benchmark harness",
+      "simulatorVersion": "Not reported",
+      "taskCount": "Supporting stereo dataset or benchmark",
+      "tasks": [
+        "Unified training and evaluation of deep stereo models",
+        "StereoBase architecture benchmarking"
+      ],
+      "taskListScope": "Perception and stereo matching evaluation scope; no closed-loop policy task count.",
+      "capabilities": "Stereo training and evaluation benchmark",
+      "metrics": "EPE, D1, bad-pixel threshold, AbsRel, or RMSE",
+      "robots": "Not applicable",
+      "sensors": "Rectified RGB stereo datasets",
+      "dataCollection": "Unified training/evaluation pipelines across Scene Flow, KITTI, Middlebury, ETH3D, and DrivingStereo.",
+      "data": "Open-source codebase maintained at XiandaGuo/OpenStereo.",
+      "protocol": "Standard cross-domain zero-shot or supervised stereo matching protocol.",
+      "baselines": "Evaluated against modern deep and foundation stereo matchers."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "deq-stereo",
+    "name": "DEQ-Stereo",
+    "title": "DEQ-Stereo: Deep Equilibrium Video Stereo Matching via Adaptive Convergence",
+    "date": "2026-10-29",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Uses deep equilibrium fixed-point solving with adaptive convergence across streaming stereo video frames.",
+    "institution": "Daegu Gyeongbuk Institute of Science and Technology (DGIST)",
+    "venue": "ACCV 2026",
+    "modalities": [
+      "RGB",
+      "Stereo",
+      "Video"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2610.39701",
+      "project": "https://kiljoon.github.io/projects/DEQStereo/"
+    },
+    "release": {
+      "code": "Project page released",
+      "weights": "See project page",
+      "data": "Evaluated on standard stereo benchmarks.",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2610.39701",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Video stereo equilibrium model",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Synchronized stereo RGB video sequences",
+      "outputs": "Adaptive streaming video stereo disparity.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Uses deep equilibrium fixed-point solving with adaptive convergence across streaming stereo video frames."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "ppm-stereo",
+    "name": "PPMStereo",
+    "title": "PPMStereo: Pick-and-Play Memory Construction for Consistent Dynamic Stereo Matching",
+    "date": "2025-10-23",
+    "year": 2025,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Constructs selective temporal memory representations to maintain consistent disparity over dynamic stereo videos.",
+    "institution": "City University of Hong Kong",
+    "venue": "NeurIPS 2025",
+    "modalities": [
+      "RGB",
+      "Stereo",
+      "Video"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2510.20178",
+      "code": "https://github.com/cocowy1/PPMStereo"
+    },
+    "release": {
+      "code": "Available (MIT) at cocowy1/PPMStereo",
+      "weights": "Checkpoints referenced in repository",
+      "data": "Evaluated on standard stereo benchmarks.",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2510.20178",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/cocowy1/PPMStereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Video stereo memory network",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Dynamic stereo RGB video sequences",
+      "outputs": "Temporally consistent dynamic video stereo disparity.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Constructs selective temporal memory representations to maintain consistent disparity over dynamic stereo videos."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "spikestereonet",
+    "name": "SpikeStereoNet",
+    "title": "SpikeStereoNet: A Brain-Inspired Framework for Stereo Depth Estimation from Spike Streams",
+    "date": "2025-05-26",
+    "year": 2025,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Brain-inspired spatiotemporal architecture estimating high-speed stereo depth directly from continuous neuromorphic spike streams.",
+    "institution": "Peking University",
+    "venue": "ICLR 2026",
+    "modalities": [
+      "Stereo",
+      "Event",
+      "Video"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2505.19487",
+      "code": "https://github.com/Criticality-Cognitive-Computation-Lab/SpikeStereoNet"
+    },
+    "release": {
+      "code": "Available (MIT) at Criticality-Cognitive-Computation-Lab/SpikeStereoNet",
+      "weights": "Check paper / repo",
+      "data": "Evaluated on standard stereo benchmarks.",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2505.19487",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/Criticality-Cognitive-Computation-Lab/SpikeStereoNet",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Neuromorphic temporal stereo",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Binocular asynchronous spike camera streams",
+      "outputs": "High-speed stereo disparity from spike streams.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Brain-inspired spatiotemporal architecture estimating high-speed stereo depth directly from continuous neuromorphic spike streams."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "stereo-any-video",
+    "name": "Stereo Any Video",
+    "title": "Stereo Any Video: Temporally Consistent Stereo Matching",
+    "date": "2025-03-07",
+    "year": 2025,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Integrates video temporal attention and optical-flow alignment to achieve zero-shot temporally consistent stereo matching.",
+    "institution": "Imperial College London",
+    "venue": "ICCV 2025",
+    "modalities": [
+      "RGB",
+      "Stereo",
+      "Video"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2503.05549",
+      "project": "https://tomtomtommi.github.io/StereoAnyVideo/",
+      "code": "https://github.com/TomTomTommi/stereoanyvideo"
+    },
+    "release": {
+      "code": "Available (Apache-2.0) at TomTomTommi/stereoanyvideo",
+      "weights": "Checkpoints available via repository",
+      "data": "Evaluated on standard stereo benchmarks.",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2503.05549",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/TomTomTommi/stereoanyvideo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Temporal stereo foundation model",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Dynamic stereo RGB video sequences",
+      "outputs": "Temporally consistent dynamic stereo disparity.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Integrates video temporal attention and optical-flow alignment to achieve zero-shot temporally consistent stereo matching."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "tcs-stereo",
+    "name": "TC-Stereo",
+    "title": "Temporally Consistent Stereo Matching",
+    "date": "2024-07-16",
+    "year": 2024,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Propagates aligned historical cost and feature states across video frames to stabilize dynamic stereo disparity.",
+    "institution": "Beijing Institute of Technology",
+    "venue": "ECCV 2024",
+    "modalities": [
+      "RGB",
+      "Stereo",
+      "Video"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2407.11950",
+      "code": "https://github.com/jiaxiZeng/Temporally-Consistent-Stereo-Matching"
+    },
+    "release": {
+      "code": "Available (MIT) at jiaxiZeng/Temporally-Consistent-Stereo-Matching",
+      "weights": "See repository",
+      "data": "Evaluated on standard stereo benchmarks.",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2407.11950",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/jiaxiZeng/Temporally-Consistent-Stereo-Matching",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Temporal stereo matching",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Synchronized stereo video sequences",
+      "outputs": "Temporally smooth video disparity sequences.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Propagates aligned historical cost and feature states across video frames to stabilize dynamic stereo disparity."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "temporal-event-stereo",
+    "name": "Temporal Event Stereo",
+    "title": "Temporal Event Stereo via Joint Learning with Stereoscopic Flow",
+    "date": "2024-07-15",
+    "year": 2024,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Jointly learns temporal stereo disparity and stereoscopic optical flow from asynchronous stereo event streams.",
+    "institution": "KAIST",
+    "venue": "ECCV 2024",
+    "modalities": [
+      "Stereo",
+      "Event",
+      "Video"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2407.10831",
+      "code": "https://github.com/mickeykang16/TemporalEventStereo"
+    },
+    "release": {
+      "code": "Available at mickeykang16/TemporalEventStereo",
+      "weights": "Checkpoints linked in repository",
+      "data": "Evaluated on standard stereo benchmarks.",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2407.10831",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/mickeykang16/TemporalEventStereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Event temporal stereo",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Binocular asynchronous event streams",
+      "outputs": "Continuous disparity and stereoscopic flow.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Jointly learns temporal stereo disparity and stereoscopic optical flow from asynchronous stereo event streams."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "bida-stereo",
+    "name": "BiDAStereo",
+    "title": "Match-Stereo-Videos: Bidirectional Alignment for Consistent Dynamic Stereo Matching",
+    "date": "2024-03-16",
+    "year": 2024,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Employs triple-frame bidirectional temporal alignment across cost volumes to improve dynamic video stereo consistency.",
+    "institution": "Imperial College London",
+    "venue": "ECCV 2024",
+    "modalities": [
+      "RGB",
+      "Stereo",
+      "Video"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2403.10755",
+      "project": "https://tomtomtommi.github.io/BiDAStereo/",
+      "code": "https://github.com/TomTomTommi/bidastereo"
+    },
+    "release": {
+      "code": "Available (MIT) at TomTomTommi/bidastereo",
+      "weights": "Checkpoints linked in repository",
+      "data": "Evaluated on standard stereo benchmarks.",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2403.10755",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/TomTomTommi/bidastereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Bidirectional video stereo",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Dynamic stereo RGB video sequences",
+      "outputs": "Temporally consistent dynamic disparity.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Employs triple-frame bidirectional temporal alignment across cost volumes to improve dynamic video stereo consistency."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "xr-stereo",
+    "name": "Stereo Matching in Time",
+    "title": "Stereo Matching in Time: 100+ FPS Video Stereo Matching for Extended Reality",
+    "date": "2023-09-08",
+    "year": 2023,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Unrolls iterative stereo refinement across adjacent video frames to achieve 100+ FPS low-latency XR video stereo.",
+    "institution": "Tencent XR Vision Labs",
+    "venue": "WACV 2024",
+    "modalities": [
+      "RGB",
+      "Stereo",
+      "Video"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2309.04183",
+      "data": "https://github.com/za-cheng/XR-Stereo"
+    },
+    "release": {
+      "code": "Benchmark/data tools at za-cheng/XR-Stereo",
+      "weights": "Not released",
+      "data": "Evaluated on standard stereo benchmarks.",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2309.04183",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/za-cheng/XR-Stereo",
+        "label": "Official released dataset",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Streaming video stereo",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Real-time stereo video streams",
+      "outputs": "Low-latency streaming stereo disparity.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Unrolls iterative stereo refinement across adjacent video frames to achieve 100+ FPS low-latency XR video stereo."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "dynamic-stereo",
+    "name": "DynamicStereo",
+    "title": "DynamicStereo: Consistent Dynamic Depth from Stereo Videos",
+    "date": "2023-05-03",
+    "year": 2023,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Combines spatial stereo matching with divided space-time attention across multi-frame windows for dynamic video depth.",
+    "institution": "Meta AI",
+    "venue": "CVPR 2023",
+    "modalities": [
+      "RGB",
+      "Stereo",
+      "Video"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2305.02296",
+      "project": "https://dynamic-stereo.github.io/",
+      "code": "https://github.com/facebookresearch/dynamic_stereo"
+    },
+    "release": {
+      "code": "Available at facebookresearch/dynamic_stereo",
+      "weights": "Checkpoints available via repository",
+      "data": "Evaluated on standard stereo benchmarks.",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2305.02296",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/facebookresearch/dynamic_stereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Dynamic video stereo transformer",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Multi-frame stereo RGB video",
+      "outputs": "Temporally coherent disparity sequences.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Combines spatial stereo matching with divided space-time attention across multi-frame windows for dynamic video depth."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "temporalstereo",
+    "name": "TemporalStereo",
+    "title": "TemporalStereo: Efficient Spatial-Temporal Stereo Matching Network",
+    "date": "2022-11-24",
+    "year": 2022,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Merges coarse-to-fine single-pair cost volumes with warped historical disparity states for real-time online video stereo.",
+    "institution": "University of Bologna",
+    "venue": "IROS 2023",
+    "modalities": [
+      "RGB",
+      "Stereo",
+      "Video"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2211.13755",
+      "project": "https://youmi-zym.github.io/projects/TemporalStereo/",
+      "code": "https://github.com/youmi-zym/TemporalStereo"
+    },
+    "release": {
+      "code": "Available (Apache-2.0) at youmi-zym/TemporalStereo",
+      "weights": "Checkpoints available in repo",
+      "data": "Evaluated on standard stereo benchmarks.",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2211.13755",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/youmi-zym/TemporalStereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Causal online video stereo",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Streaming binocular RGB pairs",
+      "outputs": "Causal temporally consistent disparity.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Merges coarse-to-fine single-pair cost volumes with warped historical disparity states for real-time online video stereo."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "sgt",
+    "name": "SGT",
+    "title": "Stereo Geometry Transformer",
+    "date": "2026-12-01",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Scales full-resolution vision transformers directly for zero-shot stereo matching without 3D cost volumes.",
+    "institution": "Imperial College London",
+    "venue": "arXiv",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.01501",
+      "project": "https://tomtomtommi.github.io/SGT",
+      "code": "https://github.com/TomTomTommi/SGT"
+    },
+    "release": {
+      "code": "Available at TomTomTommi/SGT",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2612.01501",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/TomTomTommi/SGT",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Scales full-resolution vision transformers directly for zero-shot stereo matching without 3D cost volumes."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "zdpshift",
+    "name": "ZDPShift",
+    "title": "Disparity Has a Sign: Stereo Matching Beyond the Zero-Disparity Plane",
+    "date": "2026-09-06",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Predicts signed positive and negative disparities across converged or shifted zero-disparity stereo setups.",
+    "institution": "KAUST",
+    "venue": "arXiv",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2609.06809",
+      "project": "https://shijianjian.github.io/ZDPShift/",
+      "code": "https://github.com/shijianjian/ZDPShift",
+      "weights": "https://huggingface.co/shijianjian/ZDPShift",
+      "data": "https://huggingface.co/datasets/shijianjian/ZDPShift"
+    },
+    "release": {
+      "code": "Available at shijianjian/ZDPShift",
+      "weights": "Available at https://huggingface.co/shijianjian/ZDPShift",
+      "data": "Available at https://huggingface.co/datasets/shijianjian/ZDPShift",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2609.06809",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/shijianjian/ZDPShift",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      },
+      {
+        "url": "https://huggingface.co/shijianjian/ZDPShift",
+        "label": "Official model checkpoints",
+        "fields": [
+          "links",
+          "release"
+        ]
+      },
+      {
+        "url": "https://huggingface.co/datasets/shijianjian/ZDPShift",
+        "label": "Official released dataset",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Predicts signed positive and negative disparities across converged or shifted zero-disparity stereo setups."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "phasornet",
+    "name": "PhasorNet",
+    "title": "PhasorNet: Learning Structure from Frequency for Real-Time Stereo Matching",
+    "date": "2026-08-30",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Extracts frequency and phase representations for real-time stereo matching on reflective, transparent, and fine structures.",
+    "institution": "Trinity College Dublin",
+    "venue": "arXiv",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2608.29819"
+    },
+    "release": {
+      "code": "Paper / code not publicly released",
+      "weights": "Not released",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2608.29819",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Extracts frequency and phase representations for real-time stereo matching on reflective, transparent, and fine structures."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "geostereo",
+    "name": "GeoStereo",
+    "title": "GeoStereo: A Unified Stereo Geometry Estimation Framework for Disparity and Surface Normal",
+    "date": "2026-07-27",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Jointly estimates dense stereo disparity and surface normals in a unified zero-shot geometric framework.",
+    "institution": "Beijing Institute of Technology",
+    "venue": "arXiv",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2607.24024",
+      "project": "https://qz-wei.github.io/GeoStereo.github.io/",
+      "code": "https://github.com/qz-wei/GeoStereo",
+      "weights": "https://huggingface.co/qz-wei/GeoStereo"
+    },
+    "release": {
+      "code": "Available at qz-wei/GeoStereo",
+      "weights": "Available at https://huggingface.co/qz-wei/GeoStereo",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2607.24024",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/qz-wei/GeoStereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      },
+      {
+        "url": "https://huggingface.co/qz-wei/GeoStereo",
+        "label": "Official model checkpoints",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Jointly estimates dense stereo disparity and surface normals in a unified zero-shot geometric framework."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "lite-any-stereo-v2",
+    "name": "Lite Any Stereo V2",
+    "title": "Lite Any Stereo V2: Faster and Stronger Efficient Zero-Shot Stereo Matching",
+    "date": "2026-06-23",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Upgrades lightweight zero-shot stereo matching for higher accuracy and lower latency on constrained compute.",
+    "institution": "Imperial College London",
+    "venue": "arXiv",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2606.24457",
+      "project": "https://tomtomtommi.github.io/LiteAnyStereoV2/",
+      "code": "https://github.com/TomTomTommi/LiteAnyStereo"
+    },
+    "release": {
+      "code": "Available at TomTomTommi/LiteAnyStereo",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2606.24457",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/TomTomTommi/LiteAnyStereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Upgrades lightweight zero-shot stereo matching for higher accuracy and lower latency on constrained compute."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "waft-stereo",
+    "name": "WAFT-Stereo",
+    "title": "WAFT-Stereo: Warping-Alone Field Transforms for Stereo Matching",
+    "date": "2026-03-25",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Replaces expensive 4D cost volumes with high-resolution warping-alone iterative field transforms for strong sim-to-real stereo.",
+    "institution": "Princeton University",
+    "venue": "ECCV 2026",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2603.24836",
+      "code": "https://github.com/princeton-vl/WAFT-Stereo"
+    },
+    "release": {
+      "code": "Available at princeton-vl/WAFT-Stereo",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2603.24836",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/princeton-vl/WAFT-Stereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Replaces expensive 4D cost volumes with high-resolution warping-alone iterative field transforms for strong sim-to-real stereo."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "promptstereo",
+    "name": "PromptStereo",
+    "title": "PromptStereo: Zero-Shot Stereo Matching via Structure and Motion Prompts",
+    "date": "2026-03-02",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Injects structure and motion prompts into dual-branch monocular-stereo reasoning for zero-shot disparity accuracy.",
+    "institution": "Huazhong University of Science and Technology",
+    "venue": "CVPR 2026",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2603.01650",
+      "code": "https://github.com/Windsrain/PromptStereo"
+    },
+    "release": {
+      "code": "Available at Windsrain/PromptStereo",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2603.01650",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/Windsrain/PromptStereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Injects structure and motion prompts into dual-branch monocular-stereo reasoning for zero-shot disparity accuracy."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "lite-any-stereo",
+    "name": "Lite Any Stereo",
+    "title": "Lite Any Stereo: Efficient Zero-Shot Stereo Matching",
+    "date": "2025-11-20",
+    "year": 2025,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Demonstrates strong zero-shot stereo generalization within a compact, fast model suitable for robotics.",
+    "institution": "Imperial College London",
+    "venue": "CVPR 2026",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2511.16555",
+      "project": "https://tomtomtommi.github.io/LiteAnyStereo/",
+      "code": "https://github.com/TomTomTommi/LiteAnyStereo"
+    },
+    "release": {
+      "code": "Available at TomTomTommi/LiteAnyStereo",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2511.16555",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/TomTomTommi/LiteAnyStereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Demonstrates strong zero-shot stereo generalization within a compact, fast model suitable for robotics."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "bridgedepth",
+    "name": "BridgeDepth",
+    "title": "BridgeDepth: Bridging Monocular and Stereo Reasoning with Latent Alignment",
+    "date": "2025-08-06",
+    "year": 2025,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Aligns monocular and stereo latent representations iteratively for high-accuracy zero-shot and reflective stereo depth.",
+    "institution": "The Chinese University of Hong Kong",
+    "venue": "ICCV 2025 Highlight",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2508.04611",
+      "code": "https://github.com/aeolusguan/BridgeDepth"
+    },
+    "release": {
+      "code": "Available at aeolusguan/BridgeDepth",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2508.04611",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/aeolusguan/BridgeDepth",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Aligns monocular and stereo latent representations iteratively for high-accuracy zero-shot and reflective stereo depth."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "smoe-stereo",
+    "name": "SMoE-Stereo",
+    "title": "Learning Robust Stereo Matching in the Wild with Selective Mixture-of-Experts",
+    "date": "2025-07-07",
+    "year": 2025,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Applies selective Mixture-of-Experts frequency decomposition to boost wild zero-shot stereo generalization.",
+    "institution": "City University of Hong Kong",
+    "venue": "ICCV 2025",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2507.04631",
+      "code": "https://github.com/cocowy1/SMoE-Stereo"
+    },
+    "release": {
+      "code": "Available at cocowy1/SMoE-Stereo",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2507.04631",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/cocowy1/SMoE-Stereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Applies selective Mixture-of-Experts frequency decomposition to boost wild zero-shot stereo generalization."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "multilabel-transparent-stereo",
+    "name": "TranScene Stereo",
+    "title": "Multi-Label Stereo Matching for Transparent Scene Depth Estimation",
+    "date": "2025-05-20",
+    "year": 2025,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Resolves multi-layer ambiguity on transparent glass and reflective objects via multi-label disparity prediction.",
+    "institution": "Beijing Institute of Technology",
+    "venue": "arXiv",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2505.14008",
+      "code": "https://github.com/BFZD233/TranScene"
+    },
+    "release": {
+      "code": "Available at BFZD233/TranScene",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2505.14008",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/BFZD233/TranScene",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Resolves multi-layer ambiguity on transparent glass and reflective objects via multi-label disparity prediction."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "defom-stereo",
+    "name": "DEFOM-Stereo",
+    "title": "DEFOM-Stereo: Depth Foundation Model Based Stereo Matching",
+    "date": "2025-01-16",
+    "year": 2025,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Integrates Depth Anything V2 scale-aligned monocular depth priors into recurrent stereo cost-volume refinement.",
+    "institution": "Insta360 Research",
+    "venue": "CVPR 2025",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2501.09466",
+      "project": "https://insta360-research-team.github.io/DEFOM-Stereo/",
+      "code": "https://github.com/Insta360-Research-Team/DEFOM-Stereo"
+    },
+    "release": {
+      "code": "Available at Insta360-Research-Team/DEFOM-Stereo",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2501.09466",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/Insta360-Research-Team/DEFOM-Stereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Integrates Depth Anything V2 scale-aligned monocular depth priors into recurrent stereo cost-volume refinement."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "zerostereo",
+    "name": "ZeroStereo",
+    "title": "ZeroStereo: Zero-shot Stereo Matching from Single Images",
+    "date": "2025-01-15",
+    "year": 2025,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Synthesizes diverse realistic stereo training pairs from monocular in-the-wild imagery to train zero-shot stereo networks.",
+    "institution": "Huazhong University of Science and Technology",
+    "venue": "ICCV 2025",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2501.08654",
+      "code": "https://github.com/Windsrain/ZeroStereo"
+    },
+    "release": {
+      "code": "Available at Windsrain/ZeroStereo",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2501.08654",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/Windsrain/ZeroStereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Synthesizes diverse realistic stereo training pairs from monocular in-the-wild imagery to train zero-shot stereo networks."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "monster",
+    "name": "MonSter++",
+    "title": "MonSter++: Unified Stereo Matching, Multi-view Stereo, and Real-time Stereo with Monodepth Priors",
+    "date": "2025-01-15",
+    "year": 2025,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Mutually guides monocular depth foundation priors and stereo cost volumes (extended in MonSter++ across stereo, MVS, and real time).",
+    "institution": "Huazhong University of Science and Technology",
+    "venue": "CVPR 2025",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2501.08643",
+      "code": "https://github.com/Junda24/MonSter-plusplus"
+    },
+    "release": {
+      "code": "Available at Junda24/MonSter-plusplus",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2501.08643",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/Junda24/MonSter-plusplus",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Mutually guides monocular depth foundation priors and stereo cost volumes (extended in MonSter++ across stereo, MVS, and real time)."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "stereo-anywhere",
+    "name": "Stereo Anywhere",
+    "title": "Stereo Anywhere: Robust Zero-Shot Deep Stereo Matching Even Where Either Stereo or Mono Fail",
+    "date": "2024-12-05",
+    "year": 2024,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Fuses monocular VFM geometry with explicit multi-modal cost volumes so zero-shot stereo stays robust on mirrors, transparent, and textureless surfaces.",
+    "institution": "University of Bologna",
+    "venue": "CVPR 2025",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2412.04472",
+      "project": "https://stereoanywhere.github.io/",
+      "code": "https://github.com/bartn8/stereoanywhere"
+    },
+    "release": {
+      "code": "Available at bartn8/stereoanywhere",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2412.04472",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/bartn8/stereoanywhere",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Fuses monocular VFM geometry with explicit multi-modal cost volumes so zero-shot stereo stays robust on mirrors, transparent, and textureless surfaces."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "stereo-anything",
+    "name": "Stereo Anything",
+    "title": "Stereo Anything: Unifying Zero-shot Stereo Matching with Large-Scale Mixed Data",
+    "date": "2024-11-21",
+    "year": 2024,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Combines mixed real pseudo-labels and diverse synthetic datasets inside OpenStereo to scale zero-shot stereo models.",
+    "institution": "Wuhan University",
+    "venue": "arXiv",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2411.14053",
+      "code": "https://github.com/XiandaGuo/OpenStereo/blob/v2/docs/StereoAnything.md"
+    },
+    "release": {
+      "code": "Available at XiandaGuo/OpenStereo/blob/v2/docs/StereoAnything.md",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2411.14053",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/XiandaGuo/OpenStereo/blob/v2/docs/StereoAnything.md",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Combines mixed real pseudo-labels and diverse synthetic datasets inside OpenStereo to scale zero-shot stereo models."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "igev-plusplus",
+    "name": "IGEV++",
+    "title": "IGEV++: Iterative Multi-range Geometry Encoding Volumes for Stereo Matching",
+    "date": "2024-09-01",
+    "year": 2024,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Constructs multi-range adaptive geometry encoding volumes to unify fine close-range detail and large-disparity reasoning.",
+    "institution": "Huazhong University of Science and Technology",
+    "venue": "IEEE TPAMI 2025",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2409.00638",
+      "code": "https://github.com/gangweiX/IGEV-plusplus"
+    },
+    "release": {
+      "code": "Available at gangweiX/IGEV-plusplus",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2409.00638",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/gangweiX/IGEV-plusplus",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Constructs multi-range adaptive geometry encoding volumes to unify fine close-range detail and large-disparity reasoning."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "lightstereo",
+    "name": "LightStereo",
+    "title": "LightStereo: Channel Boost Is All You Need for Efficient 2D Cost Aggregation",
+    "date": "2024-06-28",
+    "year": 2024,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Replaces expensive 3D convolutions with channel-boosted 2D cost aggregation for high-speed robotic stereo depth.",
+    "institution": "Wuhan University",
+    "venue": "ICRA 2025",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2406.19833",
+      "code": "https://github.com/XiandaGuo/OpenStereo"
+    },
+    "release": {
+      "code": "Available at XiandaGuo/OpenStereo",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2406.19833",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/XiandaGuo/OpenStereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Replaces expensive 3D convolutions with channel-boosted 2D cost aggregation for high-speed robotic stereo depth."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "asgrasp-active-stereo",
+    "name": "ASGrasp",
+    "title": "ASGrasp: Generalizable Transparent Object Reconstruction and 6-DoF Grasp Detection from RGB-D Active Stereo Camera",
+    "date": "2024-05-09",
+    "year": 2024,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Learns a unified active-stereo geometry and grasp detection pipeline over raw IR pairs for transparent and specular object grasping.",
+    "institution": "Samsung R&D / Peking University",
+    "venue": "ICRA 2024",
+    "modalities": [
+      "RGB",
+      "Stereo",
+      "IR"
+    ],
+    "environments": [
+      "Real world",
+      "Simulation"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2405.05648",
+      "project": "https://pku-epic.github.io/ASGrasp/"
+    },
+    "release": {
+      "code": "Paper / code not publicly released",
+      "weights": "Not released",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2405.05648",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Learns a unified active-stereo geometry and grasp detection pipeline over raw IR pairs for transparent and specular object grasping."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "mocha-stereo",
+    "name": "MoCha-Stereo",
+    "title": "MoCha-Stereo: Motif Channel Attention Network for Stereo Matching",
+    "date": "2024-04-10",
+    "year": 2024,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Uses Motif Channel Attention inside cost volume projection and refinement to recover fine edges and geometric structures.",
+    "institution": "Guizhou University",
+    "venue": "CVPR 2024",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2404.06842",
+      "code": "https://github.com/ZYangChen/MoCha-Stereo"
+    },
+    "release": {
+      "code": "Available at ZYangChen/MoCha-Stereo",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2404.06842",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/ZYangChen/MoCha-Stereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Uses Motif Channel Attention inside cost volume projection and refinement to recover fine edges and geometric structures."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "nmrf-stereo",
+    "name": "NMRF-Stereo",
+    "title": "Neural Markov Random Field for Stereo Matching",
+    "date": "2024-03-17",
+    "year": 2024,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Executes neural Markov Random Field message passing over local disparity hypotheses without building a full 4D cost volume.",
+    "institution": "The Chinese University of Hong Kong",
+    "venue": "CVPR 2024",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2403.11193",
+      "code": "https://github.com/aeolusguan/NMRF"
+    },
+    "release": {
+      "code": "Available at aeolusguan/NMRF",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2403.11193",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/aeolusguan/NMRF",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Executes neural Markov Random Field message passing over local disparity hypotheses without building a full 4D cost volume."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "selective-stereo",
+    "name": "Selective-Stereo",
+    "title": "Selective-Stereo: Adaptive Frequency Information Selection for Stereo Matching",
+    "date": "2024-03-01",
+    "year": 2024,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Selectively routes low-frequency smoothness and high-frequency edge cues across iterative disparity updates.",
+    "institution": "Huazhong University of Science and Technology",
+    "venue": "CVPR 2024",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2403.00486",
+      "code": "https://github.com/Windsrain/Selective-Stereo"
+    },
+    "release": {
+      "code": "Available at Windsrain/Selective-Stereo",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2403.00486",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/Windsrain/Selective-Stereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Selectively routes low-frequency smoothness and high-frequency edge cues across iterative disparity updates."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "vpp-stereo",
+    "name": "VPP-Stereo",
+    "title": "Active Stereo Without Pattern Projector",
+    "date": "2023-09-21",
+    "year": 2023,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Projects sparse depth measurements onto stereo images as virtual textured patterns to boost accuracy in uniform regions.",
+    "institution": "University of Bologna",
+    "venue": "ICCV 2023",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2309.12315",
+      "project": "https://vppstereo.github.io",
+      "code": "https://github.com/bartn8/vppstereo"
+    },
+    "release": {
+      "code": "Available at bartn8/vppstereo",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2309.12315",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/bartn8/vppstereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Projects sparse depth measurements onto stereo images as virtual textured patterns to boost accuracy in uniform regions."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "dlnr",
+    "name": "DLNR",
+    "title": "High-Frequency Stereo Matching Network",
+    "date": "2023-06-01",
+    "year": 2023,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Decouples hidden states in Decouple LSTM and adds disparity normalization refinement to retain sharp high-frequency details.",
+    "institution": "Guizhou University",
+    "venue": "CVPR 2023",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2023/html/Zhao_High-Frequency_Stereo_Matching_Network_CVPR_2023_paper.html",
+      "code": "https://github.com/David-Zhao-1997/High-frequency-Stereo-Matching-Network"
+    },
+    "release": {
+      "code": "Available at David-Zhao-1997/High-frequency-Stereo-Matching-Network",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Zhao_High-Frequency_Stereo_Matching_Network_CVPR_2023_paper.html",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/David-Zhao-1997/High-frequency-Stereo-Matching-Network",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Decouples hidden states in Decouple LSTM and adds disparity normalization refinement to retain sharp high-frequency details."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "igev-stereo",
+    "name": "IGEV-Stereo",
+    "title": "Iterative Geometry Encoding Volume for Stereo Matching",
+    "date": "2023-03-12",
+    "year": 2023,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Builds a combined Geometry Encoding Volume fusing all-pairs correlation with regularized geometry priors for iterative matching.",
+    "institution": "Huazhong University of Science and Technology",
+    "venue": "CVPR 2023",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2303.06615",
+      "code": "https://github.com/gangweiX/IGEV"
+    },
+    "release": {
+      "code": "Available at gangweiX/IGEV",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2303.06615",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/gangweiX/IGEV",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Builds a combined Geometry Encoding Volume fusing all-pairs correlation with regularized geometry priors for iterative matching."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "croco-v2",
+    "name": "CroCo v2",
+    "title": "CroCo v2: Improved Cross-view Completion Pre-training for Stereo Matching and Optical Flow",
+    "date": "2022-11-18",
+    "year": 2022,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Scales masked cross-view completion pre-training across synthetic/real image pairs as a foundational backbone for stereo and 3D matching.",
+    "institution": "NAVER LABS Europe",
+    "venue": "ICCV 2023",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2211.10408",
+      "code": "https://github.com/naver/croco"
+    },
+    "release": {
+      "code": "Available at naver/croco",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2211.10408",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/naver/croco",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Scales masked cross-view completion pre-training across synthetic/real image pairs as a foundational backbone for stereo and 3D matching."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "unimatch",
+    "name": "UniMatch",
+    "title": "Unifying Flow, Stereo and Depth Estimation",
+    "date": "2022-11-10",
+    "year": 2022,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Unifies optical flow, rectified stereo, and multi-view depth inside one cross-attention transformer matching architecture.",
+    "institution": "University of Tübingen",
+    "venue": "IEEE TPAMI 2023",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2211.05783",
+      "project": "https://haofeixu.github.io/unimatch",
+      "code": "https://github.com/autonomousvision/unimatch"
+    },
+    "release": {
+      "code": "Available at autonomousvision/unimatch",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2211.05783",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/autonomousvision/unimatch",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Unifies optical flow, rectified stereo, and multi-view depth inside one cross-attention transformer matching architecture."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "raft-stereo",
+    "name": "RAFT-Stereo",
+    "title": "RAFT-Stereo: Multilevel Recurrent Field Transforms for Stereo Matching",
+    "date": "2021-09-15",
+    "year": 2021,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Introduces multi-scale recurrent GRU updates over 1D horizontal correlation pyramids as the core iterative stereo paradigm.",
+    "institution": "Princeton University",
+    "venue": "3DV 2021",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2109.07547",
+      "code": "https://github.com/princeton-vl/RAFT-Stereo"
+    },
+    "release": {
+      "code": "Available at princeton-vl/RAFT-Stereo",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2109.07547",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/princeton-vl/RAFT-Stereo",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Introduces multi-scale recurrent GRU updates over 1D horizontal correlation pyramids as the core iterative stereo paradigm."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
+  },
+  {
+    "id": "hitnet",
+    "name": "HITNet",
+    "title": "HITNet: Hierarchical Iterative Tile Refinement Network for Real-time Stereo Matching",
+    "date": "2020-07-23",
+    "year": 2020,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d",
+      "supporting-resources"
+    ],
+    "resourceType": "model",
+    "summary": "Refines planar tile disparity hypotheses hierarchically with geometry propagation for fast, sharp real-time stereo.",
+    "institution": "Google Research",
+    "venue": "CVPR 2021",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2007.12140",
+      "code": "https://github.com/google-research/google-research/tree/master/hitnet"
+    },
+    "release": {
+      "code": "Available at google-research/google-research/tree/master/hitnet",
+      "weights": "Linked in repository",
+      "data": "Standard stereo benchmarks",
+      "license": "Not specified; verify paper and repository terms.",
+      "notes": "Verified from primary paper and linked repositories on 2026-12-07."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/abs/2007.12140",
+        "label": "Author paper and primary release",
+        "fields": [
+          "title",
+          "date",
+          "institution",
+          "summary",
+          "model",
+          "modalities",
+          "caveats"
+        ]
+      },
+      {
+        "url": "https://github.com/google-research/google-research/tree/master/hitnet",
+        "label": "Official implementation repository",
+        "fields": [
+          "links",
+          "release"
+        ]
+      }
+    ],
+    "caveats": [
+      "Predicted stereo disparity or depth is an estimate rather than a measured depth stream; calibrated camera intrinsics and baseline are required for metric scale."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo depth and geometry perception backbone",
+      "family": "Depth estimation",
+      "baseModel": "See primary paper architecture specification",
+      "modelSize": "Reported in primary paper",
+      "inputs": "Rectified left and right RGB stereo images.",
+      "outputs": "Dense disparity map; calibrated focal length and baseline convert disparity to metric depth.",
+      "trainingMethod": "Stereo correspondence supervision with image pairs or teacher pseudo-labels.",
+      "trainingData": "Standard synthetic and real stereo benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Reported in primary paper",
+      "inference": "Evaluated on Middlebury, KITTI, ETH3D, Booster, or domain benchmarks.",
+      "evaluation": "Refines planar tile disparity hypotheses hierarchically with geometry propagation for fast, sharp real-time stereo."
+    },
+    "relatedIds": [
+      "foundationstereo"
+    ]
   }
 ]

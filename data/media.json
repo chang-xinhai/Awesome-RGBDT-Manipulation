@@ -16278,5 +16278,680 @@
       "sourceSha256": "44ad6f893b96dd6b35903b0dccbe67070e3d3dd91c3831a579197ca1bd433a47",
       "note": "Original author figure optimized for the catalog. Original rights retained."
     }
+  },
+  "act-active-stereo-humanoid": {
+    "policy": {
+      "path": "/images/catalog/act-active-stereo-humanoid-policy.webp",
+      "original": "https://arxiv.org/html/2603.28422v1/bip-act_ral.png",
+      "page": "https://arxiv.org/html/2603.28422v1#S3.F1",
+      "credit": "ACT Active Stereo Humanoid authors",
+      "alt": "Custom ACT imitation learning architecture on Unitree G1 with active stereo camera",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "90c528c5911014514847d482a5e87070840f3925b1a9b1bf0d81b315ce354916",
+      "width": 1164,
+      "height": 1482,
+      "note": "Author-supplied paper figure; third-party rights retained."
+    }
+  },
+  "xstereo-scaling": {
+    "benchmark": {
+      "path": "/images/catalog/xstereo-scaling-benchmark.webp",
+      "original": "https://arxiv.org/html/2610.38600v1/dataset_samples.png",
+      "page": "https://arxiv.org/html/2610.38600v1#A1.F6",
+      "credit": "XStereo authors",
+      "alt": "XStereo and stereo scaling dataset sample comparisons",
+      "kind": "dataset-preview",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "6cdde51e8a508c63a20f4aa2bc270c2a2467f077472df54fca1a5a8472770493",
+      "width": 1181,
+      "height": 503,
+      "note": "Author-supplied official paper or project preview; third-party rights retained."
+    }
+  },
+  "eventkitchen": {
+    "benchmark": {
+      "path": "/images/catalog/eventkitchen-benchmark.webp",
+      "original": "https://arxiv.org/html/2608.04865v1/Teaser_figure.png",
+      "page": "https://arxiv.org/html/2608.04865v1#S1.F1",
+      "credit": "EventKitchen authors",
+      "alt": "EventKitchen wearable stereo event-camera setup and synchronized kitchen annotations",
+      "kind": "dataset-preview",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "4b60758e9459e591a492594e229f7f138fd67e19bd6604c66b13d7ae3b6ff2f1",
+      "width": 1440,
+      "height": 1280,
+      "note": "Author-supplied official paper or project preview; third-party rights retained."
+    }
+  },
+  "orin-depth-benchmark": {
+    "benchmark": {
+      "path": "/images/catalog/orin-depth-benchmark-benchmark.webp",
+      "original": "https://arxiv.org/html/2610.27199v1/edge_pointclouds.png",
+      "page": "https://arxiv.org/html/2610.27199v1#S6.F2",
+      "credit": "Orin Depth Benchmark authors",
+      "alt": "Orin Depth Benchmark edge depth and point cloud comparison",
+      "kind": "dataset-preview",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "890cb8e2e824e2c97dd7226072405f6479ec39a1540531eb410477246fa1661f",
+      "width": 864,
+      "height": 540,
+      "note": "Author-supplied official paper or project preview; third-party rights retained."
+    }
+  },
+  "rgb-nir-stereo": {
+    "benchmark": {
+      "path": "/images/catalog/rgb-nir-stereo-benchmark.webp",
+      "original": "https://arxiv.org/html/2411.18025v1/figure_jai.png",
+      "page": "https://arxiv.org/html/2411.18025v1#S2.F1",
+      "credit": "Pixel-aligned RGB-NIR Stereo authors",
+      "alt": "Pixel-aligned RGB-NIR stereo imaging system and dataset capture examples",
+      "kind": "dataset-preview",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "1a62a5f372e9e1a9b1e0290b21943325929a6454e7e07ea5c55398c237956e0b",
+      "width": 1440,
+      "height": 510,
+      "note": "Author-supplied official paper or project preview; third-party rights retained."
+    }
+  },
+  "openstereo": {
+    "benchmark": {
+      "path": "/images/catalog/openstereo-benchmark.webp",
+      "original": "https://arxiv.org/html/2312.00343v1/opensteroe_1108.png",
+      "page": "https://arxiv.org/html/2312.00343v1#S5.F4",
+      "credit": "OpenStereo authors",
+      "alt": "OpenStereo StereoBase architecture diagram",
+      "kind": "dataset-preview",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "1d8c57b3ed65750811e82af7625db88654789321e6e1d47129dde39f9cce2900",
+      "width": 1440,
+      "height": 393,
+      "note": "Author-supplied official paper or project preview; third-party rights retained."
+    }
+  },
+  "deq-stereo": {
+    "policy": {
+      "path": "/images/catalog/deq-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2610.39701v1/main_pipeline.png",
+      "page": "https://arxiv.org/html/2610.39701v1#S4.F2",
+      "credit": "DEQ-Stereo authors",
+      "alt": "DEQ-Stereo deep equilibrium video stereo matching pipeline",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "baf79e6458e2bdf9a1f66af7a64892b4e652f0efde6ffe0239ff4e9913f4564b",
+      "width": 1440,
+      "height": 621,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "ppm-stereo": {
+    "policy": {
+      "path": "/images/catalog/ppm-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2510.20178v1/overview_2.png",
+      "page": "https://arxiv.org/html/2510.20178v1#S3.F2",
+      "credit": "PPMStereo authors",
+      "alt": "PPMStereo pick-and-play memory dynamic stereo overview",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "db88fd4a59412a90ffed9e7955af4143857a9ab64c63caabf39f53f9aa8bd2cb",
+      "width": 1232,
+      "height": 444,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "spikestereonet": {
+    "policy": {
+      "path": "/images/catalog/spikestereonet-policy.webp",
+      "original": "https://arxiv.org/html/2505.19487v1/fig1.png",
+      "page": "https://arxiv.org/html/2505.19487v1#S1.F1",
+      "credit": "SpikeStereoNet authors",
+      "alt": "SpikeStereoNet pipeline for stereo depth estimation from spike streams",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "22d689316beb3a57026296b48eb2fabcf2d92041af35cb95f36136bb657493da",
+      "width": 1268,
+      "height": 719,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "stereo-any-video": {
+    "policy": {
+      "path": "/images/catalog/stereo-any-video-policy.webp",
+      "original": "https://arxiv.org/html/2503.05549v1/framework.png",
+      "page": "https://arxiv.org/html/2503.05549v1#S1.F2",
+      "credit": "Stereo Any Video authors",
+      "alt": "Stereo Any Video temporally consistent stereo matching framework",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "0c4ee9f2edfe570da87be9653656af75f77f8da377c9a7ffd88899144e5a9375",
+      "width": 1321,
+      "height": 478,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "tcs-stereo": {
+    "policy": {
+      "path": "/images/catalog/tcs-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2407.11950v1/pipeline.png",
+      "page": "https://arxiv.org/html/2407.11950v1#S3.F2",
+      "credit": "Temporally Consistent Stereo Matching authors",
+      "alt": "Temporally Consistent Stereo Matching pipeline",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "5db35645edf4ad4a030998c73138c1abeac0e7dd3d5007fdc9c4940fd1846f3c",
+      "width": 1440,
+      "height": 775,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "temporal-event-stereo": {
+    "policy": {
+      "path": "/images/catalog/temporal-event-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2407.10831v1/teaser_v4.png",
+      "page": "https://arxiv.org/html/2407.10831v1#S1.F1",
+      "credit": "Temporal Event Stereo authors",
+      "alt": "Temporal Event Stereo joint stereoscopic flow and disparity overview",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "270eec7baac6e187dd11e4f499d8db2608aba23e8f7a09189ad7a09c826ebd67",
+      "width": 1440,
+      "height": 571,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "bida-stereo": {
+    "policy": {
+      "path": "/images/catalog/bida-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2403.10755v1/framework.png",
+      "page": "https://arxiv.org/html/2403.10755v1#S3.F3",
+      "credit": "BiDAStereo authors",
+      "alt": "BiDAStereo bidirectional alignment dynamic stereo pipeline",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "1176b9c4272e101d1eca25bca609421142e40b247322dd0cc1201d40f6d656c1",
+      "width": 1205,
+      "height": 447,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "xr-stereo": {
+    "policy": {
+      "path": "/images/catalog/xr-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2309.04183v1/pipeline.png",
+      "page": "https://arxiv.org/html/2309.04183v1#S3.F2",
+      "credit": "Stereo Matching in Time authors",
+      "alt": "Stereo Matching in Time real-time video stereo pipeline",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "49013e6500a80b3a953cd17cc4cbdda728bcace0b57adf61122d19459f72f860",
+      "width": 727,
+      "height": 692,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "dynamic-stereo": {
+    "policy": {
+      "path": "/images/catalog/dynamic-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2305.02296v1/architecture_diagram_.png",
+      "page": "https://arxiv.org/html/2305.02296v1#S2.F3",
+      "credit": "DynamicStereo authors",
+      "alt": "DynamicStereo consistent dynamic video stereo architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "e4a467fc84f4c66230618be365f823ff158ab05830ca2e3660488a080fe52568",
+      "width": 1197,
+      "height": 328,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "temporalstereo": {
+    "policy": {
+      "path": "/images/catalog/temporalstereo-policy.webp",
+      "original": "https://arxiv.org/html/2211.13755v1/main.png",
+      "page": "https://arxiv.org/html/2211.13755v1#S0.F1",
+      "credit": "TemporalStereo authors",
+      "alt": "TemporalStereo spatial-temporal stereo matching overview",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "bc2c752001cad0f6d5823676a11662d0718a9c5f5fe3c2ca372759b9e73c3507",
+      "width": 1440,
+      "height": 731,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "sgt": {
+    "policy": {
+      "path": "/images/catalog/sgt-policy.webp",
+      "original": "https://arxiv.org/html/2612.01501v1/framework.png",
+      "page": "https://arxiv.org/html/2612.01501v1#S3.F3",
+      "credit": "SGT authors",
+      "alt": "Stereo Geometry Transformer architecture overview",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "bbd7f4f17ab96c3271bd938d876dfd313856abfb4bcb152867627cc200356382",
+      "width": 1108,
+      "height": 462,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "zdpshift": {
+    "policy": {
+      "path": "/images/catalog/zdpshift-policy.webp",
+      "original": "https://arxiv.org/html/2609.06809v1/misc/teaser_grid.png",
+      "page": "https://arxiv.org/html/2609.06809v1#S0.F1",
+      "credit": "ZDPShift authors",
+      "alt": "ZDPShift zero-disparity plane shift and negative-disparity stereo results",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "bd02a84f68dc9f7037dfc0551183727d3cf4f797ca79638177920675420c6b35",
+      "width": 1440,
+      "height": 769,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "phasornet": {
+    "policy": {
+      "path": "/images/catalog/phasornet-policy.webp",
+      "original": "https://arxiv.org/html/2608.29819v1/Images/PhasorNet.jpg",
+      "page": "https://arxiv.org/html/2608.29819v1#S2.F3",
+      "credit": "PhasorNet authors",
+      "alt": "PhasorNet frequency-aware real-time stereo matching architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "9309ae257bfc3516809b1789340b67ee1b7abd826d59a2b9801794f5c55b9ca3",
+      "width": 1440,
+      "height": 749,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "geostereo": {
+    "policy": {
+      "path": "/images/catalog/geostereo-policy.webp",
+      "original": "https://arxiv.org/html/2607.24024v1/pipe.png",
+      "page": "https://arxiv.org/html/2607.24024v1#S1.F3",
+      "credit": "GeoStereo authors",
+      "alt": "GeoStereo unified stereo disparity and surface normal estimation pipeline",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "0fd778864a56d3aced4534b6efa5a19fe4013105d32d2e8146d2894f76107625",
+      "width": 1122,
+      "height": 523,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "lite-any-stereo-v2": {
+    "policy": {
+      "path": "/images/catalog/lite-any-stereo-v2-policy.webp",
+      "original": "https://arxiv.org/html/2606.24457v1/framework.png",
+      "page": "https://arxiv.org/html/2606.24457v1#S2.F3",
+      "credit": "Lite Any Stereo V2 authors",
+      "alt": "Lite Any Stereo V2 architecture overview",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "396f11fb8f085746368adae942eb6ad60ad19a3aca48f71cb411154870e0af4d",
+      "width": 1311,
+      "height": 595,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "waft-stereo": {
+    "policy": {
+      "path": "/images/catalog/waft-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2603.24836v1/arch.png",
+      "page": "https://arxiv.org/html/2603.24836v1#S2.F3",
+      "credit": "WAFT-Stereo authors",
+      "alt": "WAFT-Stereo warping-alone field transforms architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "a5e1c0ed7ac334bc8863b04e5aa396dd0793c783dbd2054c5a77890c5aa9e844",
+      "width": 953,
+      "height": 331,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "promptstereo": {
+    "policy": {
+      "path": "/images/catalog/promptstereo-policy.webp",
+      "original": "https://arxiv.org/html/2603.01650v1/overview.png",
+      "page": "https://arxiv.org/html/2603.01650v1#S2.F2",
+      "credit": "PromptStereo authors",
+      "alt": "PromptStereo architecture overview",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "a13d9b97bb45ec7f9db7647653b359c60ac9dd7e2d80fdfa4973ee27f3a4f6a7",
+      "width": 1440,
+      "height": 952,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "lite-any-stereo": {
+    "policy": {
+      "path": "/images/catalog/lite-any-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2511.16555v1/framework.png",
+      "page": "https://arxiv.org/html/2511.16555v1#S2.F3",
+      "credit": "Lite Any Stereo authors",
+      "alt": "Lite Any Stereo efficient zero-shot stereo architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "0b3964c9977b1f7de267f551cd785a89ec4faa7bcc71263e2cb53af13a0424d2",
+      "width": 1036,
+      "height": 241,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "bridgedepth": {
+    "policy": {
+      "path": "/images/catalog/bridgedepth-policy.webp",
+      "original": "https://arxiv.org/html/2508.04611v1/omnidepth_overview.png",
+      "page": "https://arxiv.org/html/2508.04611v1#S3.F2",
+      "credit": "BridgeDepth authors",
+      "alt": "BridgeDepth latent monocular-stereo alignment architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "cf89685d10fa3d2cb2851e7d66bbc2a8ac9cbbb64d9f867b44a12833421ccfd5",
+      "width": 1440,
+      "height": 691,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "smoe-stereo": {
+    "policy": {
+      "path": "/images/catalog/smoe-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2507.04631v1/framework.png",
+      "page": "https://arxiv.org/html/2507.04631v1#S3.F2",
+      "credit": "SMoE-Stereo authors",
+      "alt": "SMoE-Stereo selective mixture-of-experts framework",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "52a653e5be5c1a636a6e1b470d7243b2b5592e15f1f3f32b64107ecb2628e60a",
+      "width": 1440,
+      "height": 923,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "multilabel-transparent-stereo": {
+    "policy": {
+      "path": "/images/catalog/multilabel-transparent-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2505.14008v1/pipeline-3.png",
+      "page": "https://arxiv.org/html/2505.14008v1#S1.F2",
+      "credit": "Multi-Label Transparent Stereo authors",
+      "alt": "Multi-label stereo matching pipeline for transparent scene depth",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "671f578175fdda3c5d1340281b05ca7bda08eb1e4b40c4a9dc9fcffe0cadd8ba",
+      "width": 1268,
+      "height": 542,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "defom-stereo": {
+    "policy": {
+      "path": "/images/catalog/defom-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2501.09466v1/defomstereo.png",
+      "page": "https://arxiv.org/html/2501.09466v1#S3.F5",
+      "credit": "DEFOM-Stereo authors",
+      "alt": "DEFOM-Stereo depth foundation model stereo architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "10dd355c5187615ac7afba09c2e22ec29405f35c34589ca39dd380ae8bc13f1b",
+      "width": 1401,
+      "height": 633,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "zerostereo": {
+    "policy": {
+      "path": "/images/catalog/zerostereo-policy.webp",
+      "original": "https://arxiv.org/html/2501.08654v1/Overview.png",
+      "page": "https://arxiv.org/html/2501.08654v1#S2.F2",
+      "credit": "ZeroStereo authors",
+      "alt": "ZeroStereo StereoGen pipeline from single images",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "7e7a04c3c6ce9c2312c204651b3552ad902b093e9a02d8dda7449cf40ebb63a8",
+      "width": 1440,
+      "height": 673,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "monster": {
+    "policy": {
+      "path": "/images/catalog/monster-policy.webp",
+      "original": "https://arxiv.org/html/2501.08643v1/network8.png",
+      "page": "https://arxiv.org/html/2501.08643v1#S3.F4",
+      "credit": "MonSter++ authors",
+      "alt": "MonSter monocular-to-stereo matching architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "8b7b0bf75670cabb7fa215c56322dd85a521c5c8a3aa340731a17fbe900d5081",
+      "width": 1440,
+      "height": 491,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "stereo-anywhere": {
+    "policy": {
+      "path": "/images/catalog/stereo-anywhere-policy.webp",
+      "original": "https://arxiv.org/html/2412.04472v1/final_arch_blin_con_numerini.png",
+      "page": "https://arxiv.org/html/2412.04472v1#S1.F2",
+      "credit": "Stereo Anywhere authors",
+      "alt": "Stereo Anywhere dual-branch architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "f2aacbca056d30e595712a35932ddaf5514381a1fd3059b1faeeba234ad9da96",
+      "width": 1382,
+      "height": 427,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "stereo-anything": {
+    "policy": {
+      "path": "/images/catalog/stereo-anything-policy.webp",
+      "original": "https://arxiv.org/html/2411.14053v1/figures/fig5.jpg",
+      "page": "https://arxiv.org/html/2411.14053v1#S5.F3",
+      "credit": "Stereo Anything authors",
+      "alt": "Stereo Anything pipeline overview",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "32707c3ebac2f94367e8774196be09a9b37d91eb6ec335f69cbba53f6740f696",
+      "width": 1030,
+      "height": 335,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "igev-plusplus": {
+    "policy": {
+      "path": "/images/catalog/igev-plusplus-policy.webp",
+      "original": "https://arxiv.org/html/2409.00638v1/network.png",
+      "page": "https://arxiv.org/html/2409.00638v1#S1.F3",
+      "credit": "IGEV++ authors",
+      "alt": "IGEV++ multi-range geometry encoding volume architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "3b16d273e354d370a41b01cc48f4795d744cc13caba124d0a69ca40a71d3ee55",
+      "width": 1372,
+      "height": 849,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "lightstereo": {
+    "policy": {
+      "path": "/images/catalog/lightstereo-policy.webp",
+      "original": "https://arxiv.org/html/2406.19833v1/lightstereo.png",
+      "page": "https://arxiv.org/html/2406.19833v1#S2.F2",
+      "credit": "LightStereo authors",
+      "alt": "LightStereo channel-boost 2D cost aggregation architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "ef54449239ec26d6a8721b8375244594db09280348a6cfc24af5b636faafa910",
+      "width": 1440,
+      "height": 781,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "asgrasp-active-stereo": {
+    "policy": {
+      "path": "/images/catalog/asgrasp-active-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2405.05648v1/figure_1_overview_0301.png",
+      "page": "https://arxiv.org/html/2405.05648v1#S1.F1",
+      "credit": "ASGrasp authors",
+      "alt": "ASGrasp transparent object reconstruction and grasping from active stereo overview",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "01a70ddf54a1a9092b7c5b0b80d3c0ee50eea57e665fe914f61c119b3309fb4c",
+      "width": 1440,
+      "height": 790,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "mocha-stereo": {
+    "policy": {
+      "path": "/images/catalog/mocha-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2404.06842v1/img/MoCha.jpg",
+      "page": "https://arxiv.org/html/2404.06842v1#S1.F3",
+      "credit": "MoCha-Stereo authors",
+      "alt": "MoCha-Stereo motif channel attention stereo matching architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "4d2e66371e4e54b544389b394e2c7a2a4813e6102d81168271a5dd9189c1e328",
+      "width": 1440,
+      "height": 542,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "nmrf-stereo": {
+    "policy": {
+      "path": "/images/catalog/nmrf-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2403.11193v1/overview.png",
+      "page": "https://arxiv.org/html/2403.11193v1#S3.F3",
+      "credit": "NMRF-Stereo authors",
+      "alt": "NMRF-Stereo Neural Markov Random Field architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "a42a47249ede0a597f746099e389c76de0e881e3892260c2c159f02e1c697f04",
+      "width": 1064,
+      "height": 382,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "selective-stereo": {
+    "policy": {
+      "path": "/images/catalog/selective-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2403.00486v1/network.png",
+      "page": "https://arxiv.org/html/2403.00486v1#S2.F3",
+      "credit": "Selective-Stereo authors",
+      "alt": "Selective-Stereo adaptive frequency information selection architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "632a94dc471212b2cab64568a7717e10c722729f27a7f521fbd225e0f04922c6",
+      "width": 1440,
+      "height": 787,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "vpp-stereo": {
+    "policy": {
+      "path": "/images/catalog/vpp-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2309.12315v1/imgs/Method/Duck_VPP.jpg",
+      "page": "https://arxiv.org/html/2309.12315v1#S1.F2",
+      "credit": "Active Stereo Without Pattern Projector authors",
+      "alt": "Virtual Pattern Projection framework for active stereo without hardware projector",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "f86a281b60637b11fcc883cf20dccf6d0d135bf6cd0eb0d1f6b533184a813f98",
+      "width": 1440,
+      "height": 607,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "dlnr": {
+    "policy": {
+      "path": "/images/catalog/dlnr-policy.webp",
+      "original": "https://openaccess.thecvf.com/content/CVPR2023/papers/Zhao_High-Frequency_Stereo_Matching_Network_CVPR_2023_paper.pdf",
+      "page": "https://openaccess.thecvf.com/content/CVPR2023/html/Zhao_High-Frequency_Stereo_Matching_Network_CVPR_2023_paper.html",
+      "credit": "DLNR authors",
+      "alt": "DLNR decoupled LSTM high-frequency stereo matching architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "6474f9e13ca9501a8544ae70ecb84e330905f68436c32e145991292708699e7a",
+      "width": 1440,
+      "height": 373,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "igev-stereo": {
+    "policy": {
+      "path": "/images/catalog/igev-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2303.06615v1/network.png",
+      "page": "https://arxiv.org/html/2303.06615v1#S1.F3",
+      "credit": "IGEV-Stereo authors",
+      "alt": "IGEV-Stereo iterative geometry encoding volume architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "779776edd1989dd1e7c1e8024c5f0629b557c22b1a374228a0e138a58fb3b474",
+      "width": 1405,
+      "height": 694,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "croco-v2": {
+    "policy": {
+      "path": "/images/catalog/croco-v2-policy.webp",
+      "original": "https://arxiv.org/html/2211.10408v1/croco_v2.png",
+      "page": "https://arxiv.org/html/2211.10408v1#S1.F1",
+      "credit": "CroCo v2 authors",
+      "alt": "CroCo v2 cross-view completion pre-training overview",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "922c5589d6ac38ec2c7645746d898c88a9b9cc9f0fd2469ebe5d599075554259",
+      "width": 1170,
+      "height": 311,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "unimatch": {
+    "policy": {
+      "path": "/images/catalog/unimatch-policy.webp",
+      "original": "https://arxiv.org/html/2211.05783v1/framework.png",
+      "page": "https://arxiv.org/html/2211.05783v1#S2.F2",
+      "credit": "UniMatch authors",
+      "alt": "UniMatch unified flow, stereo, and depth estimation framework",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "f07e5d32e4bb6bad854d16ffb8efdd605a6ed94f44052ff99d9c67187b6830ad",
+      "width": 1440,
+      "height": 487,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "raft-stereo": {
+    "policy": {
+      "path": "/images/catalog/raft-stereo-policy.webp",
+      "original": "https://arxiv.org/html/2109.07547v1/arch_diagram.png",
+      "page": "https://arxiv.org/html/2109.07547v1#S1.F1",
+      "credit": "RAFT-Stereo authors",
+      "alt": "RAFT-Stereo multilevel recurrent field transforms architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "8ec2360848bd5b0aa17620842e3217b6f71f28f740c11b773cf8e45d234254ac",
+      "width": 1419,
+      "height": 540,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
+  },
+  "hitnet": {
+    "policy": {
+      "path": "/images/catalog/hitnet-policy.webp",
+      "original": "https://arxiv.org/html/2007.12140v1/figures/overview.png",
+      "page": "https://arxiv.org/html/2007.12140v1#S2.F2",
+      "credit": "HITNet authors",
+      "alt": "HITNet hierarchical iterative tile refinement stereo framework",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "sourceSha256": "89e4d9e11f4f4555e03178fd5ee08381373bc0da955af776aec0cdd51a45972d",
+      "width": 1358,
+      "height": 840,
+      "note": "Author-supplied official paper or project figure; third-party rights retained."
+    }
   }
 }

@@ -6636,6 +6636,271 @@
       "work": "reinterhand",
       "kind": "code",
       "url": "https://github.com/facebookresearch/InterWild/tree/main/tool/ReInterHand"
+    },
+    {
+      "work": "act-active-stereo-humanoid",
+      "kind": "code",
+      "url": "https://github.com/kuehnrobin/UAF_unitree_g1"
+    },
+    {
+      "work": "eventkitchen",
+      "kind": "project",
+      "url": "https://chengmingf.github.io/EventKitchen.github.io/"
+    },
+    {
+      "work": "eventkitchen",
+      "kind": "code",
+      "url": "https://github.com/ChengmingF/EventKitchen_toolkit"
+    },
+    {
+      "work": "orin-depth-benchmark",
+      "kind": "code",
+      "url": "https://github.com/nodarhub/orin-depth-benchmark"
+    },
+    {
+      "work": "openstereo",
+      "kind": "code",
+      "url": "https://github.com/XiandaGuo/OpenStereo"
+    },
+    {
+      "work": "deq-stereo",
+      "kind": "project",
+      "url": "https://kiljoon.github.io/projects/DEQStereo/"
+    },
+    {
+      "work": "ppm-stereo",
+      "kind": "code",
+      "url": "https://github.com/cocowy1/PPMStereo"
+    },
+    {
+      "work": "spikestereonet",
+      "kind": "code",
+      "url": "https://github.com/Criticality-Cognitive-Computation-Lab/SpikeStereoNet"
+    },
+    {
+      "work": "stereo-any-video",
+      "kind": "project",
+      "url": "https://tomtomtommi.github.io/StereoAnyVideo/"
+    },
+    {
+      "work": "stereo-any-video",
+      "kind": "code",
+      "url": "https://github.com/TomTomTommi/stereoanyvideo"
+    },
+    {
+      "work": "tcs-stereo",
+      "kind": "code",
+      "url": "https://github.com/jiaxiZeng/Temporally-Consistent-Stereo-Matching"
+    },
+    {
+      "work": "temporal-event-stereo",
+      "kind": "code",
+      "url": "https://github.com/mickeykang16/TemporalEventStereo"
+    },
+    {
+      "work": "bida-stereo",
+      "kind": "project",
+      "url": "https://tomtomtommi.github.io/BiDAStereo/"
+    },
+    {
+      "work": "bida-stereo",
+      "kind": "code",
+      "url": "https://github.com/TomTomTommi/bidastereo"
+    },
+    {
+      "work": "dynamic-stereo",
+      "kind": "project",
+      "url": "https://dynamic-stereo.github.io/"
+    },
+    {
+      "work": "dynamic-stereo",
+      "kind": "code",
+      "url": "https://github.com/facebookresearch/dynamic_stereo"
+    },
+    {
+      "work": "temporalstereo",
+      "kind": "project",
+      "url": "https://youmi-zym.github.io/projects/TemporalStereo/"
+    },
+    {
+      "work": "temporalstereo",
+      "kind": "code",
+      "url": "https://github.com/youmi-zym/TemporalStereo"
+    },
+    {
+      "work": "sgt",
+      "kind": "project",
+      "url": "https://tomtomtommi.github.io/SGT"
+    },
+    {
+      "work": "sgt",
+      "kind": "code",
+      "url": "https://github.com/TomTomTommi/SGT"
+    },
+    {
+      "work": "zdpshift",
+      "kind": "project",
+      "url": "https://shijianjian.github.io/ZDPShift/"
+    },
+    {
+      "work": "zdpshift",
+      "kind": "code",
+      "url": "https://github.com/shijianjian/ZDPShift"
+    },
+    {
+      "work": "geostereo",
+      "kind": "project",
+      "url": "https://qz-wei.github.io/GeoStereo.github.io/"
+    },
+    {
+      "work": "geostereo",
+      "kind": "code",
+      "url": "https://github.com/qz-wei/GeoStereo"
+    },
+    {
+      "work": "lite-any-stereo-v2",
+      "kind": "project",
+      "url": "https://tomtomtommi.github.io/LiteAnyStereoV2/"
+    },
+    {
+      "work": "lite-any-stereo-v2",
+      "kind": "code",
+      "url": "https://github.com/TomTomTommi/LiteAnyStereo"
+    },
+    {
+      "work": "waft-stereo",
+      "kind": "code",
+      "url": "https://github.com/princeton-vl/WAFT-Stereo"
+    },
+    {
+      "work": "promptstereo",
+      "kind": "code",
+      "url": "https://github.com/Windsrain/PromptStereo"
+    },
+    {
+      "work": "lite-any-stereo",
+      "kind": "project",
+      "url": "https://tomtomtommi.github.io/LiteAnyStereo/"
+    },
+    {
+      "work": "bridgedepth",
+      "kind": "code",
+      "url": "https://github.com/aeolusguan/BridgeDepth"
+    },
+    {
+      "work": "smoe-stereo",
+      "kind": "code",
+      "url": "https://github.com/cocowy1/SMoE-Stereo"
+    },
+    {
+      "work": "multilabel-transparent-stereo",
+      "kind": "code",
+      "url": "https://github.com/BFZD233/TranScene"
+    },
+    {
+      "work": "defom-stereo",
+      "kind": "project",
+      "url": "https://insta360-research-team.github.io/DEFOM-Stereo/"
+    },
+    {
+      "work": "defom-stereo",
+      "kind": "code",
+      "url": "https://github.com/Insta360-Research-Team/DEFOM-Stereo"
+    },
+    {
+      "work": "zerostereo",
+      "kind": "code",
+      "url": "https://github.com/Windsrain/ZeroStereo"
+    },
+    {
+      "work": "monster",
+      "kind": "code",
+      "url": "https://github.com/Junda24/MonSter-plusplus"
+    },
+    {
+      "work": "stereo-anywhere",
+      "kind": "project",
+      "url": "https://stereoanywhere.github.io/"
+    },
+    {
+      "work": "stereo-anywhere",
+      "kind": "code",
+      "url": "https://github.com/bartn8/stereoanywhere"
+    },
+    {
+      "work": "stereo-anything",
+      "kind": "code",
+      "url": "https://github.com/XiandaGuo/OpenStereo/blob/v2/docs/StereoAnything.md"
+    },
+    {
+      "work": "igev-plusplus",
+      "kind": "code",
+      "url": "https://github.com/gangweiX/IGEV-plusplus"
+    },
+    {
+      "work": "asgrasp-active-stereo",
+      "kind": "project",
+      "url": "https://pku-epic.github.io/ASGrasp/"
+    },
+    {
+      "work": "mocha-stereo",
+      "kind": "code",
+      "url": "https://github.com/ZYangChen/MoCha-Stereo"
+    },
+    {
+      "work": "nmrf-stereo",
+      "kind": "code",
+      "url": "https://github.com/aeolusguan/NMRF"
+    },
+    {
+      "work": "selective-stereo",
+      "kind": "code",
+      "url": "https://github.com/Windsrain/Selective-Stereo"
+    },
+    {
+      "work": "vpp-stereo",
+      "kind": "project",
+      "url": "https://vppstereo.github.io"
+    },
+    {
+      "work": "vpp-stereo",
+      "kind": "code",
+      "url": "https://github.com/bartn8/vppstereo"
+    },
+    {
+      "work": "dlnr",
+      "kind": "code",
+      "url": "https://github.com/David-Zhao-1997/High-frequency-Stereo-Matching-Network"
+    },
+    {
+      "work": "igev-stereo",
+      "kind": "code",
+      "url": "https://github.com/gangweiX/IGEV"
+    },
+    {
+      "work": "croco-v2",
+      "kind": "code",
+      "url": "https://github.com/naver/croco"
+    },
+    {
+      "work": "unimatch",
+      "kind": "project",
+      "url": "https://haofeixu.github.io/unimatch"
+    },
+    {
+      "work": "unimatch",
+      "kind": "code",
+      "url": "https://github.com/autonomousvision/unimatch"
+    },
+    {
+      "work": "raft-stereo",
+      "kind": "code",
+      "url": "https://github.com/princeton-vl/RAFT-Stereo"
+    },
+    {
+      "work": "hitnet",
+      "kind": "code",
+      "url": "https://github.com/google-research/google-research/tree/master/hitnet"
     }
   ]
 }
