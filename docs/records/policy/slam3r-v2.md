@@ -8,7 +8,7 @@ SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos
 
 **2026-12-03 · Preprint · Peking University and The University of Hong Kong**
 
-**[Paper](https://arxiv.org/abs/2612.05911)** · [Repo](https://github.com/PKU-VCL-3DV/SLAM3R-V2)
+**[Paper](https://arxiv.org/abs/2612.05911)** · [Code](https://github.com/PKU-VCL-3DV/SLAM3R-V2) · [Data](https://huggingface.co/datasets/SLAM3R/SLAM3R-V2_Demo) · [Weights](https://huggingface.co/SLAM3R/SLAM3R-V2)
 
 Builds dense maps from monocular RGB and revises accumulated drift when a camera revisits mapped areas.
 
@@ -34,11 +34,11 @@ Builds dense maps from monocular RGB and revises accumulated drift when a camera
 | Observations / modalities | RGB |
 | Evaluation domain | Real world |
 | Embodiment |  |
-| Release: code | Announced — author repository is README-only; no implementation verified [2](https://github.com/PKU-VCL-3DV/SLAM3R-V2)  |
-| Release: weights | Not verified |
-| Release: data | Not verified |
-| Release: license | Not verified |
-| Release: notes | Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states. |
+| Release: code | Available — author inference, scripts, tests and visualization code [2](https://github.com/PKU-VCL-3DV/SLAM3R-V2)  |
+| Release: weights | Available — slam3r_v2_da3.pth and slam3r_v2_omega.pth checkpoints [3](https://huggingface.co/SLAM3R/SLAM3R-V2/tree/main)  |
+| Release: data | Available — demo sequences (office and walkthrough) on Hugging Face [4](https://huggingface.co/datasets/SLAM3R/SLAM3R-V2_Demo/tree/main)  |
+| Release: license | Not verified — no LICENSE file in repository at review [2](https://github.com/PKU-VCL-3DV/SLAM3R-V2)  |
+| Release: notes | Repository populated with full inference code and Hugging Face artifacts on Dec 6, 2026. |
 
 **Scope and qualifications**
 
@@ -47,4 +47,6 @@ Builds dense maps from monocular RGB and revises accumulated drift when a camera
 **Primary evidence**
 
 1. [Primary paper and author experiments](https://arxiv.org/html/2612.05911v1)
-2. [Author repository contents at review](https://github.com/PKU-VCL-3DV/SLAM3R-V2)
+2. [Author repository contents at Dec 2026 review](https://github.com/PKU-VCL-3DV/SLAM3R-V2)
+3. [Published Hugging Face checkpoint files](https://huggingface.co/SLAM3R/SLAM3R-V2/tree/main)
+4. [Published Hugging Face demo sequences](https://huggingface.co/datasets/SLAM3R/SLAM3R-V2_Demo/tree/main)

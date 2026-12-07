@@ -15621,5 +15621,662 @@
       "sourceSha256": "aba179c0a90fc8e51c063b43080e57b89f28d1369e84dbf0083f6ecdf1896bc9",
       "note": "Original author figure optimized for the catalog. Original rights retained."
     }
+  },
+  "stier": {
+    "policy": {
+      "path": "/images/catalog/stier-policy.webp",
+      "original": "https://arxiv.org/html/2612.07222v1/figure1.png",
+      "page": "https://arxiv.org/html/2612.07222v1#S0.F1",
+      "credit": "Yuanfan Xu and coauthors",
+      "alt": "Figure 1 : STIER reconstructs identity-consistent metric hand motion from stereo egocentric videos. Comparisons with WiLoR [ 1 ] (Baseline) illustrate wearer-hand selection among other people (a) and improved metric plac",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 805,
+      "height": 248,
+      "sourceSha256": "b19dc54c3d9d8b74a7265c697c76171abeff7fba1512dfb6c4d93f038aa949b9",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "alignhand": {
+    "policy": {
+      "path": "/images/catalog/alignhand-policy.webp",
+      "original": "https://arxiv.org/html/2611.28979v1/AlignHand_overview.png",
+      "page": "https://arxiv.org/html/2611.28979v1#S2.F2",
+      "credit": "Zhilu Yang and coauthors",
+      "alt": "Figure 2 : Aligning and enhancing the outputs of one frozen monocular prior. Observation refinement corrects 2D joints and estimates view support, metric alignment fits each decoded mesh to the weighted triangulated skel",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 648,
+      "sourceSha256": "3768743192148a8db6a616f8508a6426c10007ab2169d1c861a2890cac0d03b1",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "fresh": {
+    "policy": {
+      "path": "/images/catalog/fresh-policy.webp",
+      "original": "https://arxiv.org/html/2611.36957v1/pipeline.png",
+      "page": "https://arxiv.org/html/2611.36957v1#S1.F2",
+      "credit": "Yumeng Liu and coauthors",
+      "alt": "Figure 2 : Pipeline of FReSH. (a) Joint hand–scene reconstruction from uncalibrated views. (b) Causal token updates at ① and world registration extend the model to video.",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 638,
+      "sourceSha256": "07d7c9b7c7db931915001f91630da39032e6e5b9993c2f6a0665c2bfb0a7b282",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "silhand": {
+    "policy": {
+      "path": "/images/catalog/silhand-policy.webp",
+      "original": "https://arxiv.org/html/2611.16339v1/figure/teaser.png",
+      "page": "https://arxiv.org/html/2611.16339v1#S1.F1",
+      "credit": "Leiyao Cui and coauthors",
+      "alt": "Figure 1: Multi-view masks contain hand geometry cues.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 900,
+      "height": 507,
+      "sourceSha256": "70ba0710913c9243ad31f4eeadbdcd885bc1a04f6f63379dd1d354aba79e918e",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "hari4d": {
+    "policy": {
+      "path": "/images/catalog/hari4d-policy.webp",
+      "original": "https://arxiv.org/html/2611.32932v1/Qualitative_arctic.png",
+      "page": "https://arxiv.org/html/2611.32932v1#S3.F3",
+      "credit": "HARI4D authors",
+      "alt": "Qualitative ARCTIC examples with articulated hands and an object tracked during human interaction.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 840,
+      "height": 303,
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "beyond-rigid-hands": {
+    "policy": {
+      "path": "/images/catalog/beyond-rigid-hands-policy.webp",
+      "original": "https://arxiv.org/html/2611.31950v1/teaser.png",
+      "page": "https://arxiv.org/html/2611.31950v1#S1.F1",
+      "credit": "Sanghwan Park and coauthors",
+      "alt": "Figure 1 : Rigid hands misrepresent contact. The rigid annotation misses most of the thermally measured contact [ 2 ] , the pose refiner ContactOpt [ 7 ] adds false contact, and our lift covers more of the measurement wh",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 396,
+      "height": 279,
+      "sourceSha256": "369da9dce7f9b3f58c549878bdc75a176cad8c7d299664752a54ec7f933357e2",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "toolposehand": {
+    "policy": {
+      "path": "/images/catalog/toolposehand-policy.webp",
+      "original": "https://arxiv.org/html/2611.36594v1/model_architecture.png",
+      "page": "https://arxiv.org/html/2611.36594v1#S0.F2",
+      "credit": "ToolPoseHand authors",
+      "alt": "Figure 2 : Mask-augmented refinement network architecture. Building on FoundationPose [ 32 ] , our refinement network encodes the rendered and observed RGB-D crops with frozen encoders. Hand and object masks are encoded",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 504,
+      "sourceSha256": "5310465df65438ec7a8988d60e4761af5e8fece4d24a318e72d4c3ae839d87b8",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "handmvnet": {
+    "policy": {
+      "path": "/images/catalog/handmvnet-policy.webp",
+      "original": "https://arxiv.org/html/2608.20093v1/pipelinev2.png",
+      "page": "https://arxiv.org/html/2608.20093v1#S1.F2",
+      "credit": "Muhammad Asad Ali and coauthors",
+      "alt": "Figure 2: HandMvNet’ architecture consists of three stages: (a) Sampling joint-aligned features using predicted 2D joints from each image (b) Fusing multi-view sampled features, (c) Regressing 3D hand joints and vertices",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 389,
+      "sourceSha256": "ad72a0be97aa35aca819f17408ad3ba0266dc8633b062ebc21d850244c2a074b",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "egoforce": {
+    "policy": {
+      "path": "/images/catalog/egoforce-policy.webp",
+      "original": "https://arxiv.org/html/2605.12498v1/Teaser_V4.png",
+      "page": "https://arxiv.org/html/2605.12498v1#S0.F1",
+      "credit": "EgoForce authors",
+      "alt": "Figure 1. EgoForce reconstructs the absolute 3D pose and shape of the hands from the user’s viewpoint using a monocular RGB camera from Aria glasses (top left). With a unified framework, it supports diverse camera models",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 601,
+      "sourceSha256": "73e3a72fc9e6b90e5e6752fc32136e9816a483eb1825d7078f4bb56c10e08c5e",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "stereoho": {
+    "policy": {
+      "path": "/images/catalog/stereoho-policy.webp",
+      "original": "https://arxiv.org/html/2412.07487v1/setup3big.jpg",
+      "page": "https://arxiv.org/html/2412.07487v1#S1.F1",
+      "credit": "Yik Lung Pang and coauthors",
+      "alt": "Fig. 1 : We reconstruct the hand-object pointcloud from stereo RGB input for human-to-robot handover. (1) A safe grasp is selected for the handover and the robot moves in to grasp the object. (2) The object is delivered",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 854,
+      "sourceSha256": "b2d57e5a23204eb4a1e5dfd2ead08c7f8b4f9987ff97bdb5c1dc139f9111adc4",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "hggt": {
+    "policy": {
+      "path": "/images/catalog/hggt-policy.webp",
+      "original": "https://arxiv.org/html/2603.23997v1/images/pipeline_new.png",
+      "page": "https://arxiv.org/html/2603.23997v1#S3.F2",
+      "credit": "Yumeng Liu and coauthors",
+      "alt": "Figure 2 : The pipeline of HGGT. Given uncalibrated multi-view images, we first employ a VGGT Aggregator to extract image tokens and initial camera tokens. These are processed alongside learnable random hand tokens via a",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 580,
+      "sourceSha256": "4377c06a2b657f37921f0de07d720bbd4f5aa5a5f4fd0588a7dc1f604153010d",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "poem-v2": {
+    "policy": {
+      "path": "/images/catalog/poem-v2-policy.webp",
+      "original": "https://arxiv.org/html/2408.10581v1/model_architecture.png",
+      "page": "https://arxiv.org/html/2408.10581v1#S3.F1",
+      "credit": "Lixin Yang and coauthors",
+      "alt": "Fig. 1: The architecture of POEM model. The first stage estimates the root position 𝐑 \\mathbf{R} and the second stage reconstructs the query points 𝐗 \\mathbf{X} .",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 497,
+      "sourceSha256": "3905cb69acddf522e37a1d28ff7c9f399e77f5dccae88e2a3155c263772f5eef",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "poem": {
+    "policy": {
+      "path": "/images/catalog/poem-policy.webp",
+      "original": "https://arxiv.org/html/2304.04038v1/multi_cams_views.png",
+      "page": "https://arxiv.org/html/2304.04038v1#S1.F1",
+      "credit": "Lixin Yang and coauthors",
+      "alt": "Figure 1 : Intersection area of N cameras’ frustum spaces. The gray dots represent the point cloud 𝐏 \\mathbf{P} aggregated from N frustums. Our method: POEM, standing for the point embedded multi-view stereo, focuses on",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 1145,
+      "height": 1003,
+      "sourceSha256": "7e7cf5f2a564c523f2f17ab40d3dcb7bef5bb4f33656eb339f7bb105551eab42",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "fmhr": {
+    "policy": {
+      "path": "/images/catalog/fmhr-policy.webp",
+      "original": "https://arxiv.org/html/2407.05680v1/overall.png",
+      "page": "https://arxiv.org/html/2407.05680v1#Sx1.F1",
+      "credit": "Qijun Gan and coauthors",
+      "alt": "Figure 1: Our proposed approach focuses on reconstructing hands from multi-view images, allowing for the generation of precise poses, geometry, and photo-realistic rendering.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 1080,
+      "height": 761,
+      "sourceSha256": "39f73d20c9daef8ad8ae1b26219e1d68eeddc4406339a015f134370fbc8a07c6",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "hamuco": {
+    "policy": {
+      "path": "/images/catalog/hamuco-policy.webp",
+      "original": "https://arxiv.org/html/2302.00988v1/framework.png",
+      "page": "https://arxiv.org/html/2302.00988v1#S3.F2",
+      "credit": "Xiaozheng Zheng and coauthors",
+      "alt": "Figure 2 : The left illustrates our whole pipeline (2 views for simplicity). The bottom right depicts our cross-view interaction networks (3 views for simplicity). The top right shows the single-view graph feature extrac",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1370,
+      "height": 563,
+      "sourceSha256": "b2e9d1fbd9b9dd253111caba9d4d7e643c042ffc56a56076c1f15ee9a4e349dd",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "dexndf": {
+    "policy": {
+      "path": "/images/catalog/dexndf-policy.webp",
+      "original": "https://arxiv.org/html/2612.06306v1/hand_configuration_manifold.png",
+      "page": "https://arxiv.org/html/2612.06306v1#S3.F2",
+      "credit": "Zuhao Liu and Tolga Birdal",
+      "alt": "TorusHand articulation manifold and DexNDF geodesic distance parameterization.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 402,
+      "height": 224,
+      "sourceSha256": "4ba3a6968fcfb32bc1cdb474044a82251b9ad7a047340161857387e835f19141",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "handf": {
+    "policy": {
+      "path": "/images/catalog/handf-policy.webp",
+      "original": "https://arxiv.org/html/2611.08578v1/HaNDF_Teaser.png",
+      "page": "https://arxiv.org/html/2611.08578v1#S0.F1",
+      "credit": "Zuhao Liu and coauthors",
+      "alt": "Figure 1 : We introduce HaNDF , an object-conditioned generative hand prior. HaNDF is a geometric neural distance field representing the plausible hand configurations under interaction, and enables numerous tasks from de",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 1127,
+      "height": 331,
+      "sourceSha256": "e49bb6d1f468feb72a7dc77138a981b4e3e7857babcbdcc865bb9bc1262ccd74",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "fah": {
+    "policy": {
+      "path": "/images/catalog/fah-policy.webp",
+      "original": "https://arxiv.org/html/2611.07711v1/figures/teaser_outputs_v5.jpg",
+      "page": "https://arxiv.org/html/2611.07711v1#S0.F1",
+      "credit": "FAH authors",
+      "alt": "Figure 1 : Five outputs of FAH-H (FAH with ViT-H backbone) on ten scenes. Left to right: 2D keypoints, visible dense points at predicted 2D locations, a MANO mesh fitted to the 3D points, optional part labels within the",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 577,
+      "sourceSha256": "079ce8afcb5237b5bfea654daf855f84530a10af4654e8421d5634af6ade3851",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "vaco": {
+    "policy": {
+      "path": "/images/catalog/vaco-policy.webp",
+      "original": "https://arxiv.org/html/2611.17755v1/teaser.png",
+      "page": "https://arxiv.org/html/2611.17755v1#S1.F1",
+      "credit": "VACO authors",
+      "alt": "Figure 1: Dense hand contact paradigms. (a) Geometric proximity after reconstruction. (b) Shared-query direct prediction. (c) VACO samples image evidence at projected vertices.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 796,
+      "height": 446,
+      "sourceSha256": "db92eaa7c63ef84636e257d42185417a64fc39ed2d4bfa3716aad78b5bc6279a",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "hort": {
+    "policy": {
+      "path": "/images/catalog/hort-policy.webp",
+      "original": "https://arxiv.org/html/2503.21313v1/runtime.png",
+      "page": "https://arxiv.org/html/2503.21313v1#S1.F1",
+      "credit": "Zerui Chen and coauthors",
+      "alt": "Figure 1 : Comparison of inference speed and reconstruction quality on the ObMan dataset. Methods based on implicit functions [ 35 , 91 , 13 , 14 ] take around 2 seconds to generate an object mesh and fail to obtain comp",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 1070,
+      "sourceSha256": "3f337b7ab6e07338201432c43704c35610ea2794835d3f5f2f52f3fb6695f331",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "unihope": {
+    "policy": {
+      "path": "/images/catalog/unihope-policy.webp",
+      "original": "https://arxiv.org/html/2503.13303v1/teaser.png",
+      "page": "https://arxiv.org/html/2503.13303v1#S1.F1",
+      "credit": "Yinqiao Wang and coauthors",
+      "alt": "Figure 1 : Existing approaches (top) for 3D hand pose estimation are either Hand Pose Estimation (HPE), which predicts hand pose only, or Hand-Object Pose Estimation (HOPE), which assumes hand-held object. Our novel UniH",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 919,
+      "height": 609,
+      "sourceSha256": "554ec638436885b5017183108fda2a85844ddf99114bfaf8693041f61f869667",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "stereovit": {
+    "policy": {
+      "path": "/images/catalog/stereovit-policy.webp",
+      "original": "https://arxiv.org/html/2612.07985v1/pipeline.png",
+      "page": "https://arxiv.org/html/2612.07985v1#S2.F2",
+      "credit": "Dingxi Zhang and coauthors",
+      "alt": "Figure 2 : Overview of StereoViT . A shared ViT encoder, initialized from Depth Anything V2 [ 119 ] , embeds each view. A transformer decoder relates the two views through window, shifted-window and global attention, pro",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 411,
+      "sourceSha256": "9ba8544424e237a8bff92926f64d64c8aa498d21a480f74484b134d6b0dd022d",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "eventgs-slam": {
+    "policy": {
+      "path": "/images/catalog/eventgs-slam-policy.webp",
+      "original": "https://arxiv.org/html/2612.06921v1/image0/00_pipeline.png",
+      "page": "https://arxiv.org/html/2612.06921v1#S3.F1",
+      "credit": "Tianchen Deng and coauthors",
+      "alt": "Fig. 1: Overview of EventGS-SLAM, comprising camera tracking, Gaussian mapping, and global consistency optimization. An adapted event–image frontend provides shared luminance observations for tracking and mapping.",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 526,
+      "sourceSha256": "8b86e24159fccd3d51c5a7d5434055312530ca00d6c5a72274429ee16168de8d",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "liv3r": {
+    "policy": {
+      "path": "/images/catalog/liv3r-policy.webp",
+      "original": "https://arxiv.org/html/2612.07129v1/overview.png",
+      "page": "https://arxiv.org/html/2612.07129v1#S2.F2",
+      "credit": "Toyozo Shimada and coauthors",
+      "alt": "Fig. 2: Overview of the proposed architecture. Given N N inputs consisting of RGB images, LiDAR point clouds, and their corresponding optional geometric inputs, the model projects each modality into a shared latent space",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 580,
+      "sourceSha256": "bcbde49dadaf0fcdad9048f5a89b13dd86adc2765f090290c19c1dac1d8589bd",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "robust3r": {
+    "policy": {
+      "path": "/images/catalog/robust3r-policy.webp",
+      "original": "https://arxiv.org/html/2612.06591v1/architecture.png",
+      "page": "https://arxiv.org/html/2612.06591v1#Sx3.F1",
+      "credit": "Ramil Khafizov and coauthors",
+      "alt": "Figure 1: Overview of Robust3R. RGB or depth provides observation tokens to the recurrent decoder. After each of the first four decoder blocks, state-conditioned observation features refine geometric priors before zero-i",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 840,
+      "height": 318,
+      "sourceSha256": "e501f178ea6b295fdcaa642bb865e11c47d8b880e4b10ca0c7b6b1ecb33b0fb5",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "skip-calibration-dance": {
+    "policy": {
+      "path": "/images/catalog/skip-calibration-dance-policy.webp",
+      "original": "https://arxiv.org/html/2612.06050v1/fig_unitree_diagnostics.png",
+      "page": "https://arxiv.org/html/2612.06050v1#S3.F2",
+      "credit": "Baoshan Song and coauthors",
+      "alt": "Figure 2: The humanoid sequence in Table II , illustrated with a Unitree G1+ model. Blue markers indicate the camera mounts. Dashed lines connect their centers at each observed pose. The ranks are from the synthetic pose",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 838,
+      "height": 195,
+      "sourceSha256": "85d886efc87b1b377fd7c9b79224dcd8f3c9fc5a78e771cad07c71488c8d8704",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "mechanical-slam": {
+    "policy": {
+      "path": "/images/catalog/mechanical-slam-policy.webp",
+      "original": "https://arxiv.org/html/2612.05364v1/system_a.png",
+      "page": "https://arxiv.org/html/2612.05364v1#S1.F1",
+      "credit": "Iñigo Cirauqui-Viloria",
+      "alt": "Deformable RGB-D map neutral and loaded visual displacement correspondence tracking.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 834,
+      "height": 209,
+      "sourceSha256": "587ee2c0905eca1b3788a904de52d84795e17edfa88fbd2c5a0142da42aabfe0",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "structart": {
+    "policy": {
+      "path": "/images/catalog/structart-policy.webp",
+      "original": "https://arxiv.org/html/2612.06891v1/framework.png",
+      "page": "https://arxiv.org/html/2612.06891v1#S3.F2",
+      "credit": "Haiyan Sun and coauthors",
+      "alt": "StructArt multi-view RGB-D physical articulation reconstruction pipeline.",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1139,
+      "height": 547,
+      "sourceSha256": "27087905dfe25df8cf62bd03f777e12b28a36399cf8d604217e8118b0f923736",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "bayesian-torque-calib": {
+    "policy": {
+      "path": "/images/catalog/bayesian-torque-calib-policy.webp",
+      "original": "https://arxiv.org/html/2612.06487v1/figures/graph_flat.png",
+      "page": "https://arxiv.org/html/2612.06487v1#S2.F5",
+      "credit": "Leon Sievers and Berthold Bäuml",
+      "alt": "Bayesian graphical model for in-situ joint-torque calibration via multi-finger contact consistency.",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 736,
+      "height": 386,
+      "sourceSha256": "e72daff737e467667dc5dc7784f830cc82de05b261c61688e2d0b0f5df29e39c",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "vitae-tactile": {
+    "policy": {
+      "path": "/images/catalog/vitae-tactile-policy.webp",
+      "original": "https://arxiv.org/html/2612.04844v1/fig3.png",
+      "page": "https://arxiv.org/html/2612.04844v1#S3.F3",
+      "credit": "Chen Guo and coauthors",
+      "alt": "ViTAE visual-tactile masked autoencoder and cross-prompted context prediction architecture.",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 560,
+      "height": 683,
+      "sourceSha256": "3add1f48d9d7ea07ed54e11a97ced45c9dd02bbc3ac5198d741fdf2566a546c9",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "decouple-tactile": {
+    "policy": {
+      "path": "/images/catalog/decouple-tactile-policy.webp",
+      "original": "https://arxiv.org/html/2612.04871v1/framework.png",
+      "page": "https://arxiv.org/html/2612.04871v1#S3.F3",
+      "credit": "Chen Guo and coauthors",
+      "alt": "TALDE architecture integrating physics-oriented low-rank experts onto pretrained tactile tokens.",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 578,
+      "sourceSha256": "d7a0c28702a93048733caf87a76ac5460dbbccc065d959423d5ca614b3ce3b25",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "cilia-tactile": {
+    "policy": {
+      "path": "/images/catalog/cilia-tactile-policy.webp",
+      "original": "https://arxiv.org/html/2612.07406v1/figures/fig1.png",
+      "page": "https://arxiv.org/html/2612.07406v1#S1.F1",
+      "credit": "Yu Sum Chen and coauthors",
+      "alt": "Fig. 1: System overview. (a) Robotic scanning setup. (b) Fabric samples and example responses. (c) Magnetic sensing element. (d) Three-axis Hall signals and classifier input. (e) Single-window CERA-Net classification.",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 1255,
+      "sourceSha256": "94aeebb64648c25cde6b5b2ad211f053385954ca878f51d784d15aaac9961a04",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "touchhub": {
+    "policy": {
+      "path": "/images/catalog/touchhub-policy.webp",
+      "original": "https://arxiv.org/html/2612.07347v1/fig1_teaser_v17.png",
+      "page": "https://arxiv.org/abs/2612.07347",
+      "credit": "Junhao Gong and coauthors",
+      "alt": "TouchHub cross-sensor tactile retargeting from human gloves to dexterous robot hands",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 824,
+      "height": 436,
+      "sourceSha256": "3c1f3db112cda879878f85b3532bdf4fa1b31cad766a5a83b6964dffcb31d857",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "grace-vla": {
+    "policy": {
+      "path": "/images/catalog/grace-vla-policy.webp",
+      "original": "https://arxiv.org/html/2612.06802v1/fig1_architecture.png",
+      "page": "https://arxiv.org/html/2612.06802v1#S3.F2",
+      "credit": "Zhuolun Zhong and coauthors",
+      "alt": "Figure 2 : Architecture of GRACE-VLA (Horizon-20 ZeroLinear and HorizonRouterMLP). Four modules spanning observation encoding, once-per-chunk 3D boundary anchoring, zero-initialized additive injection, and low-NFE adapti",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 564,
+      "sourceSha256": "8bef84439ae508fb79eaa9e73f5beeae3a11277cca9767931bcd7c0a4f546355",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "tempolam": {
+    "policy": {
+      "path": "/images/catalog/tempolam-policy.webp",
+      "original": "https://arxiv.org/html/2612.07906v1/method_overview.png",
+      "page": "https://arxiv.org/html/2612.07906v1#S3.F2",
+      "credit": "Ziheng Xu and Huaidong Zhang",
+      "alt": "TempoLAM event content encoder and adaptive temporal mapper architecture.",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 867,
+      "sourceSha256": "50a1decde7a5604583b1e69afb57bebe5ff74ae4c4a9d0c8e3d52c228436efe5",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "morphmpc": {
+    "policy": {
+      "path": "/images/catalog/morphmpc-policy.webp",
+      "original": "https://arxiv.org/html/2612.07741v1/bilevel.png",
+      "page": "https://arxiv.org/html/2612.07741v1#S5.F3",
+      "credit": "Chenchang Li and coauthors",
+      "alt": "MorphMPC bilevel morphology-aware contact assignment and differentiable contact MPC pipeline.",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1393,
+      "height": 719,
+      "sourceSha256": "13bb3dfb133d0b0d2c2837154d5678300a7933f8c493f1c6988fe4ab202eadce",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "autostagerl": {
+    "policy": {
+      "path": "/images/catalog/autostagerl-policy.webp",
+      "original": "https://arxiv.org/html/2612.06980v1/figure2_preview.png",
+      "page": "https://arxiv.org/html/2612.06980v1#S1.F2",
+      "credit": "Andrew Ting Yan Li and coauthors",
+      "alt": "Fig. 2: AutoStageRL. Once per task, the VLM plans the stages from the video and the robot description; plans that break a structural check or the skill-continuity constraint are returned to it. For each stage, the VLM wr",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 827,
+      "height": 324,
+      "sourceSha256": "efb2d62a6597aaced0366a47a233f447706a10fa9661c0b047ae6e56df55ae57",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "agenthoi": {
+    "policy": {
+      "path": "/images/catalog/agenthoi-policy.webp",
+      "original": "https://arxiv.org/html/2612.07435v1/fig02_agenthoi_pipeline.png",
+      "page": "https://arxiv.org/html/2612.07435v1#S2.F2",
+      "credit": "Yufei Liu and coauthors",
+      "alt": "AgentHOI interaction behavior foundation model and agentic skill acquisition overview.",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 860,
+      "height": 360,
+      "sourceSha256": "87e37dd8091af6c81099a128ec5763b786c68a862e209b0e9812fa7475a8018a",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "ap-sysid": {
+    "policy": {
+      "path": "/images/catalog/ap-sysid-policy.webp",
+      "original": "https://arxiv.org/html/2612.07122v1/method.png",
+      "page": "https://arxiv.org/html/2612.07122v1#S3.F2",
+      "credit": "Weixing Chen and coauthors",
+      "alt": "AP-SysID active online physical identification and manipulation control pipeline.",
+      "kind": "architecture",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 493,
+      "sourceSha256": "dee2dae4d72aefdf82b4cb6249202dbcc46258c03545cb959c5863d36b2233b4",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    },
+    "benchmark": {
+      "path": "/images/catalog/ap-sysid-benchmark.webp",
+      "original": "https://arxiv.org/html/2612.07122v1/motivation.png",
+      "page": "https://arxiv.org/html/2612.07122v1#S1.F1",
+      "credit": "Weixing Chen and coauthors",
+      "alt": "Figure 1 : Physical ambiguity between T-block twins. Identical observations can hide different centers of mass. The same initial action then produces different rotational responses.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 1289,
+      "height": 994,
+      "sourceSha256": "a2f51150cc4bf7df9e27394e3c18fadc44ed17494421518e5b44aba231a411a3",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "mt-hoi": {
+    "benchmark": {
+      "path": "/images/catalog/mt-hoi-benchmark.webp",
+      "original": "https://arxiv.org/html/2612.07365v1/figures/mthoi_teaser.png",
+      "page": "https://arxiv.org/html/2612.07365v1#S1.F1",
+      "credit": "MT-HOI authors (Meituan)",
+      "alt": "Figure 1: MT-HOI. The benchmark comprises approximately 100 hours and 43 million frames across 1,800 episodes, 454 tasks, and 219 objects, with egocentric video, bimanual tactile and mocap data, and scanned object meshes",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 859,
+      "sourceSha256": "1c53d813842c648bba17e5def1c9a62505feae72eac3abdf7505da93f056867a",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "ehle": {
+    "benchmark": {
+      "path": "/images/catalog/ehle-benchmark.webp",
+      "original": "https://arxiv.org/html/2612.05796v1/figures/teaser.png",
+      "page": "https://arxiv.org/html/2612.05796v1#p2.fig1",
+      "credit": "Ropedia Research Team",
+      "alt": "Figure 1: EHLE: a stress test for complete egocentric hand-annotation systems. 3,600 stereo clips. 13 hard conditions. Detection, ownership, side and continuity evaluated together.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 955,
+      "sourceSha256": "86c419d8988815c8b7f168a75866d2e4826f2ed7729feb7e5dd447796a7950d8",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "dytact": {
+    "benchmark": {
+      "path": "/images/catalog/dytact-benchmark.webp",
+      "original": "https://arxiv.org/html/2506.03103v1/teaser_new.png",
+      "page": "https://arxiv.org/html/2506.03103v1#S0.F1",
+      "credit": "DyTact authors",
+      "alt": "Figure 1. DyTact is a markerless Dy namic con Tact capture method for complex hand-object manipulations. DyTact employs markerless contact capture (left) and uses a dynamic articulated representation based on 2D Gaussian",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 1440,
+      "height": 480,
+      "sourceSha256": "dde4d985d51d9ee908460dde737e8df58c821d6a7d6862a08f70e6bf74af8e08",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
+  },
+  "reinterhand": {
+    "benchmark": {
+      "path": "/images/catalog/reinterhand-benchmark.webp",
+      "original": "https://arxiv.org/html/2310.17768v1/dataset_image_compare.png",
+      "page": "https://arxiv.org/html/2310.17768v1#S1.F1",
+      "credit": "Gyeongsik Moon and coauthors",
+      "alt": "Figure 1: Comparison of datasets from existing data capture approaches ((a), (b), and (c)) and our new Re:InterHand dataset ((d)). ITW represents in-the-wild environments.",
+      "kind": "author-figure",
+      "reviewed": "2026-12-07",
+      "width": 1140,
+      "height": 464,
+      "sourceSha256": "44ad6f893b96dd6b35903b0dccbe67070e3d3dd91c3831a579197ca1bd433a47",
+      "note": "Original author figure optimized for the catalog. Original rights retained."
+    }
   }
 }

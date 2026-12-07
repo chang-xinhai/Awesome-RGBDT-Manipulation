@@ -24,14 +24,16 @@
     "embodiments": [],
     "links": {
       "paper": "https://arxiv.org/abs/2612.05911",
-      "repo": "https://github.com/PKU-VCL-3DV/SLAM3R-V2"
+      "code": "https://github.com/PKU-VCL-3DV/SLAM3R-V2",
+      "data": "https://huggingface.co/datasets/SLAM3R/SLAM3R-V2_Demo",
+      "weights": "https://huggingface.co/SLAM3R/SLAM3R-V2"
     },
     "release": {
-      "code": "Announced — author repository is README-only; no implementation verified",
-      "weights": "Not verified",
-      "data": "Not verified",
-      "license": "Not verified",
-      "notes": "Paper and available author sources were reviewed. Implementation, weights and datasets have independent release states."
+      "code": "Available — author inference, scripts, tests and visualization code",
+      "weights": "Available — slam3r_v2_da3.pth and slam3r_v2_omega.pth checkpoints",
+      "data": "Available — demo sequences (office and walkthrough) on Hugging Face",
+      "license": "Not verified — no LICENSE file in repository at review",
+      "notes": "Repository populated with full inference code and Hugging Face artifacts on Dec 6, 2026."
     },
     "evidence": [
       {
@@ -50,9 +52,26 @@
       },
       {
         "url": "https://github.com/PKU-VCL-3DV/SLAM3R-V2",
-        "label": "Author repository contents at review",
+        "label": "Author repository contents at Dec 2026 review",
         "fields": [
-          "release.code"
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/SLAM3R/SLAM3R-V2/tree/main",
+        "label": "Published Hugging Face checkpoint files",
+        "fields": [
+          "release.weights"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/datasets/SLAM3R/SLAM3R-V2_Demo/tree/main",
+        "label": "Published Hugging Face demo sequences",
+        "fields": [
+          "release.data"
         ],
         "sourceType": "primary"
       }
@@ -60,7 +79,7 @@
     "caveats": [
       "Scene-localization and geometry tool for downstream applications. Depth and point maps are inferred from RGB. No closed-loop manipulation policy is evaluated."
     ],
-    "verified": "2026-12-04",
+    "verified": "2026-12-07",
     "model": {
       "role": "Dense scene reconstruction and localization",
       "family": "Feed-forward monocular dense SLAM",
@@ -76,7 +95,11 @@
       "evaluation": "The paper evaluates camera trajectory and scene reconstruction on multiple indoor and outdoor datasets."
     },
     "relatedIds": [
-      "facet-slam"
+      "facet-slam",
+      "map2slam",
+      "cr-gs-slam",
+      "eventgs-slam",
+      "robust3r"
     ]
   },
   {
@@ -106065,6 +106088,3892 @@
     },
     "relatedIds": [
       "cap-x"
+    ]
+  },
+  {
+    "id": "stier",
+    "name": "STIER",
+    "title": "STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning",
+    "date": "2026-12-04",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Recovers metrically accurate, identity-consistent 4D wearer hand trajectories from stereo egocentric video for downstream robot imitation learning.",
+    "institution": "Striding AI; Tsinghua University; USTB; Beihang University",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [
+      "Dexterous hand"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.07222",
+      "project": "https://stier-ego.github.io/"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and project page reviewed; weights and implementation not yet published."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.07222v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://stier-ego.github.io/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Offline hand motion annotator evaluated on HOT3D-Quest, UmeTrack, SHOW3D and downstream real-robot policy supervision; does not output robot controls directly."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Metric 4D egocentric wearer-hand reconstruction for robot learning",
+      "family": "Stereo-anchored VLM-guided 4D hand reconstruction",
+      "baseModel": "Fine-tuned Qwen wearer-hand selector paired with stereo geometry anchoring and temporal MANO estimation",
+      "modelSize": "Not reported",
+      "inputs": "Synchronized calibrated stereo egocentric RGB videos with camera extrinsics.",
+      "outputs": "Identity-consistent metric 3D/4D wearer MANO hand trajectories.",
+      "trainingMethod": "VLM wearer selection fine-tuning plus stereo-triangulated scale/position anchoring of temporal hand estimates.",
+      "trainingData": "HOT3D, UmeTrack and SHOW3D evaluation cohorts reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Offline sequence annotation pipeline.",
+      "evaluation": "43.8% average absolute MPJPE reduction across HOT3D, UmeTrack and SHOW3D; policies trained with STIER annotations reach 2.7x average success of monocular baselines across three real-robot tasks."
+    },
+    "relatedIds": [
+      "stereohand",
+      "handquery",
+      "alignhand"
+    ]
+  },
+  {
+    "id": "alignhand",
+    "name": "AlignHand",
+    "title": "AlignHand: Multi-View Hand Reconstruction from a Frozen Monocular Prior",
+    "date": "2026-11-21",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Aligns per-view predictions from a frozen monocular MANO estimator across calibrated cameras using observation refinement and weighted triangulation.",
+    "institution": "Imperial College London; Beihang University; NYU Abu Dhabi; HKBU",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Multi-view"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.28979",
+      "project": "https://ada-zy2425.github.io/AlignHand/",
+      "code": "https://github.com/ada-zy2425/AlignHand"
+    },
+    "release": {
+      "code": "Available — MIT implementation in ada-zy2425/AlignHand",
+      "weights": "Uses upstream frozen monocular prior checkpoints per README",
+      "data": "Not verified",
+      "license": "MIT code; upstream prior/MANO terms apply",
+      "notes": "Paper, project page and MIT repository verified."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.28979v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://ada-zy2425.github.io/AlignHand/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/ada-zy2425/AlignHand",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Requires calibrated multi-view RGB cameras; produces hand meshes rather than manipulation actions."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Cross-view calibrated hand mesh fusion for manipulation capture",
+      "family": "Multi-view alignment over frozen monocular hand prior",
+      "baseModel": "Frozen monocular hand mesh estimator with cross-view 2D refinement and metric alignment",
+      "modelSize": "Not reported",
+      "inputs": "Calibrated multi-view RGB images with known camera intrinsics and extrinsics.",
+      "outputs": "Cross-view consistent metric 3D MANO hand meshes.",
+      "trainingMethod": "Observation refinement and metric alignment without retraining the underlying monocular prior.",
+      "trainingData": "Zero-shot/test-time multi-view alignment evaluated on standard multi-view hand benchmarks.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "Multi-view hand mesh accuracy improvements reported across InterHand2.6M and DexYCB multi-view protocols."
+    },
+    "relatedIds": [
+      "handquery",
+      "silhand",
+      "poem-v2"
+    ]
+  },
+  {
+    "id": "fresh",
+    "name": "FReSH",
+    "title": "FReSH: Feed-Forward Joint Reconstruction of Scene-Hand from Uncalibrated Sparse Videos",
+    "date": "2026-11-27",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Feed-forward transformer jointly reconstructing sparse-view cameras, metric scene geometry and articulated hands without prior camera calibration.",
+    "institution": "University of Science and Technology of China; Nanjing University; Max Planck Institute for Informatics",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Multi-view"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36957",
+      "project": "https://lym29.github.io/FReSH/"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and project page reviewed; code/checkpoints not published at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.36957v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://lym29.github.io/FReSH/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Scene geometry is inferred from sparse RGB views rather than measured depth; no closed-loop policy evaluated."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Joint scene-and-hand 4D reconstruction from uncalibrated sparse RGB views",
+      "family": "Feed-forward scene-hand grounding transformer",
+      "baseModel": "VGGT-style scene reconstruction transformer coupled with MANO hand tokens",
+      "modelSize": "Not reported",
+      "inputs": "Uncalibrated sparse multi-view RGB videos (arbitrary viewpoint count).",
+      "outputs": "Recovered camera poses, shared-world 3D point maps and articulated MANO hand trajectories.",
+      "trainingMethod": "Feed-forward joint scene, camera and hand mesh supervision.",
+      "trainingData": "Multi-view hand-scene interaction datasets per paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Feed-forward multi-view forward pass.",
+      "evaluation": "Joint scene geometry and 3D hand reconstruction benchmarks reported in paper."
+    },
+    "relatedIds": [
+      "hggt",
+      "handquery",
+      "stereohand"
+    ]
+  },
+  {
+    "id": "silhand",
+    "name": "SilHand",
+    "title": "Hand in Silhouette: Synthetic-to-Real Multi-View Hand Reconstruction via Binary Masks",
+    "date": "2026-11-12",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Bridges synthetic-to-real appearance gaps in calibrated multi-view 3D hand reconstruction by operating on binary silhouette masks.",
+    "institution": "Future Lab, HEC Group",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Multi-view"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.16339",
+      "project": "https://silhand26.github.io/",
+      "code": "https://github.com/leiyaocui/silhand",
+      "data": "https://huggingface.co/datasets/Leiyao-Cui/SilHand"
+    },
+    "release": {
+      "code": "Available — training/inference source at leiyaocui/silhand (no LICENSE file in repo)",
+      "weights": "Refer to repository pretrained_weight links",
+      "data": "Available — Hugging Face synthetic multi-view SilHand dataset",
+      "license": "Not specified in GitHub repo metadata",
+      "notes": "Paper, project page, GitHub code and Hugging Face dataset verified."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.16339v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://silhand26.github.io/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/leiyaocui/silhand",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/datasets/Leiyao-Cui/SilHand/tree/main",
+        "label": "Author dataset repository",
+        "fields": [
+          "release.data",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Assumes calibrated multi-view camera poses and silhouette segmentation masks; reconstructs hand meshes without closed-loop robot control."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Sim-to-real multi-view hand pose/mesh reconstruction from silhouettes",
+      "family": "Silhouette-conditioned multi-view hand reconstruction",
+      "baseModel": "Multi-view ray/silhouette feature aggregation for MANO hand regression",
+      "modelSize": "Not reported",
+      "inputs": "Calibrated multi-view RGB frames converted to binary hand silhouettes with camera parameters.",
+      "outputs": "3D MANO hand meshes consistent across camera views.",
+      "trainingMethod": "Supervised training on synthetic multi-view silhouettes with zero-shot sim-to-real transfer.",
+      "trainingData": "SilHand synthetic multi-view corpus and real multi-view hand benchmarks.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "Cross-domain multi-view reconstruction on real datasets using synthetic training."
+    },
+    "relatedIds": [
+      "alignhand",
+      "handquery",
+      "dexhoi"
+    ]
+  },
+  {
+    "id": "hari4d",
+    "name": "HARI4D",
+    "title": "HARI4D: Hand-Articulation Aware 4D Reconstruction of Human-Object Interaction",
+    "date": "2026-11-24",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Reconstructs monocular 4D human-object interaction sequentially via history-aware object tracking, ReachNet body positioning and TouchNet finger articulation.",
+    "institution": "Yonsei University; Max Planck Institute for Informatics",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.32932",
+      "project": "https://virtualhumans.mpi-inf.mpg.de/hari4d/",
+      "code": "https://github.com/xiexh20/HARI4D",
+      "weights": "https://huggingface.co/simonkim117/HARI4D"
+    },
+    "release": {
+      "code": "Available — demo and inference code at xiexh20/HARI4D",
+      "weights": "Available — reachnet.pt, touchnet.pt and tracker.pth on Hugging Face",
+      "data": "Demo archives provided on Hugging Face",
+      "license": "Non-commercial scientific research license per repository LICENSE",
+      "notes": "Updated Dec 5, 2026 with GitHub repository and Hugging Face weights."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.32932v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://virtualhumans.mpi-inf.mpg.de/hari4d/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/xiexh20/HARI4D",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/simonkim117/HARI4D/tree/main",
+        "label": "Author weights repository",
+        "fields": [
+          "release.weights",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Monocular RGB reconstruction of human-object motion for analysis/retargeting; requires non-commercial terms per LICENSE."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Monocular 4D full-body and articulated-hand HOI reconstruction",
+      "family": "Coarse-to-fine ReachNet and TouchNet 4D HOI",
+      "baseModel": "History-aware object tracker, ReachNet full-body interaction module and TouchNet hand articulation refiner",
+      "modelSize": "Not reported",
+      "inputs": "Monocular RGB video with known or tracked object geometry.",
+      "outputs": "Temporally coherent 4D full-body, articulated hand meshes and 6-DoF object trajectories.",
+      "trainingMethod": "Sequential ReachNet body-to-object reaching and TouchNet local geometry-aware hand contact refinement.",
+      "trainingData": "Trained without ARCTIC; evaluated zero-shot on unseen ARCTIC and online videos.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "Reduces object error by 56% on unseen ARCTIC and lifts hand contact F1 from 0.866 to 0.921."
+    },
+    "relatedIds": [
+      "hand2robot-4d",
+      "beyond-rigid-hands",
+      "toolposehand"
+    ]
+  },
+  {
+    "id": "beyond-rigid-hands",
+    "name": "Beyond Rigid Hands",
+    "title": "Beyond Rigid Hands: Deforming Skin into Contact-Consistent Hand Meshes during Object Interaction",
+    "date": "2026-11-24",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "tactile-representation"
+    ],
+    "resourceType": "model",
+    "summary": "Lifts rigid MANO hand-object meshes into compliant soft-tissue contact surfaces via guided skin deformation without altering pose accuracy.",
+    "institution": "Korea Electronics Technology Institute",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.31950",
+      "project": "https://shpark97.github.io/BeyondRigidHands/",
+      "code": "https://github.com/shpark97/BeyondRigidHands"
+    },
+    "release": {
+      "code": "Announced — repository currently README-only",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and project page reviewed; GitHub repository contains placeholder README at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.31950v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://shpark97.github.io/BeyondRigidHands/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/shpark97/BeyondRigidHands",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Post-hoc soft-skin contact deformation refiner over estimated rigid meshes; not a physical tactile sensor or robot controller."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Soft-tissue skin deformation refiner for hand-object contact reconstruction",
+      "family": "Learned contact-steering soft-skin mesh refinement",
+      "baseModel": "Optimization-based skin compliance refiner plus lightweight learned contact head",
+      "modelSize": "Lightweight refinement head",
+      "inputs": "Initial rigid MANO hand estimate, image observation and object mesh.",
+      "outputs": "Softly deformed, non-penetrating contact-consistent hand mesh.",
+      "trainingMethod": "Lift ground-truth HOI annotations to compliant skin, then supervise a lightweight contact guidance head.",
+      "trainingData": "Standard hand-object thermal and 3D contact benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Post-hoc mesh refinement over off-the-shelf hand estimators.",
+      "evaluation": "More than doubles skin surface lying in object contact across three published estimators while preserving pose accuracy."
+    },
+    "relatedIds": [
+      "vaco",
+      "hari4d",
+      "dytact"
+    ]
+  },
+  {
+    "id": "toolposehand",
+    "name": "ToolPoseHand",
+    "title": "Tool Pose Estimation and Tracking Needs a Helping Hand",
+    "date": "2026-11-26",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d"
+    ],
+    "resourceType": "model",
+    "summary": "Turns occluding hands into geometric context via mask-augmented FoundationPose refinement for RGB-D 6-DoF hand-held tool tracking.",
+    "institution": "Cornell University",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Depth"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.36594",
+      "project": "https://tool-pose-tracking.github.io/"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and project page reviewed; code/dataset not yet linked publicly."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.36594v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://tool-pose-tracking.github.io/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Evaluates passive RGB-D hand-held tool pose tracking rather than closed-loop robot execution."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Hand-aware 6-DoF RGB-D object and tool pose tracking",
+      "family": "Mask-augmented render-and-compare 6-DoF pose refiner",
+      "baseModel": "FoundationPose encoder augmented with hand and object mask conditioning",
+      "modelSize": "Not reported",
+      "inputs": "RGB-D frame sequences with object CAD mesh and hand/object segmentation masks.",
+      "outputs": "Temporally consistent 6-DoF pose estimates of manipulated tools under heavy hand occlusion.",
+      "trainingMethod": "Render-and-compare iterative refinement supervised with projected silhouette hand-object boundary losses.",
+      "trainingData": "Public object pose benchmarks and newly collected motion-capture tool-use sequences per paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Iterative RGB-D render-and-compare tracking.",
+      "evaluation": "Improves 6-DoF tool pose accuracy and temporal stability over FoundationPose under severe hand occlusion."
+    },
+    "relatedIds": [
+      "stereoho",
+      "hari4d",
+      "hand2robot-4d"
+    ]
+  },
+  {
+    "id": "handmvnet",
+    "name": "HandMvNet",
+    "title": "HandMvNet: Real-Time 3D Hand Pose Estimation Using Multi-View Cross-Attention Fusion",
+    "date": "2026-08-20",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Samples joint-aligned features across calibrated RGB camera views and fuses them with cross-attention for real-time 3D hand mesh estimation.",
+    "institution": "DFKI",
+    "venue": "VISAPP 2025",
+    "modalities": [
+      "RGB",
+      "Multi-view"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2608.20093",
+      "code": "https://github.com/pyxploiter/HandMvNet"
+    },
+    "release": {
+      "code": "Available — source at pyxploiter/HandMvNet (no LICENSE file at review)",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not specified in repository",
+      "notes": "arXiv v1 posted 2026-08-20 following VISAPP 2025."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2608.20093v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/pyxploiter/HandMvNet",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Calibrated multi-view pose/shape estimator; produces MANO vertices rather than robot control commands."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Real-time calibrated multi-view 3D hand pose and mesh estimation",
+      "family": "Joint-aligned multi-view cross-attention network",
+      "baseModel": "Per-view 2D joint detector + multi-view cross-attention mesh regressor",
+      "modelSize": "Not reported",
+      "inputs": "Calibrated multi-view RGB images with known camera parameters.",
+      "outputs": "Metric 3D hand joint coordinates and mesh vertices.",
+      "trainingMethod": "End-to-end 2D joint feature sampling and cross-view transformer fusion.",
+      "trainingData": "Standard multi-view 3D hand benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Real-time multi-view forward inference per paper.",
+      "evaluation": "Multi-view 3D hand pose/shape benchmarks evaluated against stereo/multi-view baselines."
+    },
+    "relatedIds": [
+      "alignhand",
+      "handquery",
+      "poem-v2"
+    ]
+  },
+  {
+    "id": "egoforce",
+    "name": "EgoForce",
+    "title": "EgoForce: Forearm-Guided Camera-Space 3D Hand Pose from a Monocular Egocentric Camera",
+    "date": "2026-05-12",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Uses forearm anatomical guidance from a monocular egocentric RGB stream to resolve depth ambiguity and recover camera-space 3D hand pose.",
+    "institution": "DFKI",
+    "venue": "SIGGRAPH 2026",
+    "modalities": [
+      "RGB"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2605.12498",
+      "project": "https://dfki-av.github.io/EgoForce/",
+      "code": "https://github.com/dfki-av/EgoForce",
+      "data": "https://huggingface.co/datasets/chris10/EgoForce"
+    },
+    "release": {
+      "code": "Available — source code at dfki-av/EgoForce",
+      "weights": "Refer to project/repository release links",
+      "data": "Available — Hugging Face EgoForce dataset",
+      "license": "Not specified in GitHub repo metadata",
+      "notes": "SIGGRAPH 2026 code, project page and Hugging Face dataset verified."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2605.12498v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://dfki-av.github.io/EgoForce/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/dfki-av/EgoForce",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/datasets/chris10/EgoForce/tree/main",
+        "label": "Author dataset repository",
+        "fields": [
+          "release.data",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Monocular RGB camera-space 3D hand pose estimator; depth is resolved visually using forearm cues rather than measured by a depth sensor or physical force gauge."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Camera-space egocentric 3D hand reconstruction via forearm guidance",
+      "family": "Forearm-guided camera-space 3D hand pose estimator",
+      "baseModel": "Visual encoder with forearm-to-hand kinematic conditioning",
+      "modelSize": "Not reported",
+      "inputs": "Monocular egocentric RGB frames.",
+      "outputs": "Camera-space metric 3D hand pose and shape.",
+      "trainingMethod": "Supervised camera-space pose estimation leveraging forearm cues.",
+      "trainingData": "EgoForce corpus and public egocentric hand benchmarks.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Monocular feed-forward inference.",
+      "evaluation": "Camera-space 3D hand pose accuracy across EgoForce and egocentric benchmarks."
+    },
+    "relatedIds": [
+      "stier",
+      "stereohand",
+      "fah"
+    ]
+  },
+  {
+    "id": "stereoho",
+    "name": "StereoHO",
+    "title": "Stereo Hand-Object Reconstruction for Human-to-Robot Handover",
+    "date": "2024-12-10",
+    "year": 2024,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Reconstructs metric 3D hands and unknown handheld objects, including transparent glassware, from calibrated stereo RGB for robot handover.",
+    "institution": "Queen Mary University of London",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2412.07487",
+      "project": "https://qm-ipalab.github.io/StereoHO/",
+      "code": "https://github.com/QM-IPAlab/StereoHO"
+    },
+    "release": {
+      "code": "Available — MIT ROS/conda implementation at QM-IPAlab/StereoHO",
+      "weights": "Uses upstream foundation segmentation/stereo weights per repo",
+      "data": "Not verified",
+      "license": "MIT",
+      "notes": "MIT repository and project page verified."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2412.07487v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://qm-ipalab.github.io/StereoHO/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/QM-IPAlab/StereoHO",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Reconstructs hand-object point clouds from calibrated stereo to enable downstream grasp planning in handover; passive RGB depth sensors can degrade on transparent objects which StereoHO specifically addresses."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo hand and unknown-object point cloud reconstruction for robot handover",
+      "family": "Calibrated stereo hand-object reconstruction",
+      "baseModel": "Calibrated stereo disparity and segmentation-guided hand-object separation",
+      "modelSize": "Not reported",
+      "inputs": "Calibrated stereo RGB image pairs.",
+      "outputs": "Separated metric 3D point clouds of human hand and unknown handheld object.",
+      "trainingMethod": "Stereo geometric reconstruction and hand-object segmentation.",
+      "trainingData": "Human-to-robot handover and transparent/household object sequences.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Online ROS stereo handover pipeline.",
+      "evaluation": "Evaluated on transparent and unseen handheld objects and physical human-to-robot handover."
+    },
+    "relatedIds": [
+      "stereovit",
+      "toolposehand",
+      "stereohand"
+    ]
+  },
+  {
+    "id": "hggt",
+    "name": "HGGT",
+    "title": "HGGT: Robust and Flexible 3D Hand Mesh Reconstruction from Uncalibrated Images",
+    "date": "2026-03-25",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Unifies single-view and uncalibrated multi-view 3D hand mesh reconstruction by coupling VGGT visual-geometry tokens with learnable hand tokens.",
+    "institution": "University of Science and Technology of China; Nanjing University",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Multi-view"
+    ],
+    "environments": [
+      "Real world",
+      "Simulation"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2603.23997",
+      "project": "https://lym29.github.io/HGGT/",
+      "code": "https://github.com/lym29/HGGT",
+      "data": "https://huggingface.co/datasets/catmint123/HGGT-synthetic-data"
+    },
+    "release": {
+      "code": "Available — evaluation and demo code at lym29/HGGT",
+      "weights": "Refer to repository release instructions",
+      "data": "Available — synthetic hand training data on Hugging Face",
+      "license": "Third-party notices included; verify license terms",
+      "notes": "Paper, project, code and synthetic Hugging Face corpus verified."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2603.23997v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://lym29.github.io/HGGT/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/lym29/HGGT",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/datasets/catmint123/HGGT-synthetic-data/tree/main",
+        "label": "Author dataset repository",
+        "fields": [
+          "release.data",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Operates on uncalibrated monocular or multi-view RGB images without depth input; reconstructs hand meshes rather than manipulation actions."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Uncalibrated single-view and multi-view 3D hand mesh reconstruction",
+      "family": "Hand Geometry Grounding Transformer (HGGT)",
+      "baseModel": "VGGT aggregator paired with learnable camera and MANO hand tokens",
+      "modelSize": "Not reported",
+      "inputs": "Single or uncalibrated multi-view RGB images.",
+      "outputs": "Estimated camera poses and 3D MANO hand meshes.",
+      "trainingMethod": "Joint camera and hand token grounding over synthetic and real multi-view hand data.",
+      "trainingData": "HGGT-synthetic-data plus public multi-view/monocular hand datasets.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Single forward pass across 1 to N uncalibrated images.",
+      "evaluation": "Evaluated across monocular and uncalibrated multi-view 3D hand benchmarks."
+    },
+    "relatedIds": [
+      "fresh",
+      "alignhand",
+      "handquery"
+    ]
+  },
+  {
+    "id": "poem-v2",
+    "name": "POEM-v2",
+    "title": "Multi-view Hand Reconstruction with a Point-Embedded Transformer",
+    "date": "2024-08-20",
+    "year": 2024,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Embeds 3D point queries directly into calibrated multi-view stereo image features via transformer attention for accurate two-hand mesh recovery.",
+    "institution": "Shanghai Jiao Tong University",
+    "venue": "TPAMI 2025",
+    "modalities": [
+      "RGB",
+      "Multi-view"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2408.10581",
+      "code": "https://github.com/JubSteven/POEM-v2"
+    },
+    "release": {
+      "code": "Available — Apache-2.0 source at JubSteven/POEM-v2",
+      "weights": "Refer to repository instructions",
+      "data": "Not verified",
+      "license": "Apache-2.0",
+      "notes": "TPAMI 2025 extension of CVPR 2023 POEM with Apache-2.0 source."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2408.10581v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/JubSteven/POEM-v2",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Calibrated multi-view two-hand reconstruction model; does not control robot hardware directly."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Calibrated multi-view two-hand mesh reconstruction",
+      "family": "Point-embedded multi-view transformer",
+      "baseModel": "Root estimation stage plus 3D point-embedded cross-view transformer",
+      "modelSize": "Not reported",
+      "inputs": "Calibrated multi-view RGB images.",
+      "outputs": "3D interacting two-hand MANO meshes.",
+      "trainingMethod": "Two-stage root prediction and 3D query point-embedded stereo transformer attention.",
+      "trainingData": "InterHand2.6M and HO3D multi-view splits per paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Multi-view feed-forward inference.",
+      "evaluation": "InterHand2.6M and HO3D multi-view two-hand and hand-object evaluations."
+    },
+    "relatedIds": [
+      "poem",
+      "handquery",
+      "alignhand"
+    ]
+  },
+  {
+    "id": "poem",
+    "name": "POEM",
+    "title": "POEM: Reconstructing Hand in a Point Embedded Multi-view Stereo",
+    "date": "2023-04-08",
+    "year": 2023,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Projects 3D mesh query points across calibrated camera frustums to reconstruct closely interacting hands in multi-view stereo space.",
+    "institution": "Shanghai Jiao Tong University",
+    "venue": "CVPR 2023",
+    "modalities": [
+      "RGB",
+      "Multi-view"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2304.04038",
+      "code": "https://github.com/lixiny/POEM"
+    },
+    "release": {
+      "code": "Available — Apache-2.0 source at lixiny/POEM",
+      "weights": "Refer to repository instructions",
+      "data": "Not verified",
+      "license": "Apache-2.0",
+      "notes": "CVPR 2023 Apache-2.0 implementation verified."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2304.04038v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/lixiny/POEM",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Calibrated multi-view capture reconstruction model; superseded on accuracy by POEM-v2."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Point-embedded multi-view stereo hand mesh reconstruction",
+      "family": "Point-embedded multi-view transformer",
+      "baseModel": "3D point-embedded cross-view feature fusion",
+      "modelSize": "Not reported",
+      "inputs": "Calibrated multi-view RGB images.",
+      "outputs": "Jointly reconstructed interacting 3D hand meshes.",
+      "trainingMethod": "Supervised multi-view 3D keypoint and mesh regression inside camera frustum intersections.",
+      "trainingData": "InterHand2.6M multi-view benchmarks.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Not reported",
+      "evaluation": "Evaluated on InterHand2.6M multi-view two-hand reconstruction."
+    },
+    "relatedIds": [
+      "poem-v2",
+      "handquery",
+      "fmhr"
+    ]
+  },
+  {
+    "id": "fmhr",
+    "name": "FMHR",
+    "title": "Fine-Grained Multi-View Hand Reconstruction Using Inverse Rendering",
+    "date": "2024-07-08",
+    "year": 2024,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Refines calibrated multi-view MANO hand geometry via differentiable inverse rendering and shape-from-shading to recover fine surface creases.",
+    "institution": "Zhejiang University",
+    "venue": "AAAI 2024",
+    "modalities": [
+      "RGB",
+      "Multi-view"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2407.05680",
+      "code": "https://github.com/agnJason/FMHR"
+    },
+    "release": {
+      "code": "Available — Apache-2.0 source at agnJason/FMHR",
+      "weights": "Not verified",
+      "data": "Demo data in repo",
+      "license": "Apache-2.0",
+      "notes": "AAAI 2024 Apache-2.0 codebase verified."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2407.05680v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/agnJason/FMHR",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Per-capture inverse-rendering surface refinement over multi-view cameras; offline geometric reconstruction tool."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "High-detail multi-view hand geometry reconstruction via inverse rendering",
+      "family": "Differentiable inverse rendering + shape-from-shading",
+      "baseModel": "Multi-view MANO initialization refined with neural albedo and mesh displacement optimization",
+      "modelSize": "Not reported",
+      "inputs": "Calibrated multi-view RGB images of hands.",
+      "outputs": "High-resolution fine-detailed 3D hand mesh and relightable appearance.",
+      "trainingMethod": "Per-sequence differentiable inverse rendering optimization with photometric and silhouette losses.",
+      "trainingData": "InterHand2.6M and multi-view capture sequences per paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Per-scene inverse rendering optimization.",
+      "evaluation": "Evaluated on multi-view hand pose/surface geometry benchmarks."
+    },
+    "relatedIds": [
+      "poem",
+      "dytact",
+      "reinterhand"
+    ]
+  },
+  {
+    "id": "hamuco",
+    "name": "HaMuCo",
+    "title": "HaMuCo: Hand Pose Estimation via Multiview Collaborative Self-Supervised Learning",
+    "date": "2023-02-02",
+    "year": 2023,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Trains single-view 3D hand pose estimators without 3D labels via cross-view epipolar and multi-view collaborative self-supervision.",
+    "institution": "Beijing University of Posts and Telecommunications",
+    "venue": "ICCV 2023",
+    "modalities": [
+      "RGB",
+      "Multi-view"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2302.00988",
+      "project": "https://zxz267.github.io/HaMuCo/",
+      "code": "https://github.com/zxz267/HaMuCo"
+    },
+    "release": {
+      "code": "Available — MIT implementation at zxz267/HaMuCo",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "MIT",
+      "notes": "ICCV 2023 MIT repository verified."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2302.00988v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://zxz267.github.io/HaMuCo/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/zxz267/HaMuCo",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Self-supervised multi-view training yields single-view inference models; requires multi-view capture during training."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Label-free multi-view self-supervised 3D hand pose learning",
+      "family": "Multi-view collaborative self-supervised hand estimator",
+      "baseModel": "Single-view graph feature extractor plus cross-view interaction networks",
+      "modelSize": "Not reported",
+      "inputs": "Multi-view RGB images during training; single-view RGB at test time.",
+      "outputs": "3D hand joints and mesh parameters.",
+      "trainingMethod": "Collaborative self-supervised cross-view geometric and camera consistency without 3D annotations.",
+      "trainingData": "HANDS22 and multi-view hand corpora per paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Single-view real-time pose estimation.",
+      "evaluation": "First place in HANDS22 Challenge Task 2 per paper."
+    },
+    "relatedIds": [
+      "alignhand",
+      "silhand",
+      "poem-v2"
+    ]
+  },
+  {
+    "id": "dexndf",
+    "name": "DexNDF",
+    "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Learns an object-conditioned neural distance field over minimal TorusHand joint manifolds supporting pose denoising, grasp synthesis, RL and MPC across robot hands.",
+    "institution": "Imperial College London",
+    "venue": "Preprint",
+    "modalities": [
+      "Proprioception",
+      "Object geometry"
+    ],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [
+      "Dexterous hand",
+      "Shadow Hand",
+      "Allegro hand"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06306",
+      "project": "https://circle-group.github.io/research/DexNDF/"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and project page reviewed; code not yet published at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.06306v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://circle-group.github.io/research/DexNDF/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Authors explicitly note physical hardware validation with real-world RL feedback remains future work; evaluated in simulation across Inspire, Allegro, XHand and Shadow hands."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Cross-embodiment object-conditioned geometric dexterous hand prior",
+      "family": "Riemannian neural distance field on TorusHand product torus",
+      "baseModel": "Energy-based neural distance field over minimal joint-angle torus manifold with object grasp pooling and lightweight unseen-hand adapter",
+      "modelSize": "Not reported",
+      "inputs": "Robot hand joint configurations and object geometry.",
+      "outputs": "Geodesic distance/gradient toward plausible object-conditioned dexterous grasp manifold.",
+      "trainingMethod": "Riemannian score/distance field training over TorusHand product manifold plus kinematic-correspondence adapter training.",
+      "trainingData": "Multi-hand interaction sets derived from DexManipNet, SPIDER, CMapDataset and HRDexDB.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Differentiable prior step usable in denoising, grasp synthesis, RL and MPC.",
+      "evaluation": "Outperforms NRDF, HaNDF and HMP across Inspire, Allegro, XHand and Shadow hands (mean 13.7 mm MPJPE denoising, 15.3 deg d_NN) plus zero-shot transfer to an unseen hand."
+    },
+    "relatedIds": [
+      "handf",
+      "morphmpc"
+    ]
+  },
+  {
+    "id": "handf",
+    "name": "HaNDF",
+    "title": "HaNDF: Object-Conditioned Geometric Neural Hand Distance Fields",
+    "date": "2026-11-05",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Models SE(3)-aware object-conditioned neural distance fields in hand articulation product space for plausible grasp denoising and synthesis.",
+    "institution": "Imperial College London",
+    "venue": "NeurIPS 2026",
+    "modalities": [
+      "Object geometry",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.08578",
+      "code": "https://github.com/circle-group/HaNDF"
+    },
+    "release": {
+      "code": "Available — source and eval scripts at circle-group/HaNDF",
+      "weights": "Available — weights folder in repository",
+      "data": "Testset and data loader helpers in repository",
+      "license": "Custom non-commercial academic terms per repo LICENSE",
+      "notes": "NeurIPS 2026 codebase and weights verified."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.08578v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/circle-group/HaNDF",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Geometric hand-object pose prior evaluated on human MANO denoising/synthesis; DexNDF extends this approach to robotic dexterous hands."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Object-conditioned geometric prior for hand-object interaction configurations",
+      "family": "Riemannian neural distance field hand prior",
+      "baseModel": "Product-manifold articulated hand distance field conditioned on object shape",
+      "modelSize": "Not reported",
+      "inputs": "Noisy/candidate hand articulation + 3D object shape representation.",
+      "outputs": "Distance to plausible HOI grasp manifold and projection gradient.",
+      "trainingMethod": "Neural distance field training in hand pose-articulation product space conditioned on object features.",
+      "trainingData": "Human hand-object grasp corpora reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Iterative gradient projection for denoising and grasp synthesis.",
+      "evaluation": "Evaluated on HOI pose denoising, synthesis and refinement benchmarks."
+    },
+    "relatedIds": [
+      "dexndf",
+      "beyond-rigid-hands",
+      "vaco"
+    ]
+  },
+  {
+    "id": "fah",
+    "name": "FAH",
+    "title": "Fast and Accurate Hand Estimation in Pixels, Interaction and World Space",
+    "date": "2026-11-05",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Distills a fast monocular hand model predicting dense 3D surface points, 2D keypoints and optional part-contact labels before fitting MANO or MHR-Hand.",
+    "institution": "Not verified",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.07711",
+      "project": "https://noahcao.github.io/FAH/",
+      "code": "https://github.com/noahcao/FAH"
+    },
+    "release": {
+      "code": "Available — Apache-2.0 source at noahcao/FAH",
+      "weights": "Refer to WEIGHTS_LICENSE and README instructions",
+      "data": "Not verified",
+      "license": "Apache-2.0 code; separate WEIGHTS_LICENSE",
+      "notes": "Apache-2.0 codebase verified on GitHub."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.07711v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://noahcao.github.io/FAH/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/noahcao/FAH",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Monocular RGB estimator predicting MANO/MHR fits and visual part contact probabilities without force or depth measurement."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Real-time monocular hand surface, MANO/MHR fit and contact estimation",
+      "family": "Distilled ViT hand keypoint and dense point estimator",
+      "baseModel": "Fine-tuned/distilled SAM 3D Body hand branch predicting dense 2D/3D points + optional part/contact heads",
+      "modelSize": "Multiple ViT backbone variants (incl. FAH-H, FAH-L)",
+      "inputs": "Monocular RGB images (plus video/world-camera modes).",
+      "outputs": "2D/3D keypoints, dense surface points, fitted MANO/MHR-Hand meshes and optional part-contact probabilities.",
+      "trainingMethod": "Fine-tuning and feature distillation from SAM 3D Body hand branch.",
+      "trainingData": "Public hand and HOI corpora reported in paper and repo.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Real-time monocular inference per author README.",
+      "evaluation": "Evaluated on HOT3D (FAH-L reaches 4.31 mm PA-MPJPE per README) and world/interaction benchmarks."
+    },
+    "relatedIds": [
+      "vaco",
+      "stier",
+      "egoforce"
+    ]
+  },
+  {
+    "id": "vaco",
+    "name": "VACO",
+    "title": "VACO: Vertex-Aligned Decoding for Dense Hand Contact Estimation from a Single Image",
+    "date": "2026-11-13",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "tactile-representation"
+    ],
+    "resourceType": "model",
+    "summary": "Samples projected per-vertex image features instead of a single shared query to decode dense MANO hand-object contact distributions from monocular RGB.",
+    "institution": "Zhejiang University",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.17755"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "arXiv paper reviewed; no code repository published at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2611.17755v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Visually inferred contact probability over MANO vertices from single RGB image, distinct from measured tactile skin pressure."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Monocular dense per-vertex hand-object contact prediction",
+      "family": "Vertex-aligned contact decoder",
+      "baseModel": "Projected MANO-vertex image feature sampling with dense contact prediction head",
+      "modelSize": "Not reported",
+      "inputs": "Single RGB image.",
+      "outputs": "Dense per-vertex binary/continuous contact map over MANO hand vertices.",
+      "trainingMethod": "Supervised dense vertex-aligned contact classification.",
+      "trainingData": "Hand-object contact benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Single-image feed-forward pass.",
+      "evaluation": "Evaluated on dense HOI contact estimation benchmarks against shared-query predictors."
+    },
+    "relatedIds": [
+      "beyond-rigid-hands",
+      "fah",
+      "handf"
+    ]
+  },
+  {
+    "id": "hort",
+    "name": "HORT",
+    "title": "HORT: Monocular Hand-held Objects Reconstruction with Transformers",
+    "date": "2025-03-27",
+    "year": 2025,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Reconstructs explicit 3D point clouds of hand-held objects directly from monocular RGB via a feed-forward transformer.",
+    "institution": "Inria; Imperial College London",
+    "venue": "ICCV 2025",
+    "modalities": [
+      "RGB"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2503.21313",
+      "project": "https://zerchen.github.io/projects/hort.html",
+      "code": "https://github.com/zerchen/hort"
+    },
+    "release": {
+      "code": "Available — MIT implementation at zerchen/hort",
+      "weights": "Refer to repo pretrained_models instructions",
+      "data": "MANO assets referenced",
+      "license": "MIT",
+      "notes": "ICCV 2025 MIT codebase verified."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2503.21313v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://zerchen.github.io/projects/hort.html",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/zerchen/hort",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Single-frame RGB point cloud reconstruction; relies on visual inference without depth input or action generation."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Monocular 3D point-cloud reconstruction of hand-held objects",
+      "family": "Feed-forward hand-object point cloud transformer",
+      "baseModel": "Transformer directly regressing 3D object point clouds conditioned on hand-image context",
+      "modelSize": "Not reported",
+      "inputs": "Monocular RGB image.",
+      "outputs": "Explicit 3D point cloud of the grasped/held object.",
+      "trainingMethod": "Direct supervised 3D point cloud reconstruction loss without slow test-time diffusion or marching cubes.",
+      "trainingData": "Hand-held object interaction benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Single forward pass.",
+      "evaluation": "ICCV 2025 evaluation on monocular hand-held object reconstruction benchmarks."
+    },
+    "relatedIds": [
+      "toolposehand",
+      "stereoho",
+      "unihope"
+    ]
+  },
+  {
+    "id": "unihope",
+    "name": "UniHOPE",
+    "title": "UniHOPE: A Unified Approach for Hand-Only and Hand-Object Pose Estimation",
+    "date": "2025-03-17",
+    "year": 2025,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Unifies bare-hand and hand-object 3D pose estimation via a switching branch that adapts seamlessly when an object enters grasp or occlusion.",
+    "institution": "The Chinese University of Hong Kong",
+    "venue": "CVPR 2025",
+    "modalities": [
+      "RGB"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2503.13303",
+      "code": "https://github.com/JoyboyWang/UniHOPE_Pytorch"
+    },
+    "release": {
+      "code": "Available — PyTorch training/evaluation scripts at JoyboyWang/UniHOPE_Pytorch",
+      "weights": "Refer to repo instructions",
+      "data": "Dataset creation scripts included",
+      "license": "Not specified in repository",
+      "notes": "CVPR 2025 GitHub code verified."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2503.13303v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/JoyboyWang/UniHOPE_Pytorch",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Monocular RGB 3D pose estimator; handles bare-hand vs HOI mode switching rather than robot control."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Unified monocular 3D pose estimation across bare hands and HOI",
+      "family": "Adaptive switching hand / hand-object pose estimator",
+      "baseModel": "Unified visual backbone with object-presence adaptive interaction branch",
+      "modelSize": "Not reported",
+      "inputs": "Monocular RGB image.",
+      "outputs": "3D hand pose and object pose when an object is present.",
+      "trainingMethod": "Joint multi-scenario training over bare-hand and hand-object interaction splits.",
+      "trainingData": "HO3D and bare-hand/HOI benchmarks reported in paper.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Single forward pass.",
+      "evaluation": "Evaluated across hand-only, HO3D and varying occlusion intervals."
+    },
+    "relatedIds": [
+      "hort",
+      "hari4d",
+      "fah"
+    ]
+  },
+  {
+    "id": "stereovit",
+    "name": "StereoViT",
+    "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+    "date": "2026-12-04",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models",
+      "rgbd-3d"
+    ],
+    "resourceType": "model",
+    "summary": "Adapts a Depth Anything V2 ViT backbone with stereo cross-view decoder attention for single-pass metric disparity and frozen manipulation representations.",
+    "institution": "ETH Zurich; Max Planck Institute for Informatics; Microsoft; KE:SAI",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [
+      "Bimanual",
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.07985",
+      "project": "https://kristen-z.github.io/projects/stereovit/",
+      "code": "https://github.com/cvg/stereovit",
+      "weights": "https://huggingface.co/Kristen-Z/StereoViT"
+    },
+    "release": {
+      "code": "Available — CC BY-NC 4.0 code (vendored DINOv2 Apache-2.0) at cvg/stereovit",
+      "weights": "Available — CC BY-NC 4.0 StereoViT checkpoints on Hugging Face",
+      "data": "Documented in DATASETS.md",
+      "license": "CC BY-NC 4.0 (StereoViT code/weights); Apache-2.0 vendored DINOv2",
+      "notes": "All artifacts verified live on Dec 7, 2026."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.07985v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://kristen-z.github.io/projects/stereovit/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/cvg/stereovit",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/Kristen-Z/StereoViT/tree/main",
+        "label": "Author weights repository",
+        "fields": [
+          "release.weights",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Non-commercial CC BY-NC 4.0 license; StereoViT is a vision/disparity backbone whose frozen features and inferred metric depth are consumed by downstream grasping and diffusion policies rather than generating actions itself."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Stereo disparity backbone and transferable stereo feature extractor for manipulation policies",
+      "family": "Single-pass stereo Vision Transformer",
+      "baseModel": "Shared ViT encoder initialized from Depth Anything V2 + stereo window/shifted-window/global attention decoder with bin-based disparity readout",
+      "modelSize": "StereoViT-M and StereoViT-L variants reported",
+      "inputs": "Rectified passive stereo RGB pair with camera focal length and baseline.",
+      "outputs": "Single-pass metric disparity/depth map and spatial stereo feature tokens.",
+      "trainingMethod": "200k-step training (AdamW, lr 1e-4, batch size 128 on 952x1680 crops) followed by single fine-tuned StereoViT-L checkpoint.",
+      "trainingData": "Public stereo benchmarks documented in DATASETS.md.",
+      "trainingTime": "200k training steps",
+      "trainingHardware": "Not reported",
+      "inference": "Single forward pass; StereoViT-L 1.5-4.8x faster than high-accuracy baselines and StereoViT-M 11x faster than FoundationStereo.",
+      "evaluation": "Ranks 1st on KITTI 2012/2015, ETH3D (BP-0.5), Middlebury (BP-4) and Spring; highest stereo grasp success on DREDS; frozen stereo features reach 1.7x next-best success under RoboTwin 2.0 domain randomization plus unseen-background gains on 7-DoF Franka + ZED Mini across 6 tasks."
+    },
+    "relatedIds": [
+      "foundationstereo",
+      "fast-foundationstereo",
+      "stereoho",
+      "robotwin2"
+    ]
+  },
+  {
+    "id": "eventgs-slam",
+    "name": "EventGS-SLAM",
+    "title": "EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination",
+    "date": "2026-12-04",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Combines event-image latent luminance reconstruction with decoupled chrominance/luminance RGB-D Gaussian splatting for tracking under motion blur and dim lighting.",
+    "institution": "Shanghai Jiao Tong University",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Depth",
+      "Event camera"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06921"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "arXiv HTML paper reviewed; no repository linked at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.06921v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Assumes spatially calibrated and temporally synchronized RGB-D + event camera stream; evaluates camera tracking and Gaussian map reconstruction rather than closed-loop manipulation."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Motion-blur and low-light resilient dense RGB-D Gaussian SLAM",
+      "family": "Event-guided RGB-D 3D Gaussian Splatting SLAM",
+      "baseModel": "Event-image latent luminance network + decoupled luminance/chrominance 3D Gaussian submaps with loop closure",
+      "modelSize": "Not reported",
+      "inputs": "Calibrated synchronized RGB image, metric depth map and asynchronous event stream.",
+      "outputs": "6-DoF camera trajectory and globally consistent 3D Gaussian scene map.",
+      "trainingMethod": "Leave-one-scene pretraining for event-image luminance/tracking frontend plus test-time Gaussian map optimization.",
+      "trainingData": "Blur Replica, DEV-Indoors and self-collected event-RGBD sequences.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Online RGB-D + event tracking and submap mapping.",
+      "evaluation": "Evaluated on Blur Replica (8 scenes), DEV-Indoors (normal/blur/dark) and self-collected hardware sequences."
+    },
+    "relatedIds": [
+      "cr-gs-slam",
+      "slam3r-v2",
+      "facet-slam"
+    ]
+  },
+  {
+    "id": "liv3r",
+    "name": "LiV3R",
+    "title": "LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision",
+    "date": "2026-12-04",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Maps mixed RGB cameras, depth maps and LiDAR point clouds into a shared feed-forward transformer initialized from MapAnything for cross-modal 3D registration.",
+    "institution": "University of Tsukuba; AIST",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "LiDAR",
+      "Point cloud",
+      "Depth"
+    ],
+    "environments": [
+      "Real world",
+      "Simulation"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.07129"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "arXiv HTML paper reviewed; no repository linked at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.07129v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "3D localization and cross-modal scene registration model; no robot manipulation policy rollout is evaluated."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Cross-modal LiDAR and RGB/depth 3D registration backbone",
+      "family": "Feed-forward cross-modal registration transformer",
+      "baseModel": "Initialized from pretrained MapAnything weights (CC BY-NC) with LiDAR intensity/point encoders",
+      "modelSize": "Not reported",
+      "inputs": "Arbitrary mixture of RGB images, optional geometric maps and LiDAR point clouds with intensity.",
+      "outputs": "Registered multi-sensor 6-DoF poses and unified 3D scene geometry.",
+      "trainingMethod": "Two-stage training starting with pseudo-LiDAR generated from RGB-D datasets using AdamW (lr 1e-5 base).",
+      "trainingData": "RGB-D pseudo-LiDAR pretraining datasets and paired LiDAR-vision benchmarks.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Single feed-forward multi-sensor pass.",
+      "evaluation": "Evaluated across RGB-only, LiDAR-only and mixed LiDAR-camera registration benchmarks."
+    },
+    "relatedIds": [
+      "robust3r",
+      "map2slam",
+      "slam3r-v2"
+    ]
+  },
+  {
+    "id": "robust3r",
+    "name": "Robust3R",
+    "title": "Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Recurrent feed-forward transformer initialized from CUT3R that fuses potentially noisy, missing or corrupted RGB, depth, intrinsics and pose priors.",
+    "institution": "Applied AI Institute; T-Tech; KAUST",
+    "venue": "AAAI 2027",
+    "modalities": [
+      "RGB",
+      "Depth"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06591",
+      "project": "https://smileyenot983.github.io/robust3r/",
+      "code": "https://github.com/smileyenot983/robust3r",
+      "weights": "https://huggingface.co/smileyenot983/robust3r"
+    },
+    "release": {
+      "code": "Available — CC BY-NC-SA 4.0 code at smileyenot983/robust3r",
+      "weights": "Available — CC BY-NC-SA 4.0 weights on Hugging Face",
+      "data": "Preprocessing scripts included",
+      "license": "CC BY-NC-SA 4.0",
+      "notes": "Paper, project, code and weights verified live Dec 7, 2026."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.06591v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://smileyenot983.github.io/robust3r/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/smileyenot983/robust3r",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/smileyenot983/robust3r/tree/main",
+        "label": "Author weights repository",
+        "fields": [
+          "release.weights",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Non-commercial CC BY-NC-SA 4.0 terms; evaluates corrupted-prior 3D scene reconstruction robustness rather than manipulation rollouts."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Corruption-tolerant recurrent multimodal 3D scene reconstruction",
+      "family": "Recurrent feed-forward 3D transformer",
+      "baseModel": "CUT3R initialization with 12-layer width-768 depth/prior observation encoder",
+      "modelSize": "12-layer depth encoder (width 768) + CUT3R recurrent decoder",
+      "inputs": "RGB image sequence with optional, noisy or partially missing depth, intrinsics and pose priors.",
+      "outputs": "Metric 3D scene point maps and corrected camera poses.",
+      "trainingMethod": "60-epoch AdamW fine-tuning (lr 1e-6) under mild/medium/strong multimodal corruption perturbations.",
+      "trainingData": "RGB-D scene datasets with synthetic depth dropout, noise, scale bias and pose perturbations.",
+      "trainingTime": "60 epochs",
+      "trainingHardware": "Not reported",
+      "inference": "Recurrent streaming feed-forward inference.",
+      "evaluation": "Benchmarked under controlled mild, medium and strong depth/calibration/pose corruption levels."
+    },
+    "relatedIds": [
+      "liv3r",
+      "slam3r-v2",
+      "cr-gs-slam"
+    ]
+  },
+  {
+    "id": "skip-calibration-dance",
+    "name": "Skip the Calibration Dance",
+    "title": "Skip the Calibration Dance: Targetless Multi-Eye Hand-Eye Calibration from Routine Robot Motion",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Formulates targetless multi-camera hand-eye calibration directly from independently scaled feed-forward visual reconstructions of routine robot motion.",
+    "institution": "The Hong Kong Polytechnic University; Wuhan University",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Multi-view",
+      "Proprioception"
+    ],
+    "environments": [
+      "Simulation",
+      "Real robot"
+    ],
+    "embodiments": [
+      "Humanoid",
+      "Unitree G1 Edu"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06050"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "arXiv paper reviewed; no code repository linked at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.06050v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Geometric extrinsic calibration solver paired with observability diagnostics; does not output manipulation actions."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Targetless multi-eye hand-eye extrinsic calibration from routine motion",
+      "family": "MEMS-HEC multi-segment SE(3)/scale hand-eye calibration",
+      "baseModel": "Analytic multi-segment hand-eye solver consuming feed-forward visual odometry/reconstruction trajectories",
+      "modelSize": "Analytic optimization solver",
+      "inputs": "Routine multi-camera visual reconstruction trajectories (arbitrary per-segment scale) + robot kinematic poses.",
+      "outputs": "Certified multi-camera-to-robot extrinsics and observability diagnostic ranking next useful motions.",
+      "trainingMethod": "Analytic certified optimization (MEMS-HEC); no policy training.",
+      "trainingData": "Evaluated on Gazebo, EuRoC, AUTOLab and Unitree G1 humanoid diagnostics.",
+      "trainingTime": "Not applicable",
+      "trainingHardware": "Not reported",
+      "inference": "Offline/online batch calibration from routine trajectories.",
+      "evaluation": "Matches LOM accuracy (0.495 deg Gazebo, 0.366 deg EuRoC, 1.321 deg AUTOLab) while avoiding local-minimum sensitivity of random initialization."
+    },
+    "relatedIds": [
+      "slam3r-v2",
+      "liv3r",
+      "bayesian-torque-calib"
+    ]
+  },
+  {
+    "id": "mechanical-slam",
+    "name": "Mechanical-SLAM",
+    "title": "Revisiting Mechanical Hypotheses with Deformable RGB-D Maps",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Maintains compact Gaussian nodal statistics over deformable RGB-D scenes so competing stiffness and boundary-condition hypotheses can be re-evaluated retroactively.",
+    "institution": "Universidad de Zaragoza",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Depth",
+      "Force"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.05364",
+      "code": "https://github.com/icirauqui/mechanical-slam"
+    },
+    "release": {
+      "code": "Available — MIT C++/Python source and v0.1.0 release at icirauqui/mechanical-slam",
+      "weights": "Not applicable",
+      "data": "Reproducibility inputs/configurations in repo",
+      "license": "MIT",
+      "notes": "MIT repository with tests and v0.1.0 release tag verified."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.05364v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/icirauqui/mechanical-slam",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Deformable physical-hypothesis map evaluated on surveyed RGB-D loading rigs and elastomer digital image correlation controls; not an end-to-end manipulation controller."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Deformable RGB-D mechanical hypothesis identification and predictive verification map",
+      "family": "Gaussian nodal statistic deformable map",
+      "baseModel": "Compact Gaussian displacement-summary map supporting post-capture hypothesis comparison and directional adequacy checks",
+      "modelSize": "Analytic/parametric FEM & Gaussian map",
+      "inputs": "Neutral and loaded RGB-D frames, characterized surface loads and candidate mechanical/support models.",
+      "outputs": "Hypothesis likelihood bounds and predictive adequacy declarations with explicit deferral when models mismatch.",
+      "trainingMethod": "Analytic linear-Gaussian nodal summary under calibrated observation operator and noise model.",
+      "trainingData": "288 simulated RGB-D episodes plus tensile/elastomer polyurethane physical DIC tests.",
+      "trainingTime": "Not applicable",
+      "trainingHardware": "Not reported",
+      "inference": "Revisits post-capture hypotheses without reopening raw displacement archives.",
+      "evaluation": "Reproduces 100% of full-archive decisions across 288 simulated RGB-D cases and reduces inadequate compound declarations from 95/96 to 17/96."
+    },
+    "relatedIds": [
+      "ap-sysid",
+      "structart"
+    ]
+  },
+  {
+    "id": "structart",
+    "name": "StructArt",
+    "title": "StructArt: Dense-to-Structural Representation and Learning for Physical Articulation Inference",
+    "date": "2026-12-04",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Infers part-level geometry, joint type and explicit revolute/prismatic kinematic axes from multi-view two-state RGB-D captures via structural joint initialization.",
+    "institution": "University of North Texas; University of Arizona",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Depth",
+      "Multi-view"
+    ],
+    "environments": [
+      "Simulation",
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06891"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "arXiv HTML paper reviewed; no public repository linked at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.06891v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Articulated digital-twin and kinematic reconstruction model from two-state multi-view RGB-D scans; does not execute robot manipulation trajectories."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Articulated object geometry and explicit kinematic joint inference",
+      "family": "Part-aware Gaussian/dense-to-structural articulation reconstruction",
+      "baseModel": "Part-masked multi-view RGB-D Gaussian reconstruction with structure-guided joint axis initialization",
+      "modelSize": "Not reported",
+      "inputs": "Multi-view RGB-D observations and part masks of an articulated object at two articulation states.",
+      "outputs": "Movable part geometry, joint type (revolute/prismatic) and explicit kinematic axis/motion parameters.",
+      "trainingMethod": "Dense-to-structural cross-state pseudo-correspondence initialization plus joint kinematic optimization.",
+      "trainingData": "Articulate-100, DTA-Multi, ArtGS-Multi and PARIS evaluation benchmarks.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Per-object multi-view two-state reconstruction.",
+      "evaluation": "Reaches 98.95% joint-type prediction accuracy on Articulate-100 and improves part geometry/axis estimation across four articulation benchmarks."
+    },
+    "relatedIds": [
+      "mechanical-slam",
+      "eventgs-slam",
+      "facet-slam"
+    ]
+  },
+  {
+    "id": "bayesian-torque-calib",
+    "name": "Bayesian Joint-Torque Calibration",
+    "title": "Bayesian In-Situ Joint-Torque Sensor Calibration for Robotic Hands via Self-Consistency under Contact Constraints",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "tactile-representation",
+      "geometry-models"
+    ],
+    "resourceType": "model",
+    "summary": "Calibrates robotic hand joint-torque sensor gains and offsets in situ via self-consistent multi-finger contact statics with at most one external force check for metric scaling.",
+    "institution": "Technical University of Munich; DLR Institute of Robotics and Mechatronics",
+    "venue": "Preprint",
+    "modalities": [
+      "Proprioception",
+      "Force/torque"
+    ],
+    "environments": [
+      "Real robot",
+      "Simulation"
+    ],
+    "embodiments": [
+      "Dexterous hand"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06487",
+      "project": "https://aidx-lab.org/2026-humanoids-contact/"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not applicable",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and DLR/TUM project page reviewed; code not published on project page at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.06487v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://aidx-lab.org/2026-humanoids-contact/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Calibrates internal joint-torque sensors (force/torque proprioception) rather than cutaneous skin arrays or closed-loop task policies; validated on physical DLR Hand II."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "In-situ proprioceptive joint-torque sensor calibration for dexterous hands",
+      "family": "Probabilistic Bayesian contact-constraint self-calibration",
+      "baseModel": "Graphical-model MAP estimation enforcing static contact wrench equilibria across coupled fingers",
+      "modelSize": "Parametric linear gain/offset calibration per DoF (12 DoF on DLR Hand II)",
+      "inputs": "Synchronized joint angles and uncalibrated joint-torque sensor readings during inter-finger/surface contacts at up to 1 kHz, plus one optional external force scalar.",
+      "outputs": "Calibrated linear torque-sensor gains and offsets for every hand DoF.",
+      "trainingMethod": "Bayesian inference over contact selection constraints and Fisher observability diagnostics.",
+      "trainingData": "Self-generated contact motions on DLR Hand II; evaluated on 17 held-out external wrench measurements.",
+      "trainingTime": "Analytic/Bayesian optimization",
+      "trainingHardware": "DLR Hand II physical setup",
+      "inference": "Applies calibrated torque gains/offsets at native control loop rates.",
+      "evaluation": "Compared against uncalibrated population-average parameters (0.87 N baseline mean error) on 17 physical DLR Hand II external wrench tests."
+    },
+    "relatedIds": [
+      "skip-calibration-dance",
+      "dexndf",
+      "cilia-tactile"
+    ]
+  },
+  {
+    "id": "vitae-tactile",
+    "name": "ViTAE",
+    "title": "ViTAE: Towards Bridging the Visual-Tactile Gap Through Cross-Prompted Context Prediction",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "tactile-representation"
+    ],
+    "resourceType": "model",
+    "summary": "Combines multimodal masked data modeling with latent cross-prompted vision-to-tactile and tactile-to-vision patch prediction to learn aligned representations.",
+    "institution": "Fuzhou University; USTC",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Tactile"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [
+      "Sensor-level resource"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.04844"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "arXiv HTML paper reviewed; no public repository linked at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.04844v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Self-supervised visual-tactile representation encoder evaluated on material/roughness recognition, retrieval and grasp prediction; not an executable action policy."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Cross-modal self-supervised visual-tactile representation learning",
+      "family": "Visual-Tactile Masked AutoEncoder + cross-prompted latent predictor",
+      "baseModel": "ViT-S/16 and ViT-B/16 encoder with parallel masked decoder and cross-prompted latent predictor",
+      "modelSize": "ViT-S/16 and ViT-B/16",
+      "inputs": "Paired RGB visual frames and optical tactile images (GelSight, DIGIT and multi-sensor corpora).",
+      "outputs": "Aligned visual and tactile patch embeddings for downstream recognition and grasp prediction.",
+      "trainingMethod": "Multimodal masked pixel reconstruction jointly trained with frozen-prompt cross-modal latent context prediction (AdamW).",
+      "trainingData": "Aggregated TAG, VisGel, OFR and synthetic OF2 visual-tactile datasets.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Retains encoder only for downstream transfer.",
+      "evaluation": "Evaluated on material classification (MC), roughness recognition (RC), cross-modal retrieval (CMR) and grasp prediction (GP) on TAG and OFR."
+    },
+    "relatedIds": [
+      "decouple-tactile",
+      "anytouch2",
+      "sparsh"
+    ]
+  },
+  {
+    "id": "decouple-tactile",
+    "name": "TALDE",
+    "title": "Is One Unified Embedding Good Enough? Decoupling Tactile Representations via Physics-Oriented Expert Post-Training",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "tactile-representation"
+    ],
+    "resourceType": "model",
+    "summary": "Adds three self-supervised low-rank experts onto frozen tactile ViT encoders to specialize features toward geometric structure, mechanical response and temporal dynamics.",
+    "institution": "Fuzhou University; USTC",
+    "venue": "Preprint",
+    "modalities": [
+      "Tactile"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [
+      "Sensor-level resource"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.04871"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "arXiv HTML paper reviewed; no public repository linked at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.04871v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Post-trained tactile representation adapter without task supervision; improves downstream slip/roughness probing and simulated grasping/slip evaluations rather than forming a standalone policy."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Physics-oriented low-rank expert specialization over pretrained tactile encoders",
+      "family": "Decoupled LoRA-expert tactile post-training (TALDE)",
+      "baseModel": "Pretrained ViT-Base tactile backbones (DINOv2, MAE, I-JEPA, V-JEPA, AnyTouch2) augmented with 3x rank-8 experts (24 total ranks)",
+      "modelSize": "Rank-24 LoRA expert tokens over frozen ViT-Base",
+      "inputs": "Short optical tactile image sequences (GelSight, DIGIT, DuraGel).",
+      "outputs": "Decoupled static geometry, mechanical deformation and temporal transition features.",
+      "trainingMethod": "Self-supervised post-training on 30K unlabeled ToucHD clips using three physics-oriented proxy objectives.",
+      "trainingData": "30K unlabeled ToucHD optical tactile sequences.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Single forward pass with lightweight expert tokens.",
+      "evaluation": "Averages +7.5% roughness recognition and +13.3% slip detection over pretrained backbones (DIGIT slip F1 53.7% -> 76.5%, material 48.8% -> 55.2%) plus simulated grasping/slip tasks."
+    },
+    "relatedIds": [
+      "vitae-tactile",
+      "anytouch2",
+      "sparsh"
+    ]
+  },
+  {
+    "id": "cilia-tactile",
+    "name": "Cilia Magnetic Tactile Sensor",
+    "title": "Robotic Texture Recognition via Active Sliding with a Cilia-Inspired Magnetic Tactile Sensor",
+    "date": "2026-12-04",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "tactile-representation"
+    ],
+    "resourceType": "model",
+    "summary": "Reads three-axis Hall signals from a compliant magnet-tipped artificial cilium slid across surfaces and classifies 25 fine fabric textures with CERA-Net.",
+    "institution": "The Hong Kong University of Science and Technology; Shenzhen University",
+    "venue": "Preprint",
+    "modalities": [
+      "Tactile"
+    ],
+    "environments": [
+      "Real robot"
+    ],
+    "embodiments": [
+      "Robot arm tactile fingertip"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.07406"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "arXiv HTML paper reviewed; no repository linked at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.07406v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Evaluates single-finger active-sliding texture perception on 25 fabric specimens; not a closed-loop manipulation policy."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Active-sliding magnetic tactile texture recognition",
+      "family": "Hall-effect magnetic cilium transducer + CERA-Net sequence classifier",
+      "baseModel": "Three-axis Hall magnetic transducer + gated channel-attention CERA-Net classifier",
+      "modelSize": "Compact sequence classifier",
+      "inputs": "3-axis Hall magnetic-flux sequences recorded during gripper-mounted active sliding across fabrics.",
+      "outputs": "25-class fabric texture predictions with optional early-exit decision rule.",
+      "trainingMethod": "Supervised texture classification with gated multi-branch temporal features.",
+      "trainingData": "25 fabric specimens (440 held-out full scans reported in test split).",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "inference": "Single-window classifier; early-decision rule achieves 93.86% offline accuracy vs 96.82% full-scan (14.71 s mean scan).",
+      "evaluation": "96.82% (426/440 held-out scans) accuracy across 25 fine fabric classes using robot-mounted active sliding."
+    },
+    "relatedIds": [
+      "bayesian-torque-calib",
+      "decouple-tactile"
+    ]
+  },
+  {
+    "id": "touchhub",
+    "name": "TouchHub",
+    "title": "TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining",
+    "date": "2026-12-04",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "tactile-representation",
+      "tactile-il"
+    ],
+    "resourceType": "model",
+    "summary": "Maps dense tactile signals between heterogeneous human tactile gloves and resistive/capacitive/optical dexterous robot hands via MANO geodesic transport and local attention without policy retraining.",
+    "institution": "Tsinghua University; Peng Cheng Laboratory; Harbin Institute of Technology",
+    "venue": "Preprint",
+    "modalities": [
+      "Tactile",
+      "Proprioception",
+      "RGB"
+    ],
+    "environments": [
+      "Real robot"
+    ],
+    "embodiments": [
+      "Dexterous hand"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.07347",
+      "project": "https://touchhub2027.github.io/"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and project page reviewed; code and TouchHub weights not yet published."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.07347v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "model"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://touchhub2027.github.io/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Offline cross-sensor tactile retargeting model mapping human glove demonstrations onto native robot taxels; downstream closed-loop visuotactile policies are co-trained offline with zero added deployment runtime latency."
+    ],
+    "verified": "2026-12-07",
+    "model": {
+      "role": "Cross-sensor zero-retraining human-glove-to-dexhand tactile retargeting",
+      "family": "MANO surface geodesic transport + local attention tactile translator",
+      "baseModel": "Zero-weight MANO 3D taxel registration + 15 mm geodesic local-attention restoration + quantile scale calibration",
+      "modelSize": "Local-attention translator (downstream policy runs with native per-channel temporal MLP)",
+      "inputs": "Human tactile glove arrays (Matrix 460, Juqiao 256, Crocket 300, ModuTech 96, TouchScale 880, Wuji) and target robot hand taxel layout.",
+      "outputs": "Reconstructed native taxel readings on target robot hands (Wuji 2, XHand 1 Pro 143ch, Sharpa W01 300ch, Revo3).",
+      "trainingMethod": "Self-supervised local-attention restoration across registered MANO layouts + offline visuotactile co-training (1x RTX 4090, 12-24h).",
+      "trainingData": "12 ordered transfers across 4 rig skins (~5.5 h), 411 robot demos (XHand 1 Pro & Sharpa W01), TouchScale (100 h), EgoExplorer Wuji & HumanTouch.",
+      "trainingTime": "Downstream co-trained policy ~12-24 h (TouchHub translator training time not reported)",
+      "trainingHardware": "One RTX 4090 (24 GB) for downstream policy co-training",
+      "inference": "Runs offline before training so deployment incurs zero runtime translator latency (30 Hz XHand / 15 Hz Sharpa W01).",
+      "evaluation": "Unseen Matrix glove 10 mm accuracy 0.729 with 0.062 false activation; real-robot co-training reaches 25/30 on XHand 1 Pro bulb budgets and 28/30 on Sharpa W01 bulb screwing (90%-100% range vs 40%-57% baselines)."
+    },
+    "relatedIds": [
+      "dexumi",
+      "simpletouch",
+      "openvitac",
+      "mxi-retac",
+      "morphmpc"
+    ]
+  },
+  {
+    "id": "grace-vla",
+    "name": "GRACE-VLA",
+    "title": "GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models",
+    "date": "2026-12-04",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "generalist-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Injects RGB-inferred 3D boundary anchors (supervised offline via forward kinematics) into frozen flow-matching VLAs and routes chunk horizons dynamically around contact.",
+    "institution": "Xiamen University",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Multi-view",
+      "Proprioception",
+      "Language"
+    ],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06802"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "arXiv HTML paper reviewed; no code link published at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.06802v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "3D contact-boundary geometry is anchored offline from forward kinematics and inferred at deployment purely from RGB observations without depth sensors or tactile skins; evaluated in RoboMimic and LIBERO simulation."
+    ],
+    "verified": "2026-12-07",
+    "policy": {
+      "family": "Flow-matching VLA contact-boundary adapter & horizon router",
+      "baseModel": "Frozen SmolVLA (0.45B) and pi0.5 (4.15B) with spatial KV-pooler, zero-initialized ZeroLinear injection and CPU HorizonRouterMLP",
+      "modelSize": "0.45B (SmolVLA) / 4.15B (pi0.5) base + negligible geometric head & CPU router",
+      "inputs": "Multi-view RGB images, language instruction and robot proprioceptive state (RGB-only depthless deployment).",
+      "outputs": "Few-step flow-matching action chunks (N=1..4 NFE) with adaptive execution horizon h*.",
+      "trainingMethod": "Offline 3D FK-anchored contact-boundary supervision via zero-initialized residual + offline episode-disjoint HorizonRouterMLP calibration.",
+      "trainingData": "RoboMimic PH (Lift, Can, Square, ToolHang) and Clean/OOD LIBERO training splits.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Single RTX 4090 evaluated for inference",
+      "controlRate": "211.1 Hz amortized throughput on Clean LIBERO pi0.5 at 5.52x speedup (RTX 4090)",
+      "evaluation": "+5.25 pp four-seed Square success on pi0.5 RoboMimic; +13.50 pp zero-shot on ToolHang (1.25 mm clearance) on SmolVLA while cutting VLM calls >33%; 98.25% overall Clean LIBERO pi0.5 (100% LIBERO-Long)."
+    },
+    "relatedIds": [
+      "pi05",
+      "smolvla",
+      "tempolam",
+      "libero"
+    ]
+  },
+  {
+    "id": "tempolam",
+    "name": "TempoLAM",
+    "title": "TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation",
+    "date": "2026-12-04",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "generalist-foundation"
+    ],
+    "resourceType": "policy",
+    "summary": "Adds a causal Event Content Encoder with learned boundary updates and an Adaptive Temporal Mapper onto Xiaomi-Robotics-1 for long-horizon tempo-robust manipulation.",
+    "institution": "South China University of Technology",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Proprioception",
+      "Language"
+    ],
+    "environments": [
+      "Simulation",
+      "Real robot"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.07906"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "arXiv HTML paper reviewed; no code repository linked at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.07906v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Real-robot validation fine-tunes parameters onto an AgileX Piper arm; relies on RGB frames and proprioception without measured depth or tactile skins."
+    ],
+    "verified": "2026-12-07",
+    "policy": {
+      "family": "Event-conditioned long-horizon VLA residual adapter",
+      "baseModel": "Frozen Xiaomi-Robotics-1 executor conditioned via causal Event Content Encoder (ECE) and Adaptive Temporal Mapper (ATM)",
+      "modelSize": "Not reported",
+      "inputs": "Multi-camera RGB image stream, timestamped visual/command history, proprioception and language instruction.",
+      "outputs": "Continuous manipulation action chunks conditioned on persistent event code and execution tempo.",
+      "trainingMethod": "Lightweight additive residual conditioning with learned event-boundary updating (plus AgileX Piper real-robot fine-tuning).",
+      "trainingData": "RoboCasa365 and RoboDojo benchmarks plus real AgileX Piper demonstrations.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Not reported",
+      "evaluation": "Outperforms Paimon-0 and Phasor-m7 baselines on RoboCasa365 (50 ep/task), RoboDojo stage scores, tempo-intervention stress tests and physical AgileX Piper manipulation."
+    },
+    "relatedIds": [
+      "grace-vla",
+      "robocasa365",
+      "robodojo"
+    ]
+  },
+  {
+    "id": "morphmpc",
+    "name": "MorphMPC",
+    "title": "MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control",
+    "date": "2026-12-04",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "tactile-il",
+      "visual-precision-rl"
+    ],
+    "resourceType": "policy",
+    "summary": "Solves cross-embodiment contact site correspondence and differentiable complementarity-free contact MPC jointly across four-finger, reduced-finger and parallel-jaw hardware.",
+    "institution": "National University of Singapore; Arizona State University",
+    "venue": "Preprint",
+    "modalities": [
+      "Proprioception",
+      "Object state",
+      "RGB"
+    ],
+    "environments": [
+      "Simulation",
+      "Real robot"
+    ],
+    "embodiments": [
+      "Dexterous hand",
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.07741"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "arXiv HTML paper reviewed; no code link published at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.07741v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Physical deployment estimates object 6-DoF pose via AprilTags from an overhead ZED 2i RGB camera and relies on differentiable contact dynamics rather than physical skin arrays."
+    ],
+    "verified": "2026-12-07",
+    "policy": {
+      "family": "Bilevel contact-implicit differentiable MPC",
+      "baseModel": "Outer morphology-adaptive fingertip correspondence optimizer + inner complementarity-free contact-implicit MPC solver",
+      "modelSize": "Physics-based optimization controller (no neural policy weights)",
+      "inputs": "Human hand-object demonstration target trajectory + real-time robot joint states and AprilTag/MuJoCo object state.",
+      "outputs": "Closed-loop robot arm and hand joint control torques/commands.",
+      "trainingMethod": "No RL/IL policy retraining; per-demonstration outer contact assignment + gradient-based contact MPC (~85x faster retargeting than RL pipeline).",
+      "trainingData": "12 OakInk and HOT3D human demonstrations (30 Hz) transferred without per-task policy training corpora.",
+      "trainingTime": "Not applicable (online contact-implicit MPC)",
+      "trainingHardware": "RTX 4060 Laptop GPU for physical closed-loop execution",
+      "controlRate": "30 Hz ZED 2i object tracking; closed-loop MPC execution on hardware",
+      "evaluation": "Evaluated on 12 MuJoCo manipulation tasks across LEAP Hand (4-finger), reduced-finger hands and parallel-jaw gripper; 82.5% physical success (4 objects: binoculars, bottle, cleanser, wineglass on 6-DoF arm + LEAP Hand) vs 47.5% sampling baseline."
+    },
+    "relatedIds": [
+      "dexndf",
+      "touchhub",
+      "agenthoi"
+    ]
+  },
+  {
+    "id": "autostagerl",
+    "name": "AutoStageRL",
+    "title": "AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments",
+    "date": "2026-12-04",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "visual-precision-rl",
+      "agent-rsi-icl"
+    ],
+    "resourceType": "policy",
+    "summary": "Decomposes a single human video using Gemini 3.1 Pro into verified manipulation stages and auto-synthesized reward weights to train cross-embodiment PPO policies.",
+    "institution": "The Chinese University of Hong Kong",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Proprioception",
+      "Language"
+    ],
+    "environments": [
+      "Simulation"
+    ],
+    "embodiments": [
+      "Humanoid",
+      "Mobile manipulator",
+      "Legged robot"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.06980",
+      "code": "https://github.com/papers0314/AutoStageRL"
+    },
+    "release": {
+      "code": "Available — Eureka/stage-curriculum PPO training code at papers0314/AutoStageRL (no LICENSE file)",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not specified in repository",
+      "notes": "GitHub codebase verified Dec 7, 2026."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.06980v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/papers0314/AutoStageRL",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Human video is consumed offline by a VLM (Gemini 3.1 Pro) to structure multi-stage Isaac Gym PPO rewards; deployed policies execute purely in simulation without weightless online adaptation."
+    ],
+    "verified": "2026-12-07",
+    "policy": {
+      "family": "VLM-planned multi-stage reinforcement learning",
+      "baseModel": "Gemini 3.1 Pro stage/reward planner + single shared multi-stage PPO network across embodiments",
+      "modelSize": "PPO actor-critic policy + external VLM offline reward synthesizer",
+      "inputs": "Offline human demonstration video + URDF/robot description for planning; simulated proprioception and task state during PPO control.",
+      "outputs": "Joint control commands across approach, grasp and place stages (B1Z1, G1 right arm/squat, CURI wheeled manipulator).",
+      "trainingMethod": "VLM structural/continuity-checked stage decomposition feeding sequential multi-stage PPO reward training in Isaac Gym.",
+      "trainingData": "One shared human video per task trained through Isaac Gym RL rollouts across 3 embodiments.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "Isaac Gym simulation control loop",
+      "evaluation": "Evaluated across 3 embodiments (B1Z1 quadruped manipulator, Unitree G1 humanoid, CURI wheeled manipulator) with 3 full-pipeline runs x 48 episodes each."
+    },
+    "relatedIds": [
+      "agenthoi",
+      "morphmpc"
+    ]
+  },
+  {
+    "id": "agenthoi",
+    "name": "AgentHOI",
+    "title": "AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction",
+    "date": "2026-12-04",
+    "year": 2026,
+    "collections": [
+      "policy"
+    ],
+    "categories": [
+      "agent-rsi-icl",
+      "visual-precision-rl"
+    ],
+    "resourceType": "policy",
+    "summary": "Pairs an unsupervised forward-backward humanoid-object behavior foundation model with an iterative LLM skill-acquisition agent that writes and registers reusable latent skills without controller retraining.",
+    "institution": "National University of Defense Technology; Honor Robotics Team",
+    "venue": "Preprint",
+    "modalities": [
+      "Proprioception",
+      "Object state",
+      "Language"
+    ],
+    "environments": [
+      "Simulation",
+      "Real robot"
+    ],
+    "embodiments": [
+      "Humanoid"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.07435",
+      "project": "https://agenthoi.github.io/"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not verified",
+      "notes": "Paper and project page reviewed; repository not yet released at review."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.07435v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://agenthoi.github.io/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Skill acquisition updates persistent skill catalog programs/prompts over up to 5 verifier-checked rounds while keeping the 50 Hz BFM controller weights frozen; deployed policy reads proprioception and object pose."
+    ],
+    "verified": "2026-12-07",
+    "policy": {
+      "family": "Agentic skill-catalog + unsupervised humanoid BFM controller",
+      "baseModel": "Forward-backward representation interaction BFM (pre-trained on LAFAN1 30% + OmniRetarget 70%) orchestrated by gpt-6-astra skill agent and verifier",
+      "modelSize": "Frozen 29-joint humanoid BFM controller + external LLM proposer",
+      "inputs": "4-frame history of humanoid proprioception and object pose at 50 Hz (plus reward/goal/motion prompts and verifier feedback during skill synthesis).",
+      "outputs": "29-joint whole-body humanoid control commands at 50 Hz.",
+      "trainingMethod": "Unsupervised forward-backward RL pretraining of the shared body-object BFM, followed by test-time multi-round verified reward/skill program synthesis.",
+      "trainingData": "Action-free LAFAN1 (0.3) and OmniRetarget (0.7) interaction motion clips.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "50 Hz humanoid whole-body control",
+      "evaluation": "100% Pickup, 98.3% Push, 90.7% Kick and 90.7% Carry Box success across 300 simulation trials (12.0 cm box error) plus real-world humanoid shelf placement, box transport and fall recovery."
+    },
+    "relatedIds": [
+      "autostagerl",
+      "ap-sysid",
+      "morphmpc"
+    ]
+  },
+  {
+    "id": "ap-sysid",
+    "name": "AP-SysID",
+    "policyName": "AP-SysID",
+    "benchmarkName": "VIP-Bench",
+    "title": "Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation",
+    "date": "2026-12-04",
+    "year": 2026,
+    "collections": [
+      "policy",
+      "benchmark"
+    ],
+    "categories": [
+      "agent-rsi-icl",
+      "robustness-evaluation"
+    ],
+    "resourceType": "policy",
+    "summary": "Regresses planar CoM and friction online from exploratory pushing via a frozen <60K MLP to adapt downstream VLAs/WAMs, paired with visually identical T-Vis/T-Hid VIP-Bench tasks.",
+    "policySummary": "Wraps downstream planners with an online <60K physical-parameter estimator that exposes updated CoM/friction state in context without updating neural weights during deployment.",
+    "benchmarkSummary": "Paired simulated and FR3 tabletop T-block pushing benchmark comparing visible (T-Vis) vs hidden (T-Hid) counterweight inertia variations.",
+    "institution": "X-Era AI Lab; Sun Yat-sen University; Peng Cheng Laboratory",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Proprioception",
+      "Language"
+    ],
+    "environments": [
+      "Simulation",
+      "Real robot"
+    ],
+    "embodiments": [
+      "Parallel-jaw gripper"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.07122",
+      "project": "https://hcplab-sysu.github.io/AP-SysID/",
+      "code": "https://github.com/hcplab-sysu/AP-SysID"
+    },
+    "release": {
+      "code": "Announced — hcplab-sysu/AP-SysID repository is README-only at review",
+      "weights": "Not verified",
+      "data": "Not verified",
+      "license": "Not specified in repository",
+      "notes": "Paper and project page reviewed; GitHub repository currently contains only README stub."
+    },
+    "releaseByCollection": {
+      "policy": {
+        "code": "Announced — hcplab-sysu/AP-SysID repository is README-only at review",
+        "weights": "Not verified",
+        "data": "Not verified",
+        "license": "Not verified",
+        "notes": "AP-SysID wrapper and <60K MLP estimator not yet released."
+      },
+      "benchmark": {
+        "code": "Announced — hcplab-sysu/AP-SysID repository is README-only at review",
+        "weights": "Not applicable",
+        "data": "Not verified",
+        "license": "Not verified",
+        "notes": "VIP-Bench paired MuJoCo 3.3.7 T-Vis / T-Hid tasks described in paper."
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.07122v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "policy",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://hcplab-sysu.github.io/AP-SysID/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/hcplab-sysu/AP-SysID",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Online physical-state identification uses exploratory interaction motion displacements and RGB observations without tactile skin sensors; weights stay frozen during deployment adaptation."
+    ],
+    "verified": "2026-12-07",
+    "policy": {
+      "family": "Online physical-identification wrapper (ICL/state adaptation)",
+      "baseModel": "Frozen <60K-parameter physical-parameter MLP paired with downstream VLAs (WALL-OSS-lite, DM0.5, pi0.5) and WAMs (VPP2, Awomo-0.5, Liber-0 Lite)",
+      "modelSize": "<60K parameters (AP-SysID estimator)",
+      "inputs": "320x320 RGB frames (10 Hz) plus force-free pose displacement event prefixes and inferred/projected physical state scalars.",
+      "outputs": "4-scalar estimated friction/CoM physical state conditioned into downstream 10x7 Cartesian action-chunk planners.",
+      "trainingMethod": "Supervised physical identification from simulated interaction rollouts plus 23 real-world interaction responses with sim replay adaptation; weights frozen at deployment.",
+      "trainingData": "Simulated interaction episodes plus 23 real Franka Research 3 probe responses.",
+      "trainingTime": "Not reported",
+      "trainingHardware": "Not reported",
+      "controlRate": "10 Hz RGB / 0.25 s high-level chunks over 10 ms FR3 Cartesian impedance control",
+      "evaluation": "Evaluated across VIP-Bench T-Vis/T-Hid suites and physical FR3 T-block manipulation across multiple VLAs and WAMs."
+    },
+    "benchmark": {
+      "simulator": "MuJoCo",
+      "simulatorVersion": "MuJoCo 3.3.7 (1 ms step, implicitfast, elliptic cone condim=3)",
+      "taskCount": "Paired T-Vis (visible) and T-Hid (hidden counterweight) suites: 30 paired random episodes per suite + 15 extreme eccentricity episodes",
+      "tasks": [
+        "T-Vis counterweight pushing",
+        "T-Hid hidden-mass pushing",
+        "Extreme eccentricity left/right/bottom pushing",
+        "Real FR3 hidden counterweight transfer"
+      ],
+      "taskListScope": "Full paired simulation and real-robot suites described in Section 4.1",
+      "capabilities": [
+        "Online system identification",
+        "Hidden-inertia generalization",
+        "Active probing"
+      ],
+      "metrics": "Task success rate, translational/rotational error, and physical parameter estimation accuracy.",
+      "robots": "Franka Research 3 (FR3) 7-DoF arm (simulated & real)",
+      "sensors": "320x320 RGB camera at 10 Hz + proprioceptive end-effector pose",
+      "dataCollection": "Physics simulation rollouts across uniformly sampled counterweight centers and 250 table-friction values [0.30, 0.70], plus 23 physical FR3 probes.",
+      "data": "Paired T-Vis and T-Hid scenario definitions (repository currently README-only).",
+      "protocol": "Up to 20 high-level steps / 90 s per episode; random 30-pair and fixed extreme-eccentricity cohorts.",
+      "baselines": "WALL-OSS-lite, DM0.5, pi0.5, VPP2, Awomo-0.5, Liber-0 Lite with and without AP-SysID."
+    },
+    "relatedIds": [
+      "mechanical-slam",
+      "pi05",
+      "dm05"
+    ]
+  },
+  {
+    "id": "mt-hoi",
+    "name": "MT-HOI",
+    "title": "MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction",
+    "date": "2026-12-04",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "supporting-resources"
+    ],
+    "resourceType": "dataset",
+    "summary": "Collects ~100 hours and 43M synchronized frames of head-worn stereo/fisheye RGB, bimanual tactile gloves and 120 Hz OptiTrack mocap across 454 tasks and 219 objects.",
+    "institution": "Meituan",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Stereo",
+      "Tactile",
+      "Proprioception"
+    ],
+    "environments": [
+      "Human interaction recordings",
+      "Real world"
+    ],
+    "embodiments": [
+      "Dexterous hand",
+      "Bimanual"
+    ],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.07365",
+      "project": "https://gdwang08.github.io/mt-hoi/"
+    },
+    "release": {
+      "code": "Not verified",
+      "weights": "Not applicable",
+      "data": "Project page reviewed; bulk archive links not yet posted publicly",
+      "license": "Not verified",
+      "notes": "100h technical report dataset; collection ongoing per authors."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.07365v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://gdwang08.github.io/mt-hoi/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Human interaction capture corpus rather than closed-loop robot execution; residual clock-sync tolerance between BLE tactile gloves and ego/mocap cameras is explicitly documented."
+    ],
+    "verified": "2026-12-07",
+    "benchmark": {
+      "simulator": "Not applicable",
+      "simulatorVersion": "Real-world human capture",
+      "taskCount": "~100 hours, 43M frames across 1,800 episodes, 454 tasks and 219 objects",
+      "tasks": [
+        "Single/bimanual object interaction",
+        "Successful manipulation and simulated failures",
+        "Hand-object contact detection",
+        "Visual-tactile pressure prediction"
+      ],
+      "taskListScope": "Capture corpus and supported benchmark tasks reported in paper",
+      "capabilities": [
+        "Hand-pose evaluation",
+        "Visuo-tactile learning",
+        "Contact ground truth",
+        "Failure analysis"
+      ],
+      "metrics": "Hand pose accuracy vs mocap, frame-level contact accuracy and tactile pressure prediction error.",
+      "robots": "Human operators wearing bimanual tactile gloves and 23-marker optical mocap suits.",
+      "sensors": "4-fisheye cap w/ front calibrated stereo RGB (1600x1296 @ 30 Hz), bimanual tactile gloves (nominal 100 Hz BLE sync) and OptiTrack IR mocap (120 Hz).",
+      "dataCollection": "Hardware-synced egocentric stereo/fisheye video, BLE-synced tactile glove pressure streams and 120 Hz OptiTrack hand/upper-body/object mocap with human multimodal contact annotation.",
+      "data": "~100h / 43M frames, scanned 3D object meshes and event-level semantic labels.",
+      "protocol": "Evaluates hand-pose estimation, contact detection and visual-tactile prediction against multimodal reference labels.",
+      "baselines": "Hand-object pose and contact evaluation baselines reported in technical report."
+    },
+    "relatedIds": [
+      "dexhoi",
+      "dytact",
+      "ehle"
+    ]
+  },
+  {
+    "id": "ehle",
+    "name": "EHLE",
+    "title": "Ego Hands' Last Exam",
+    "date": "2026-12-03",
+    "year": 2026,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "supporting-resources"
+    ],
+    "resourceType": "evaluation-tool",
+    "summary": "Evaluates complete egocentric stereo hand-annotation pipelines across 3,600 five-second clips spanning 13 hard occlusion, motion blur and glove conditions.",
+    "institution": "Ropedia Research Team",
+    "venue": "Preprint",
+    "modalities": [
+      "RGB",
+      "Stereo"
+    ],
+    "environments": [
+      "Real-world recordings"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.05796",
+      "project": "https://ropedia.github.io/EHLE/",
+      "code": "https://github.com/Ropedia/EHLE",
+      "data": "https://huggingface.co/datasets/ropedia-ai/EHLE"
+    },
+    "release": {
+      "code": "Available — Apache-2.0 evaluation and baseline suite at Ropedia/EHLE",
+      "weights": "Bundled detector/baseline evaluation artifacts on Hugging Face",
+      "data": "Available — CC BY-NC 4.0 clip/reference annotations on Hugging Face",
+      "license": "Apache-2.0 code; CC BY-NC 4.0 benchmark data",
+      "notes": "All EHLE links verified live Dec 7, 2026."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2612.05796v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://ropedia.github.io/EHLE/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/Ropedia/EHLE",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://huggingface.co/datasets/ropedia-ai/EHLE/tree/main",
+        "label": "Author dataset repository",
+        "fields": [
+          "release.data",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Perception annotation stress test for wearer hand detection, ownership, left/right side and temporal consistency rather than closed-loop robot control."
+    ],
+    "verified": "2026-12-07",
+    "benchmark": {
+      "simulator": "Not applicable",
+      "simulatorVersion": "Real-world egocentric stereo recordings",
+      "taskCount": "3,600 five-second calibrated stereo clips spanning 13 hard conditions + clean/random reference splits",
+      "tasks": [
+        "Wearer hand detection",
+        "Hand ownership discrimination",
+        "Anatomical left/right assignment",
+        "Temporal continuity under hard conditions"
+      ],
+      "taskListScope": "Full 3,600-clip benchmark and 600-clip human preference study",
+      "capabilities": [
+        "Full-frame hand detection",
+        "Wearer vs bystander identity",
+        "Bimanual side assignment"
+      ],
+      "metrics": "Condition-wise detection/ownership/side accuracy, temporal continuity and adjudicated left/right-view consistency.",
+      "robots": "Human egocentric stereo recordings (also tested across Lightwheel, GenRobot and Xperience-10M sources).",
+      "sensors": "Synchronized calibrated stereo RGB video.",
+      "dataCollection": "Human review and adjudication across left and right stereo views of model proposals on 3,600 curated 5s hard and reference clips.",
+      "data": "EHLE clips, reviewed annotations and 10 baseline output bundles on Hugging Face (CC BY-NC 4.0).",
+      "protocol": "Full-frame evaluation with camera calibration (reference-box experiments isolated); separate clean/random vs hard-condition scoring.",
+      "baselines": "8 detector families (incl. Hands23, WiLoR detector, RTMW, MediaPipe, RT-DETR) and 9 full pipelines (incl. HaMeR, HaWoR, EgoHand, RopediaXHand-Stereo/Mono)."
+    },
+    "relatedIds": [
+      "stier",
+      "stereohand",
+      "mt-hoi",
+      "egodepth-bench"
+    ]
+  },
+  {
+    "id": "dytact",
+    "name": "DyTact",
+    "title": "DyTact: Capturing Dynamic Contacts in Hand-Object Manipulation",
+    "date": "2025-06-03",
+    "year": 2025,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "supporting-resources"
+    ],
+    "resourceType": "dataset",
+    "summary": "Markerless multi-view dynamic hand-object contact capture dataset and MANO-bound 2D Gaussian surfel reconstruction capturing soft-skin contact.",
+    "institution": "Brown University",
+    "venue": "3DV 2026 Oral",
+    "modalities": [
+      "RGB",
+      "Multi-view"
+    ],
+    "environments": [
+      "Real world"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2506.03103",
+      "project": "https://ivl.cs.brown.edu/research/dytact",
+      "code": "https://github.com/oliver-cong02/DyTact"
+    },
+    "release": {
+      "code": "Announced — GitHub tracker oliver-cong02/DyTact is README-only",
+      "weights": "Not verified",
+      "data": "Not verified — check project page for release status",
+      "license": "Not verified",
+      "notes": "3DV 2026 Oral project page reviewed."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2506.03103v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://ivl.cs.brown.edu/research/dytact",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/oliver-cong02/DyTact",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Dynamic visual contact capture from multi-view RGB without tactile skin instrumentation; repository currently README-only."
+    ],
+    "verified": "2026-12-07",
+    "benchmark": {
+      "simulator": "Not applicable",
+      "simulatorVersion": "Multi-view real capture",
+      "taskCount": "Multi-view dynamic hand-object manipulation contact sequences",
+      "tasks": [
+        "Dynamic hand-object contact estimation",
+        "Novel view synthesis under heavy occlusion"
+      ],
+      "taskListScope": "Evaluation splits described in paper",
+      "capabilities": [
+        "Dynamic skin-contact recovery",
+        "Occlusion-heavy multi-view capture"
+      ],
+      "metrics": "Dynamic contact estimation precision/recall and novel-view PSNR/SSIM.",
+      "robots": "Human bare-hand manipulation captures.",
+      "sensors": "Calibrated multi-view RGB cameras.",
+      "dataCollection": "Markerless multi-view RGB recording reconstructed via MANO-bound 2D Gaussian surfels with contact-guided adaptive sampling.",
+      "data": "Author-captured multi-view manipulation sequences (release tracked on project/GitHub).",
+      "protocol": "Benchmarks dynamic contact estimation and novel-view rendering under hand-object occlusion.",
+      "baselines": "Dynamic 3D/2D Gaussian and HOI template contact baselines reported in paper."
+    },
+    "relatedIds": [
+      "beyond-rigid-hands",
+      "mt-hoi",
+      "dexhoi"
+    ]
+  },
+  {
+    "id": "reinterhand",
+    "name": "Re:InterHand",
+    "title": "A Dataset of Relighted 3D Interacting Hands",
+    "date": "2023-10-26",
+    "year": 2023,
+    "collections": [
+      "benchmark"
+    ],
+    "categories": [
+      "supporting-resources"
+    ],
+    "resourceType": "dataset",
+    "summary": "Provides multi-view and relit interacting two-hand images under diverse HDR environment maps paired with tracked 3D MANO annotations.",
+    "institution": "Meta Reality Labs",
+    "venue": "NeurIPS 2023",
+    "modalities": [
+      "RGB",
+      "Multi-view"
+    ],
+    "environments": [
+      "Real-world recordings"
+    ],
+    "embodiments": [],
+    "links": {
+      "paper": "https://arxiv.org/abs/2310.17768",
+      "project": "https://mks0601.github.io/ReInterHand/",
+      "code": "https://github.com/facebookresearch/InterWild/tree/main/tool/ReInterHand",
+      "data": "https://drive.google.com/drive/folders/19S1eQ1T5gsyIsgfyMzIyh5-1glWY89gk?usp=sharing"
+    },
+    "release": {
+      "code": "Available — loader and checksum/download scripts in facebookresearch/InterWild",
+      "weights": "Not applicable",
+      "data": "Available — Google Drive dataset folders linked on official project page",
+      "license": "See Meta project/repository dataset terms",
+      "notes": "NeurIPS 2023 Datasets & Benchmarks paper and Drive download links verified."
+    },
+    "evidence": [
+      {
+        "url": "https://arxiv.org/html/2310.17768v1",
+        "label": "Primary paper and author experiments",
+        "fields": [
+          "title",
+          "institution",
+          "modalities",
+          "environments",
+          "embodiments",
+          "date",
+          "benchmark",
+          "benchmark.dataCollection"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://mks0601.github.io/ReInterHand/",
+        "label": "Official project page",
+        "fields": [
+          "links.project",
+          "summary"
+        ],
+        "sourceType": "primary"
+      },
+      {
+        "url": "https://github.com/facebookresearch/InterWild/tree/main/tool/ReInterHand",
+        "label": "Official repository contents at review",
+        "fields": [
+          "release.code",
+          "release.license"
+        ],
+        "sourceType": "primary"
+      }
+    ],
+    "caveats": [
+      "Photorealistic relighted two-hand pose/appearance dataset; supports multi-view and egocentric hand estimators rather than manipulation policies."
+    ],
+    "verified": "2026-12-07",
+    "benchmark": {
+      "simulator": "Mugsy dome neural relighting",
+      "simulatorVersion": "Multi-view capture dome + HDR relighting",
+      "taskCount": "Relighted multi-view and egocentric two-hand interaction sequences",
+      "tasks": [
+        "Two-hand 3D pose estimation",
+        "Relighted in-the-wild domain generalization"
+      ],
+      "taskListScope": "Dataset splits published on Re:InterHand project page",
+      "capabilities": [
+        "Interacting bimanual hand pose",
+        "Illumination generalization"
+      ],
+      "metrics": "MPJPE, MPVPE and two-hand interaction accuracy.",
+      "robots": "Human interacting two hands.",
+      "sensors": "Synchronized multi-view Mugsy dome cameras relit across diverse HDR lighting maps.",
+      "dataCollection": "Multi-view capture with accurate 3D two-hand tracking combined with neural hand relighting under diverse HDR maps.",
+      "data": "Images and 3D MANO annotations distributed via official Google Drive links with InterWild tooling.",
+      "protocol": "Trains/evaluates monocular and multi-view two-hand estimators on realistic diverse lighting.",
+      "baselines": "InterHand2.6M and in-the-wild cross-dataset generalization experiments in NeurIPS 2023 paper."
+    },
+    "relatedIds": [
+      "poem-v2",
+      "fmhr",
+      "mt-hoi"
     ]
   }
 ]

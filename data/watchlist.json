@@ -1,7 +1,12 @@
 {
   "purpose": "Official sources for future reviewed updates; no automatic publishing",
-  "reviewed": "2026-12-04",
+  "reviewed": "2026-12-07",
   "sources": [
+    {
+      "work": "slam3r-v2",
+      "kind": "code",
+      "url": "https://github.com/PKU-VCL-3DV/SLAM3R-V2"
+    },
     {
       "work": "stagecraft",
       "kind": "code",
@@ -6391,6 +6396,246 @@
       "work": "await-bench",
       "kind": "project",
       "url": "https://eyja42.github.io/await-site/"
+    },
+    {
+      "work": "stier",
+      "kind": "project",
+      "url": "https://stier-ego.github.io/"
+    },
+    {
+      "work": "alignhand",
+      "kind": "project",
+      "url": "https://ada-zy2425.github.io/AlignHand/"
+    },
+    {
+      "work": "alignhand",
+      "kind": "code",
+      "url": "https://github.com/ada-zy2425/AlignHand"
+    },
+    {
+      "work": "fresh",
+      "kind": "project",
+      "url": "https://lym29.github.io/FReSH/"
+    },
+    {
+      "work": "silhand",
+      "kind": "project",
+      "url": "https://silhand26.github.io/"
+    },
+    {
+      "work": "silhand",
+      "kind": "code",
+      "url": "https://github.com/leiyaocui/silhand"
+    },
+    {
+      "work": "hari4d",
+      "kind": "project",
+      "url": "https://virtualhumans.mpi-inf.mpg.de/hari4d/"
+    },
+    {
+      "work": "hari4d",
+      "kind": "code",
+      "url": "https://github.com/xiexh20/HARI4D"
+    },
+    {
+      "work": "beyond-rigid-hands",
+      "kind": "project",
+      "url": "https://shpark97.github.io/BeyondRigidHands/"
+    },
+    {
+      "work": "beyond-rigid-hands",
+      "kind": "code",
+      "url": "https://github.com/shpark97/BeyondRigidHands"
+    },
+    {
+      "work": "toolposehand",
+      "kind": "project",
+      "url": "https://tool-pose-tracking.github.io/"
+    },
+    {
+      "work": "handmvnet",
+      "kind": "code",
+      "url": "https://github.com/pyxploiter/HandMvNet"
+    },
+    {
+      "work": "egoforce",
+      "kind": "project",
+      "url": "https://dfki-av.github.io/EgoForce/"
+    },
+    {
+      "work": "egoforce",
+      "kind": "code",
+      "url": "https://github.com/dfki-av/EgoForce"
+    },
+    {
+      "work": "stereoho",
+      "kind": "project",
+      "url": "https://qm-ipalab.github.io/StereoHO/"
+    },
+    {
+      "work": "stereoho",
+      "kind": "code",
+      "url": "https://github.com/QM-IPAlab/StereoHO"
+    },
+    {
+      "work": "hggt",
+      "kind": "project",
+      "url": "https://lym29.github.io/HGGT/"
+    },
+    {
+      "work": "hggt",
+      "kind": "code",
+      "url": "https://github.com/lym29/HGGT"
+    },
+    {
+      "work": "poem-v2",
+      "kind": "code",
+      "url": "https://github.com/JubSteven/POEM-v2"
+    },
+    {
+      "work": "poem",
+      "kind": "code",
+      "url": "https://github.com/lixiny/POEM"
+    },
+    {
+      "work": "fmhr",
+      "kind": "code",
+      "url": "https://github.com/agnJason/FMHR"
+    },
+    {
+      "work": "hamuco",
+      "kind": "project",
+      "url": "https://zxz267.github.io/HaMuCo/"
+    },
+    {
+      "work": "hamuco",
+      "kind": "code",
+      "url": "https://github.com/zxz267/HaMuCo"
+    },
+    {
+      "work": "dexndf",
+      "kind": "project",
+      "url": "https://circle-group.github.io/research/DexNDF/"
+    },
+    {
+      "work": "handf",
+      "kind": "code",
+      "url": "https://github.com/circle-group/HaNDF"
+    },
+    {
+      "work": "fah",
+      "kind": "project",
+      "url": "https://noahcao.github.io/FAH/"
+    },
+    {
+      "work": "fah",
+      "kind": "code",
+      "url": "https://github.com/noahcao/FAH"
+    },
+    {
+      "work": "hort",
+      "kind": "project",
+      "url": "https://zerchen.github.io/projects/hort.html"
+    },
+    {
+      "work": "hort",
+      "kind": "code",
+      "url": "https://github.com/zerchen/hort"
+    },
+    {
+      "work": "unihope",
+      "kind": "code",
+      "url": "https://github.com/JoyboyWang/UniHOPE_Pytorch"
+    },
+    {
+      "work": "stereovit",
+      "kind": "project",
+      "url": "https://kristen-z.github.io/projects/stereovit/"
+    },
+    {
+      "work": "stereovit",
+      "kind": "code",
+      "url": "https://github.com/cvg/stereovit"
+    },
+    {
+      "work": "robust3r",
+      "kind": "project",
+      "url": "https://smileyenot983.github.io/robust3r/"
+    },
+    {
+      "work": "robust3r",
+      "kind": "code",
+      "url": "https://github.com/smileyenot983/robust3r"
+    },
+    {
+      "work": "mechanical-slam",
+      "kind": "code",
+      "url": "https://github.com/icirauqui/mechanical-slam"
+    },
+    {
+      "work": "bayesian-torque-calib",
+      "kind": "project",
+      "url": "https://aidx-lab.org/2026-humanoids-contact/"
+    },
+    {
+      "work": "touchhub",
+      "kind": "project",
+      "url": "https://touchhub2027.github.io/"
+    },
+    {
+      "work": "autostagerl",
+      "kind": "code",
+      "url": "https://github.com/papers0314/AutoStageRL"
+    },
+    {
+      "work": "agenthoi",
+      "kind": "project",
+      "url": "https://agenthoi.github.io/"
+    },
+    {
+      "work": "ap-sysid",
+      "kind": "project",
+      "url": "https://hcplab-sysu.github.io/AP-SysID/"
+    },
+    {
+      "work": "ap-sysid",
+      "kind": "code",
+      "url": "https://github.com/hcplab-sysu/AP-SysID"
+    },
+    {
+      "work": "mt-hoi",
+      "kind": "project",
+      "url": "https://gdwang08.github.io/mt-hoi/"
+    },
+    {
+      "work": "ehle",
+      "kind": "project",
+      "url": "https://ropedia.github.io/EHLE/"
+    },
+    {
+      "work": "ehle",
+      "kind": "code",
+      "url": "https://github.com/Ropedia/EHLE"
+    },
+    {
+      "work": "dytact",
+      "kind": "project",
+      "url": "https://ivl.cs.brown.edu/research/dytact"
+    },
+    {
+      "work": "dytact",
+      "kind": "code",
+      "url": "https://github.com/oliver-cong02/DyTact"
+    },
+    {
+      "work": "reinterhand",
+      "kind": "project",
+      "url": "https://mks0601.github.io/ReInterHand/"
+    },
+    {
+      "work": "reinterhand",
+      "kind": "code",
+      "url": "https://github.com/facebookresearch/InterWild/tree/main/tool/ReInterHand"
     }
   ]
 }
