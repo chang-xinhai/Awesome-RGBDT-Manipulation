@@ -130,10 +130,10 @@ export const CATEGORIES: Record<
         "Visual precision policies, reinforcement learning and policy refinement.",
     },
     {
-      id: "agent-rsi-icl",
-      label: "Agent / RSI / ICL",
+      id: "Agent/RUA",
+      label: "Agent / RUA",
       description:
-        "Robot agents, feedback-driven self-improvement, in-context adaptation and related surveys. Method records identify what changes and how robot actions are executed; surveys describe their literature scope.",
+        "Robot-use agents (RUAs), feedback-driven self-improvement, in-context adaptation and related surveys. Method records identify what changes and how robot actions are executed; surveys describe their literature scope.",
     },
     {
       id: "generalist-foundation",

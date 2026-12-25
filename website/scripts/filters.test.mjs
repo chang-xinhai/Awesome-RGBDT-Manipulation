@@ -169,16 +169,19 @@ test("Missing artifacts fall back to the next available source before extras", (
   );
   assert.equal(artifactLinks({ data: "d", code: "c" })[0][0], "code");
 });
-test("Agent / RSI / ICL is an addressable policy route", () => {
-  assert.ok(CATEGORIES.policy.some((x) => x.id === "agent-rsi-icl"));
+test("Agent / RUA is an addressable policy route", () => {
+  assert.ok(CATEGORIES.policy.some((x) => x.id === "Agent/RUA"));
+  assert.equal(
+    fromParams(new URLSearchParams("category=Agent/RUA"), "policy").category,
+    "Agent/RUA",
+  );
   assert.equal(
     fromParams(new URLSearchParams("category=agent-rsi-icl"), "policy")
       .category,
-    "agent-rsi-icl",
+    "Agent/RUA",
   );
   assert.equal(
-    fromParams(new URLSearchParams("category=agent-rsi-icl"), "benchmark")
-      .category,
+    fromParams(new URLSearchParams("category=Agent/RUA"), "benchmark").category,
     "all",
   );
 });
@@ -196,7 +199,7 @@ test("Surveys retain a research route without claiming executable policy fields"
   assert.equal(x.resourceType, "survey");
   assert.ok(x.survey.taxonomy.length === 4);
   assert.equal(x.policy, undefined);
-  assert.ok(inCollection(x, "policy", "agent-rsi-icl"));
+  assert.ok(inCollection(x, "policy", "Agent/RUA"));
   assert.ok(!inCollection(x, "benchmark"));
   assert.deepEqual(values(x, "type", "policy"), ["Survey"]);
   assert.deepEqual(values(x, "family", "policy"), ["Survey"]);
@@ -205,7 +208,7 @@ test("Surveys retain a research route without claiming executable policy fields"
 test("Survey-specific scope search and type filter survive URL state", () => {
   const v = {
     ...emptyView(),
-    category: "agent-rsi-icl",
+    category: "Agent/RUA",
     query: "geometric demonstration transfer",
     filters: { type: "Survey" },
   };

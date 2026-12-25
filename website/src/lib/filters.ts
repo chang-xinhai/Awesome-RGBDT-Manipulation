@@ -140,8 +140,13 @@ export function matches(
 export function fromParams(p: URLSearchParams, c: Collection): ViewState {
   const v = emptyView();
   v.query = p.get("q") ?? "";
-  v.category = CATEGORIES[c].some((x) => x.id === p.get("category"))
-    ? p.get("category")!
+  const rawCategory = p.get("category");
+  const normalizedCategory =
+    c === "policy" && rawCategory === "agent-rsi-icl"
+      ? "Agent/RUA"
+      : rawCategory;
+  v.category = CATEGORIES[c].some((x) => x.id === normalizedCategory)
+    ? normalizedCategory!
     : "all";
   v.sort = ["newest", "oldest", "name"].includes(p.get("sort") ?? "")
     ? p.get("sort")!

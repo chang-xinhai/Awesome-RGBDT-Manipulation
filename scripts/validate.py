@@ -8,7 +8,7 @@ ids=[w['id']for w in works];check(len(ids)==len(set(ids)),'Duplicate canonical w
 required=['id','name','title','date','year','collections','categories','resourceType','summary','institution','venue','modalities','environments','embodiments','links','release','evidence','caveats','verified']
 fields={'benchmark':['simulator','simulatorVersion','taskCount','tasks','taskListScope','capabilities','metrics','robots','sensors','dataCollection','data','protocol','baselines'],'policy':['family','baseModel','modelSize','inputs','outputs','trainingData','trainingTime','trainingHardware','controlRate','trainingMethod','evaluation']}
 survey_fields=['scope','taxonomy','adaptationRegimes','contextSources','evaluationAxes','corpus','reviewMethod','coverageLimits']
-cat={'benchmark':{'tactile-benchmarks','precision-assembly','dexterous-benchmarks','general-manipulation','robustness-evaluation','supporting-resources'},'policy':{'tactile-il','tactile-foundation','rgbd-3d','visual-precision-rl','generalist-foundation','agent-rsi-icl','tactile-representation','geometry-models'}}
+cat={'benchmark':{'tactile-benchmarks','precision-assembly','dexterous-benchmarks','general-manipulation','robustness-evaluation','supporting-resources'},'policy':{'tactile-il','tactile-foundation','rgbd-3d','visual-precision-rl','generalist-foundation','Agent/RUA','tactile-representation','geometry-models'}}
 knownTypes={'benchmark','policy','dataset','simulator','evaluation-tool','survey','model'}
 model_fields=['role','family','baseModel','modelSize','inputs','outputs','trainingMethod','trainingData','trainingTime','trainingHardware','inference','evaluation']
 primary=collections.defaultdict(list)

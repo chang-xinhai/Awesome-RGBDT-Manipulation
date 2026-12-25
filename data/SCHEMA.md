@@ -57,7 +57,7 @@ subsets and primary bibliography/release expansion. Its sources retain `id`,
 `indexed`, `outside-scope`, `background`, `adjacent-resource`, `candidate` and
 `unresolved`. Alias counts can overlap and are not unique-paper totals.
 
-Policy categories include `agent-rsi-icl` for robot agents, feedback-driven
+Policy categories include `Agent/RUA` for robot-use agents (RUAs), feedback-driven
 self-improvement and in-context adaptation. These are overlapping routes:
 in-context examples, persistent code/memory, prompt optimization and gradient
 updates describe different mechanisms. Record the mechanism, deployed action

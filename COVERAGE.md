@@ -1,23 +1,23 @@
 # Coverage and evidence boundary
 
-Review cutoff: 2026-12-07. 1108 unique records; 102 benchmark records; 769 policy records; 197 models; 10 surveys; 107 supporting resources. Collection and category counts overlap. Models have representation/prediction interfaces, surveys have review scope, and neither adds to the executable-policy count.
+Review cutoff: 2026-12-25. 1261 unique records; 116 benchmark records; 901 policy records; 202 models; 16 surveys; 107 supporting resources. Collection and category counts overlap. Models have representation/prediction interfaces, surveys have review scope, and neither adds to the executable-policy count.
 
 ## Search areas
 
 - Visuo-Tactile Benchmarks: 33 records with this classification.
 - Precision and Assembly: 37 records with this classification.
 - Dexterous Manipulation: 23 records with this classification.
-- General Manipulation: 45 records with this classification.
-- Robustness and Evaluation: 41 records with this classification.
+- General Manipulation: 52 records with this classification.
+- Robustness and Evaluation: 53 records with this classification.
 - Supporting Tools and Data: 107 records with this classification.
-- Visuo-Tactile Policy Learning: 123 records with this classification.
-- Tactile VLA and World-Action Models: 133 records with this classification.
-- RGB-D and 3D Policies: 306 records with this classification.
+- Visuo-Tactile Policy Learning: 126 records with this classification.
+- Tactile VLA and World-Action Models: 154 records with this classification.
+- RGB-D and 3D Policies: 375 records with this classification.
 - Tactile Representations and Pretraining: 64 records with this classification.
-- Geometry and Predictive Models: 154 records with this classification.
-- Visual Precision and Reinforcement Learning: 67 records with this classification.
-- Agent / RSI / ICL: 313 records with this classification.
-- Generalist Policy Foundations: 211 records with this classification.
+- Geometry and Predictive Models: 156 records with this classification.
+- Visual Precision and Reinforcement Learning: 102 records with this classification.
+- Agent / RUA: 456 records with this classification.
+- Generalist Policy Foundations: 294 records with this classification.
 
 ## Benchmark-to-policy source audit
 

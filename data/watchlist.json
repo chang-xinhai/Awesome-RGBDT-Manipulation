@@ -1,6 +1,6 @@
 {
   "purpose": "Official sources for future reviewed updates; no automatic publishing",
-  "reviewed": "2026-12-07",
+  "reviewed": "2026-12-25",
   "sources": [
     {
       "work": "slam3r-v2",
@@ -6901,6 +6901,701 @@
       "work": "hitnet",
       "kind": "code",
       "url": "https://github.com/google-research/google-research/tree/master/hitnet"
+    },
+    {
+      "work": "rua-r1",
+      "kind": "project",
+      "url": "https://rua-r1.github.io"
+    },
+    {
+      "work": "rua-r1",
+      "kind": "code",
+      "url": "https://github.com/RLinf/RLinf/tree/reproduce/rua-r1"
+    },
+    {
+      "work": "auriga-atom",
+      "kind": "code",
+      "url": "https://github.com/StellarEdge-AI/Auriga-Atom"
+    },
+    {
+      "work": "jevbot",
+      "kind": "project",
+      "url": "https://aigeeksgroup.github.io/JevBot/"
+    },
+    {
+      "work": "worldrua",
+      "kind": "code",
+      "url": "https://github.com/WURO-AI/WorldRUA"
+    },
+    {
+      "work": "talk2switch",
+      "kind": "project",
+      "url": "https://geyi-fan.github.io/Talk2Switch/"
+    },
+    {
+      "work": "rua-arena",
+      "kind": "project",
+      "url": "https://xwzhang221.github.io/RUA-Arena/"
+    },
+    {
+      "work": "rua-arena",
+      "kind": "code",
+      "url": "https://github.com/xwzhang221/RUA-Arena"
+    },
+    {
+      "work": "streaming-rua",
+      "kind": "code",
+      "url": "https://github.com/mikamikasuki/StreamingRUA"
+    },
+    {
+      "work": "touchicl",
+      "kind": "project",
+      "url": "https://jeffry-wen.github.io/TouchICL-Project-Page/"
+    },
+    {
+      "work": "vsap",
+      "kind": "project",
+      "url": "https://vsap-robot.github.io"
+    },
+    {
+      "work": "longrua-mech",
+      "kind": "project",
+      "url": "https://github.com/XPolicyLab/XPolicyLab/pull/292"
+    },
+    {
+      "work": "longrua-mech",
+      "kind": "code",
+      "url": "https://github.com/LongShine-AI-Research/LongRua-Mech"
+    },
+    {
+      "work": "async-rua",
+      "kind": "project",
+      "url": "https://suhzhang.github.io/AsyncRUA/"
+    },
+    {
+      "work": "datum",
+      "kind": "project",
+      "url": "https://bennidict23.github.io/Datum-4B/"
+    },
+    {
+      "work": "datum",
+      "kind": "code",
+      "url": "https://github.com/bennidict23/Datum-4B"
+    },
+    {
+      "work": "liverua",
+      "kind": "code",
+      "url": "https://github.com/boss-server-ops/LiveRUA"
+    },
+    {
+      "work": "dribench",
+      "kind": "project",
+      "url": "https://zgca-hmi-lab.github.io/DRIBench/"
+    },
+    {
+      "work": "embodied-agent-harness-anatomy",
+      "kind": "code",
+      "url": "https://github.com/xiarunyang/awesome-Rua-Harness"
+    },
+    {
+      "work": "embodied-studio",
+      "kind": "project",
+      "url": "https://ys-imtech.github.io/projects/EmbodiedStudio/"
+    },
+    {
+      "work": "embodied-studio",
+      "kind": "code",
+      "url": "https://github.com/YS-IMTech/EmbodiedStudio"
+    },
+    {
+      "work": "aurorua",
+      "kind": "project",
+      "url": "https://auro-rua.github.io/"
+    },
+    {
+      "work": "continual-mobile-rua",
+      "kind": "project",
+      "url": "https://dagroup-pku.github.io/pyrua-duplex/"
+    },
+    {
+      "work": "rdu-agent",
+      "kind": "project",
+      "url": "https://rdu-agent.github.io"
+    },
+    {
+      "work": "swiftwam",
+      "kind": "project",
+      "url": "https://dagroup-pku.github.io/SwiftWAM/"
+    },
+    {
+      "work": "swiftwam",
+      "kind": "code",
+      "url": "https://github.com/DAGroup-PKU/SwiftWAM"
+    },
+    {
+      "work": "pear-go",
+      "kind": "code",
+      "url": "https://github.com/czg1225/PEAR-Go"
+    },
+    {
+      "work": "native-rua",
+      "kind": "code",
+      "url": "https://github.com/WZDTHU/NativeRUA"
+    },
+    {
+      "work": "grimodex",
+      "kind": "project",
+      "url": "https://oscarhuangwind.github.io/GrimoDex/"
+    },
+    {
+      "work": "superservo",
+      "kind": "code",
+      "url": "https://github.com/Hebbian-Robotics/rua"
+    },
+    {
+      "work": "cohere-rua",
+      "kind": "project",
+      "url": "https://hydrofoooil.github.io/COHERE/"
+    },
+    {
+      "work": "cohere-rua",
+      "kind": "code",
+      "url": "https://github.com/PhysicalRSI/COHERE"
+    },
+    {
+      "work": "streamrua",
+      "kind": "code",
+      "url": "https://github.com/synsis/StreamRUA"
+    },
+    {
+      "work": "astra-robomme-harness",
+      "kind": "project",
+      "url": "https://legend717.github.io/astra-guide-vla-website/"
+    },
+    {
+      "work": "xr-harness",
+      "kind": "project",
+      "url": "https://x2robot.com/pages/xr-harness"
+    },
+    {
+      "work": "xr-harness",
+      "kind": "code",
+      "url": "https://github.com/X-Square-Robot/xr-harness"
+    },
+    {
+      "work": "ruabench",
+      "kind": "project",
+      "url": "https://ruabench.github.io/"
+    },
+    {
+      "work": "ruabench",
+      "kind": "code",
+      "url": "https://github.com/RLinf/RUABench"
+    },
+    {
+      "work": "atomharness",
+      "kind": "project",
+      "url": "https://bwr-hhh.github.io/AtomHarness"
+    },
+    {
+      "work": "atomharness",
+      "kind": "code",
+      "url": "https://github.com/BWR-hhh/AtomHarness"
+    },
+    {
+      "work": "spar-rua",
+      "kind": "code",
+      "url": "https://github.com/manyuan97/spar"
+    },
+    {
+      "work": "priora",
+      "kind": "code",
+      "url": "https://github.com/EchO-NN/PRIORA"
+    },
+    {
+      "work": "bayesian-rua",
+      "kind": "code",
+      "url": "https://github.com/DataArcTech/Bayesian-RUA"
+    },
+    {
+      "work": "uni-mapx",
+      "kind": "code",
+      "url": "https://github.com/zhaolin-Sun-AI/Uni-MapX"
+    },
+    {
+      "work": "emerge-icl",
+      "kind": "project",
+      "url": "https://emerge-policy.github.io/EMERGE-ICL/"
+    },
+    {
+      "work": "emerge-icl",
+      "kind": "code",
+      "url": "https://github.com/EMERGE-Policy/EMERGE-ICL"
+    },
+    {
+      "work": "emerge-harness",
+      "kind": "project",
+      "url": "https://emerge-policy.github.io/EMERGE-Harness/"
+    },
+    {
+      "work": "emerge-harness",
+      "kind": "code",
+      "url": "https://github.com/EMERGE-Policy/EMERGE-Harness"
+    },
+    {
+      "work": "turborua",
+      "kind": "project",
+      "url": "https://littleor.github.io/TurboRUA"
+    },
+    {
+      "work": "turborua",
+      "kind": "code",
+      "url": "https://github.com/Littleor/TurboRUA"
+    },
+    {
+      "work": "apxinf-race",
+      "kind": "code",
+      "url": "https://github.com/RLinf/APXinf-robo"
+    },
+    {
+      "work": "self-shot-icl",
+      "kind": "project",
+      "url": "https://ai-nuts.github.io/self-shot/"
+    },
+    {
+      "work": "self-shot-icl",
+      "kind": "code",
+      "url": "https://github.com/ai-nuts/self-shot-code"
+    },
+    {
+      "work": "thinker-rsi",
+      "kind": "project",
+      "url": "https://thinkercosmos.ubtrobot.com/thinker-rsi/"
+    },
+    {
+      "work": "lento-1",
+      "kind": "project",
+      "url": "https://lento-1.github.io"
+    },
+    {
+      "work": "lento-1",
+      "kind": "code",
+      "url": "https://github.com/RLinf/RLark"
+    },
+    {
+      "work": "ikun-rua",
+      "kind": "code",
+      "url": "https://github.com/mikamikasuki/One-More-Look-and-It-ll-Explode"
+    },
+    {
+      "work": "pyrua-coder",
+      "kind": "project",
+      "url": "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
+    },
+    {
+      "work": "pyrua-coder",
+      "kind": "code",
+      "url": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder"
+    },
+    {
+      "work": "unified-rua",
+      "kind": "project",
+      "url": "https://altman-conquer.github.io/unified-rua/"
+    },
+    {
+      "work": "phycoder",
+      "kind": "project",
+      "url": "https://manifoldai-research.github.io/phycoder/"
+    },
+    {
+      "work": "robot-daily-exam",
+      "kind": "project",
+      "url": "https://hub.harborframework.com/orgs/robot-daily-exam"
+    },
+    {
+      "work": "robot-daily-exam",
+      "kind": "code",
+      "url": "https://github.com/tapeo-ai/robot-daily-exam"
+    },
+    {
+      "work": "robolive",
+      "kind": "project",
+      "url": "https://robolive-latent2target.github.io"
+    },
+    {
+      "work": "specrua",
+      "kind": "project",
+      "url": "https://lamda-effml.github.io/blogs/specrua/"
+    },
+    {
+      "work": "specrua",
+      "kind": "code",
+      "url": "https://github.com/LAMDA-effML/SpecRUA"
+    },
+    {
+      "work": "mobilerua",
+      "kind": "project",
+      "url": "https://kaname-madoka18.github.io/mobilerua-page/"
+    },
+    {
+      "work": "mobilerua",
+      "kind": "code",
+      "url": "https://github.com/kaname-madoka18/MobileRUA"
+    },
+    {
+      "work": "robota-rsi",
+      "kind": "project",
+      "url": "https://robota-ai.github.io/robota-rsi/"
+    },
+    {
+      "work": "robota-rsi",
+      "kind": "code",
+      "url": "https://github.com/robota-ai/robota"
+    },
+    {
+      "work": "spavla",
+      "kind": "project",
+      "url": "https://blinleaf.github.io/blog/2026/spavla/"
+    },
+    {
+      "work": "spavla",
+      "kind": "code",
+      "url": "https://github.com/blinleaf/SimplerEnv-Spatial"
+    },
+    {
+      "work": "touchwam",
+      "kind": "project",
+      "url": "https://touchwam.phanes-ai.com/"
+    },
+    {
+      "work": "touchwam",
+      "kind": "code",
+      "url": "https://github.com/PhanesAI/TouchWAM"
+    },
+    {
+      "work": "mira-sys12",
+      "kind": "code",
+      "url": "https://github.com/yinpei-tri-pi/sys1_sys2"
+    },
+    {
+      "work": "cleo-rua",
+      "kind": "project",
+      "url": "https://chuyaofu.github.io/"
+    },
+    {
+      "work": "vld-wam",
+      "kind": "project",
+      "url": "https://robbyant-research.github.io/VLD-WAM"
+    },
+    {
+      "work": "fast-rua",
+      "kind": "project",
+      "url": "https://roboterax.github.io/Fast-RUA"
+    },
+    {
+      "work": "fast-rua",
+      "kind": "code",
+      "url": "https://github.com/roboterax/Fast-RUA"
+    },
+    {
+      "work": "trajectory-diagnosis",
+      "kind": "code",
+      "url": "https://github.com/hesd10/trajectory-diagnosis"
+    },
+    {
+      "work": "manipisa",
+      "kind": "code",
+      "url": "https://github.com/Harbara-Ai/ManipISA"
+    },
+    {
+      "work": "insync",
+      "kind": "project",
+      "url": "https://InSync-robotics.github.io"
+    },
+    {
+      "work": "insync",
+      "kind": "code",
+      "url": "https://github.com/InSync-robotics/InSync"
+    },
+    {
+      "work": "neso",
+      "kind": "code",
+      "url": "https://github.com/molinx-ai/Neso"
+    },
+    {
+      "work": "sagevla-d0",
+      "kind": "project",
+      "url": "https://sage-physicalai.github.io/SageVLA-D0/"
+    },
+    {
+      "work": "roboescape-rua",
+      "kind": "project",
+      "url": "https://FudanCVL.github.io/robotics/roboescape/"
+    },
+    {
+      "work": "roboescape-rua",
+      "kind": "code",
+      "url": "https://github.com/FudanCVL/roboescape"
+    },
+    {
+      "work": "harness-squared",
+      "kind": "project",
+      "url": "https://galaxygeneralrobotics.github.io/Harness-2/"
+    },
+    {
+      "work": "worldolympiad-2",
+      "kind": "project",
+      "url": "https://alibaba-damo-academy.github.io/WorldOlympiad/"
+    },
+    {
+      "work": "worldolympiad-2",
+      "kind": "code",
+      "url": "https://github.com/alibaba-damo-academy/WorldOlympiad"
+    },
+    {
+      "work": "roboverify",
+      "kind": "project",
+      "url": "https://roboverify.github.io/"
+    },
+    {
+      "work": "embodiedbrain",
+      "kind": "project",
+      "url": "https://aim-uofa.github.io/EmbodiedBrain/"
+    },
+    {
+      "work": "atlas-harness",
+      "kind": "project",
+      "url": "https://atlas-humanoid.github.io"
+    },
+    {
+      "work": "rally-harness",
+      "kind": "project",
+      "url": "https://rally-robot.github.io/"
+    },
+    {
+      "work": "robo-evo2",
+      "kind": "project",
+      "url": "https://kaiknower.github.io/RoboEvo2/"
+    },
+    {
+      "work": "robo-evo2",
+      "kind": "code",
+      "url": "https://github.com/kaiknower/RoboEvo2"
+    },
+    {
+      "work": "seek-rua",
+      "kind": "project",
+      "url": "https://zeyangguan.github.io/SEEK-Agentic-Robot-Manipulation/"
+    },
+    {
+      "work": "seek-rua",
+      "kind": "code",
+      "url": "https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation"
+    },
+    {
+      "work": "embo-harness",
+      "kind": "project",
+      "url": "https://dravenalg.github.io/projects/Embo-Harness/"
+    },
+    {
+      "work": "reweave",
+      "kind": "project",
+      "url": "https://xuyicheng-zju.github.io/ReWeave/"
+    },
+    {
+      "work": "reweave",
+      "kind": "code",
+      "url": "https://github.com/xuyicheng-zju/ReWeave"
+    },
+    {
+      "work": "sft-jepa",
+      "kind": "project",
+      "url": "https://sft-JEPA.github.io"
+    },
+    {
+      "work": "contact-harness",
+      "kind": "project",
+      "url": "https://ntumars.github.io/ContactHarness/"
+    },
+    {
+      "work": "tripwire",
+      "kind": "project",
+      "url": "https://umass-embodied-agi.github.io/TripwireAgent/"
+    },
+    {
+      "work": "pear-rua",
+      "kind": "code",
+      "url": "https://github.com/mit-han-lab/pear"
+    },
+    {
+      "work": "roboace",
+      "kind": "code",
+      "url": "https://github.com/DeLin1001/RoboACE"
+    },
+    {
+      "work": "rea-runtime",
+      "kind": "project",
+      "url": "https://mikeeeeeeeeeeeeee.github.io/REA/"
+    },
+    {
+      "work": "tinyastral",
+      "kind": "project",
+      "url": "https://garfield-kh.github.io/TinyAstral/"
+    },
+    {
+      "work": "tinyastral",
+      "kind": "code",
+      "url": "https://github.com/Garfield-kh/TinyAstral"
+    },
+    {
+      "work": "gpt6-astra-embodied-eval",
+      "kind": "project",
+      "url": "https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence"
+    },
+    {
+      "work": "towards-agentic-robots-survey",
+      "kind": "code",
+      "url": "https://github.com/chonghanqin/Awesome-Agentic-Robots"
+    },
+    {
+      "work": "openrua-zsvp",
+      "kind": "code",
+      "url": "https://github.com/terminalworld/OpenRUA"
+    },
+    {
+      "work": "dualwam",
+      "kind": "project",
+      "url": "https://steveouo.github.io/DualWAM-Web/"
+    },
+    {
+      "work": "zimablue",
+      "kind": "project",
+      "url": "https://zimablue-wam.github.io/"
+    },
+    {
+      "work": "zimablue",
+      "kind": "code",
+      "url": "https://github.com/ZimaBlue-WAM/ZimaBlue"
+    },
+    {
+      "work": "unireflex",
+      "kind": "project",
+      "url": "https://unireflex.github.io/"
+    },
+    {
+      "work": "deepinsight-ii",
+      "kind": "code",
+      "url": "https://github.com/sylvestf/LIBERO-plus/issues/61"
+    },
+    {
+      "work": "cortex-agent",
+      "kind": "project",
+      "url": "https://steinate.github.io/cortex.github.io"
+    },
+    {
+      "work": "resync",
+      "kind": "project",
+      "url": "https://jaraxxus-me.github.io/ReSYNC/"
+    },
+    {
+      "work": "embodied-r1-5",
+      "kind": "code",
+      "url": "https://github.com/pickxiguapi/Embodied-R1.5"
+    },
+    {
+      "work": "roboflow4d",
+      "kind": "project",
+      "url": "https://simonlinsx.github.io/RoboFlow4D_Page/"
+    },
+    {
+      "work": "gta-vla",
+      "kind": "code",
+      "url": "https://github.com/FutianLabs/GTA-VLA"
+    },
+    {
+      "work": "robomemarena",
+      "kind": "project",
+      "url": "https://robomemarena.github.io"
+    },
+    {
+      "work": "robomemarena",
+      "kind": "code",
+      "url": "https://github.com/OpenHelix-Team/RoboMemArena"
+    },
+    {
+      "work": "dial-vla",
+      "kind": "project",
+      "url": "https://xpeng-robotics.github.io/dial"
+    },
+    {
+      "work": "vine-vla",
+      "kind": "project",
+      "url": "https://vine-vla.github.io/"
+    },
+    {
+      "work": "robobench",
+      "kind": "project",
+      "url": "https://robo-bench.github.io"
+    },
+    {
+      "work": "large-vlm-vla-survey",
+      "kind": "code",
+      "url": "https://github.com/JiuTian-VL/Large-VLM-based-VLA-for-Robotic-Manipulation"
+    },
+    {
+      "work": "instructvla",
+      "kind": "project",
+      "url": "https://yangs03.github.io/InstructVLA_Home/"
+    },
+    {
+      "work": "thinkact",
+      "kind": "project",
+      "url": "https://jasper0314-huang.github.io/thinkact-vla/"
+    },
+    {
+      "work": "trivla",
+      "kind": "project",
+      "url": "https://zhenyangliu.github.io/TriVLA/"
+    },
+    {
+      "work": "robocerebra",
+      "kind": "project",
+      "url": "https://robocerebra.github.io"
+    },
+    {
+      "work": "fast-in-slow",
+      "kind": "project",
+      "url": "http://fast-in-slow.github.io"
+    },
+    {
+      "work": "chatvla-2",
+      "kind": "project",
+      "url": "https://chatvla-2.github.io/"
+    },
+    {
+      "work": "hume-vla",
+      "kind": "project",
+      "url": "https://hume-vla.github.io"
+    },
+    {
+      "work": "onetwovla",
+      "kind": "project",
+      "url": "https://one-two-vla.github.io/"
+    },
+    {
+      "work": "openhelix",
+      "kind": "project",
+      "url": "https://openhelix-robot.github.io/"
+    },
+    {
+      "work": "openhelix",
+      "kind": "code",
+      "url": "https://github.com/OpenHelix-robot/OpenHelix/"
+    },
+    {
+      "work": "chatvla",
+      "kind": "project",
+      "url": "https://chatvla.github.io"
     }
   ]
 }

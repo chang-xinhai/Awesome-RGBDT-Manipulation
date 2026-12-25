@@ -22,7 +22,7 @@ Maintain a public-facing research reference, never a private project plan.
 - Code, weights and data releases are independent. Actual LICENSE files outrank contradictory README summaries. Per-collection release fields preserve policy/benchmark differences.
 - Audit benchmark paper baselines, official leaderboard participants and adapter registries separately; an integration is not an evaluated result. Map aliases to canonical works.
 - Use survey bibliographies to discover and reconcile methods. Store citation dispositions in `data/survey-source-audit.json`; a survey citation does not replace evidence from the original method paper.
-- Agent / RSI / ICL records distinguish in-context feedback, code/prompt/memory adaptation and weight updates. Describe the executable robot agent, not only its base LLM.
+- Agent / RUA records distinguish in-context feedback, code/prompt/memory adaptation and weight updates. Describe the executable robot agent, not only its base LLM.
 - Present artifacts as Paper, Project, Code, Data, then other links. Highlight the first available artifact; insertion order must not change this.
 - Figures retain source URL, credit and original rights; use real official figures, inspect them visually and optimize local copies. Never synthesize scientific results or pipeline diagrams.
 

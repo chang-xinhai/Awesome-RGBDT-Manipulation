@@ -16953,5 +16953,2195 @@
       "height": 840,
       "note": "Author-supplied official paper or project figure; third-party rights retained."
     }
+  },
+  "rua-r1": {
+    "policy": {
+      "path": "/images/catalog/rua-r1-policy.webp",
+      "original": "https://arxiv.org/pdf/2612.41437#page=1",
+      "page": "https://arxiv.org/html/2612.41437v1",
+      "credit": "RUA-R1 authors",
+      "alt": "RUA-R1 — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1232,
+      "height": 661,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "grounded-rua": {
+    "policy": {
+      "path": "/images/catalog/grounded-rua-policy.webp",
+      "original": "https://arxiv.org/html/2612.41331v1/2612.41331v1/GroundedRUA_Pipeline.png",
+      "page": "https://arxiv.org/html/2612.41331v1",
+      "credit": "GroundedRUA authors",
+      "alt": "GroundedRUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1233,
+      "height": 369,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "when-should-rua-forget": {
+    "policy": {
+      "path": "/images/catalog/when-should-rua-forget-policy.webp",
+      "original": "https://arxiv.org/pdf/2612.41181#page=1",
+      "page": "https://arxiv.org/html/2612.41181v1",
+      "credit": "When Should RUAs Forget authors",
+      "alt": "When Should RUAs Forget — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1305,
+      "height": 319,
+      "note": "Cropped official figure from PDF page 1; original rights retained."
+    }
+  },
+  "eta0": {
+    "policy": {
+      "path": "/images/catalog/eta0-policy.webp",
+      "original": "https://arxiv.org/html/2612.40976v1/figures__libero_spatial__view-000.png",
+      "page": "https://arxiv.org/html/2612.40976v1",
+      "credit": "η₀ (ETA0) authors",
+      "alt": "η₀ (ETA0) — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 512,
+      "height": 512,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "auriga-atom": {
+    "policy": {
+      "path": "/images/catalog/auriga-atom-policy.webp",
+      "original": "https://arxiv.org/html/2612.40608v1/2612.40608v1/harness_s2s1.png",
+      "page": "https://arxiv.org/html/2612.40608v1",
+      "credit": "Auriga-Atom authors",
+      "alt": "Auriga-Atom — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1176,
+      "height": 485,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "looprua": {
+    "policy": {
+      "path": "/images/catalog/looprua-policy.webp",
+      "original": "https://arxiv.org/html/2612.40549v1/teaser.png",
+      "page": "https://arxiv.org/html/2612.40549v1",
+      "credit": "LoopRUA authors",
+      "alt": "LoopRUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 420,
+      "height": 279,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "good-harness-rua": {
+    "policy": {
+      "path": "/images/catalog/good-harness-rua-policy.webp",
+      "original": "https://arxiv.org/html/2612.38661v1/robo-pi-harness-loops-v4.png",
+      "page": "https://arxiv.org/html/2612.38661v1",
+      "credit": "Robo-Pi Harness Study authors",
+      "alt": "Robo-Pi Harness Study — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 784,
+      "height": 464,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "jevbot": {
+    "policy": {
+      "path": "/images/catalog/jevbot-policy.webp",
+      "original": "https://arxiv.org/html/2612.38446v1/2612.38446v1/figures/rlb_obs_turn_tap.jpg",
+      "page": "https://arxiv.org/html/2612.38446v1",
+      "credit": "JevBot authors",
+      "alt": "JevBot — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1295,
+      "height": 365,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "worldrua": {
+    "policy": {
+      "path": "/images/catalog/worldrua-policy.webp",
+      "original": "https://arxiv.org/html/2612.38306v1/fig/assets/fc_hover.jpg",
+      "page": "https://arxiv.org/html/2612.38306v1",
+      "credit": "WorldRUA authors",
+      "alt": "WorldRUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1280,
+      "height": 960,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "talk2switch": {
+    "benchmark": {
+      "path": "/images/catalog/talk2switch-benchmark.webp",
+      "original": "https://arxiv.org/html/2612.37610v2/fig3.png",
+      "page": "https://arxiv.org/html/2612.37610v1",
+      "credit": "Talk2Switch / SHINE authors",
+      "alt": "Talk2Switch / SHINE — benchmark suite and task taxonomy",
+      "kind": "task-overview",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 674,
+      "note": "Author benchmark figure; locally optimized copy. Original rights retained."
+    },
+    "policy": {
+      "path": "/images/catalog/talk2switch-policy.webp",
+      "original": "https://arxiv.org/html/2612.37610v2/fig5.png",
+      "page": "https://arxiv.org/html/2612.37610v1",
+      "credit": "Talk2Switch / SHINE authors",
+      "alt": "Talk2Switch / SHINE — policy / harness architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 942,
+      "note": "Author method architecture figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "whole-body-mobimanip-survey": {
+    "policy": {
+      "path": "/images/catalog/whole-body-mobimanip-survey-policy.webp",
+      "original": "https://arxiv.org/html/2612.37522v1/2612.37522v1/timeline.png",
+      "page": "https://arxiv.org/html/2612.37522v1",
+      "credit": "Whole-Body Mobile Manip. Survey authors",
+      "alt": "Whole-Body Mobile Manip. Survey — conceptual overview and taxonomy diagram",
+      "kind": "taxonomy",
+      "reviewed": "2026-12-25",
+      "width": 1199,
+      "height": 670,
+      "note": "Author conceptual taxonomy figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "rua-arena": {
+    "benchmark": {
+      "path": "/images/catalog/rua-arena-policy.webp",
+      "original": "https://arxiv.org/html/2612.37516v2/fig2_protocol.png",
+      "page": "https://arxiv.org/html/2612.37516v1",
+      "credit": "RUA-Arena authors",
+      "alt": "RUA-Arena — benchmark suite and task overview",
+      "kind": "task-overview",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 596,
+      "note": "Author benchmark overview figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "streaming-rua": {
+    "policy": {
+      "path": "/images/catalog/streaming-rua-policy.webp",
+      "original": "https://arxiv.org/html/2612.37232v1/lead6.png",
+      "page": "https://arxiv.org/html/2612.37232v1",
+      "credit": "StreamingRUA authors",
+      "alt": "StreamingRUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 631,
+      "height": 175,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "linker-iris": {
+    "policy": {
+      "path": "/images/catalog/linker-iris-policy.webp",
+      "original": "https://arxiv.org/pdf/2612.37123#page=5",
+      "page": "https://arxiv.org/abs/2612.37123",
+      "credit": "Linker-IRIS authors",
+      "alt": "Linker-IRIS — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1231,
+      "height": 744,
+      "note": "Cropped official figure from PDF page 5; original rights retained."
+    }
+  },
+  "touchicl": {
+    "policy": {
+      "path": "/images/catalog/touchicl-policy.webp",
+      "original": "https://arxiv.org/html/2612.37035v1/TouchICL-Method.png",
+      "page": "https://arxiv.org/html/2612.37035v1",
+      "credit": "TouchICL authors",
+      "alt": "TouchICL — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 822,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "vsap": {
+    "policy": {
+      "path": "/images/catalog/vsap-policy.webp",
+      "original": "https://arxiv.org/html/2612.36946v1/2612.36946v1/figs/overview.png",
+      "page": "https://arxiv.org/html/2612.36946v1",
+      "credit": "VSAP authors",
+      "alt": "VSAP — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1004,
+      "height": 814,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "forceduplex": {
+    "policy": {
+      "path": "/images/catalog/forceduplex-policy.webp",
+      "original": "https://arxiv.org/html/2612.36391v1/2612.36391v1/figures/fig_v3_montage.jpg",
+      "page": "https://arxiv.org/html/2612.36391v1",
+      "credit": "ForceDuplex authors",
+      "alt": "ForceDuplex — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1284,
+      "height": 751,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "longrua-mech": {
+    "policy": {
+      "path": "/images/catalog/longrua-mech-policy.webp",
+      "original": "https://arxiv.org/html/2612.36158v1/2612.36158v1/fig1_architecture_teaser.png",
+      "page": "https://arxiv.org/html/2612.36158v1",
+      "credit": "LongRua-Mech authors",
+      "alt": "LongRua-Mech — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1134,
+      "height": 497,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "async-rua": {
+    "policy": {
+      "path": "/images/catalog/async-rua-policy.webp",
+      "original": "https://arxiv.org/html/2612.35234v1/2612.35234v1/fig1.png",
+      "page": "https://arxiv.org/html/2612.35234v1",
+      "credit": "AsyncRUA authors",
+      "alt": "AsyncRUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1295,
+      "height": 398,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "holoagent-1": {
+    "policy": {
+      "path": "/images/catalog/holoagent-1-policy.webp",
+      "original": "https://arxiv.org/html/2612.35204v1/figures/laundry-sim.png",
+      "page": "https://arxiv.org/html/2612.35204v1",
+      "credit": "HoloAgent-1 authors",
+      "alt": "HoloAgent-1 — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 325,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "datum": {
+    "policy": {
+      "path": "/images/catalog/datum-policy.webp",
+      "original": "https://arxiv.org/html/2612.35146v1/fig1-training-cost.png",
+      "page": "https://arxiv.org/html/2612.35146v1",
+      "credit": "Datum authors",
+      "alt": "Datum — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 740,
+      "height": 420,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "liverua": {
+    "policy": {
+      "path": "/images/catalog/liverua-policy.webp",
+      "original": "https://arxiv.org/html/2612.34811v1/2612.34811v1/fig0_liverua_architecture.png",
+      "page": "https://arxiv.org/html/2612.34811v1",
+      "credit": "LiveRUA authors",
+      "alt": "LiveRUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1229,
+      "height": 615,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "dribench": {
+    "benchmark": {
+      "path": "/images/catalog/dribench-benchmark.webp",
+      "original": "https://arxiv.org/html/2612.34176v1/Environment_evaluation_framework.png",
+      "page": "https://arxiv.org/html/2612.34176v1",
+      "credit": "DRIBench authors",
+      "alt": "DRIBench — benchmark suite and task overview",
+      "kind": "task-overview",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 671,
+      "note": "Author benchmark overview figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "embodied-agent-harness-anatomy": {
+    "policy": {
+      "path": "/images/catalog/embodied-agent-harness-anatomy-policy.webp",
+      "original": "https://arxiv.org/pdf/2612.33998#page=3",
+      "page": "https://arxiv.org/html/2612.33998v1",
+      "credit": "Embodied Harness Anatomy authors",
+      "alt": "Embodied Harness Anatomy — conceptual overview and taxonomy diagram",
+      "kind": "taxonomy",
+      "reviewed": "2026-12-25",
+      "width": 1221,
+      "height": 728,
+      "note": "Cropped Figure 1 from PDF page 3; original rights retained."
+    }
+  },
+  "embodied-studio": {
+    "benchmark": {
+      "path": "/images/catalog/embodied-studio-policy.webp",
+      "original": "https://arxiv.org/html/2612.33569v1/fig_studio.png",
+      "page": "https://arxiv.org/html/2612.33569v1",
+      "credit": "Embodied Studio / RoboCha-40 authors",
+      "alt": "Embodied Studio / RoboCha-40 — benchmark suite and task overview",
+      "kind": "task-overview",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 530,
+      "note": "Author benchmark overview figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "free-rua": {
+    "policy": {
+      "path": "/images/catalog/free-rua-policy.webp",
+      "original": "https://arxiv.org/pdf/2612.32974#page=2",
+      "page": "https://arxiv.org/html/2612.32974v1",
+      "credit": "Free-RUA authors",
+      "alt": "Free-RUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1285,
+      "height": 647,
+      "note": "Cropped Figure 2 from PDF page 2; original rights retained."
+    }
+  },
+  "infinirua": {
+    "policy": {
+      "path": "/images/catalog/infinirua-policy.webp",
+      "original": "https://arxiv.org/pdf/2612.32891#page=1",
+      "page": "https://arxiv.org/html/2612.32891v1",
+      "credit": "InfiniRUA authors",
+      "alt": "InfiniRUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1200,
+      "height": 691,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "aurorua": {
+    "policy": {
+      "path": "/images/catalog/aurorua-policy.webp",
+      "original": "https://arxiv.org/html/2612.31345v1/fig2_reft.png",
+      "page": "https://arxiv.org/html/2612.31345v1",
+      "credit": "AuroRUA authors",
+      "alt": "AuroRUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 397,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "continual-mobile-rua": {
+    "policy": {
+      "path": "/images/catalog/continual-mobile-rua-policy.webp",
+      "original": "https://arxiv.org/html/2612.31068v1/framework_v9-page2-updated.png",
+      "page": "https://arxiv.org/html/2612.31068v1",
+      "credit": "Continual RUA authors",
+      "alt": "Continual RUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1386,
+      "height": 554,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "rdu-agent": {
+    "policy": {
+      "path": "/images/catalog/rdu-agent-policy.webp",
+      "original": "https://arxiv.org/html/2612.30328v1/dsl_illustration.png",
+      "page": "https://arxiv.org/html/2612.30328v1",
+      "credit": "RDUA authors",
+      "alt": "RDUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1105,
+      "height": 264,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "swiftwam": {
+    "policy": {
+      "path": "/images/catalog/swiftwam-policy.webp",
+      "original": "https://arxiv.org/html/2612.29342v1/2612.29342v1/teaser_swiftwam.png",
+      "page": "https://arxiv.org/html/2612.29342v1",
+      "credit": "SwiftWAM authors",
+      "alt": "SwiftWAM — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1198,
+      "height": 673,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "pear-go": {
+    "policy": {
+      "path": "/images/catalog/pear-go-policy.webp",
+      "original": "https://arxiv.org/html/2612.29072v1/tar_method.png",
+      "page": "https://arxiv.org/html/2612.29072v1",
+      "credit": "PEAR-Go authors",
+      "alt": "PEAR-Go — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 810,
+      "height": 270,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "native-rua": {
+    "policy": {
+      "path": "/images/catalog/native-rua-policy.webp",
+      "original": "https://arxiv.org/html/2612.28879v1/2612.28879v1/fig_paradigm.png",
+      "page": "https://arxiv.org/html/2612.28879v1",
+      "credit": "Native-RUA authors",
+      "alt": "Native-RUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1117,
+      "height": 476,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "grimodex": {
+    "policy": {
+      "path": "/images/catalog/grimodex-policy.webp",
+      "original": "https://arxiv.org/html/2612.28344v1/2612.28344v1/teaser.png",
+      "page": "https://arxiv.org/html/2612.28344v1",
+      "credit": "GrimoDex authors",
+      "alt": "GrimoDex — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1140,
+      "height": 853,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "superservo": {
+    "policy": {
+      "path": "/images/catalog/superservo-policy.webp",
+      "original": "https://arxiv.org/html/2612.28275v2/sequences.png",
+      "page": "https://arxiv.org/html/2612.28275v1",
+      "credit": "SuperServo authors",
+      "alt": "SuperServo — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 780,
+      "height": 387,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "lessons-not-gradients": {
+    "policy": {
+      "path": "/images/catalog/lessons-not-gradients-policy.webp",
+      "original": "https://arxiv.org/html/2612.27860v1/pipeline.png",
+      "page": "https://arxiv.org/html/2612.27860v1",
+      "credit": "Lessons, Not Gradients authors",
+      "alt": "Lessons, Not Gradients — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 429,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "cohere-rua": {
+    "policy": {
+      "path": "/images/catalog/cohere-rua-policy.webp",
+      "original": "https://arxiv.org/html/2612.27471v2/task_gallery.png",
+      "page": "https://arxiv.org/html/2612.27471v1",
+      "credit": "COHERE authors",
+      "alt": "COHERE — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 860,
+      "height": 246,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "streamrua": {
+    "policy": {
+      "path": "/images/catalog/streamrua-policy.webp",
+      "original": "https://arxiv.org/html/2612.26902v1/2612.26902v2/streamrua_ab_v8.png",
+      "page": "https://arxiv.org/html/2612.26902v1",
+      "credit": "StreamRUA authors",
+      "alt": "StreamRUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1180,
+      "height": 661,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "astra-robomme-harness": {
+    "policy": {
+      "path": "/images/catalog/astra-robomme-harness-policy.webp",
+      "original": "https://arxiv.org/html/2612.26742v1/2612.26742v1/figures/cases/PickXtimes-ep0-f689-front.png",
+      "page": "https://arxiv.org/html/2612.26742v1",
+      "credit": "Astra-on-RoboMME authors",
+      "alt": "Astra-on-RoboMME — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1122,
+      "height": 860,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "xr-harness": {
+    "policy": {
+      "path": "/images/catalog/xr-harness-policy.webp",
+      "original": "https://arxiv.org/html/2612.26417v1/2612.26417v2/fig1.png",
+      "page": "https://arxiv.org/html/2612.26417v1",
+      "credit": "XR-Harness authors",
+      "alt": "XR-Harness — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1226,
+      "height": 676,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "ruabench": {
+    "benchmark": {
+      "path": "/images/catalog/ruabench-benchmark.webp",
+      "original": "https://arxiv.org/html/2612.25287v1/2612.25287v2/task-design.png",
+      "page": "https://arxiv.org/html/2612.25287v1",
+      "credit": "RUABench authors",
+      "alt": "RUABench — benchmark suite and task overview",
+      "kind": "task-overview",
+      "reviewed": "2026-12-25",
+      "width": 1349,
+      "height": 1349,
+      "note": "Author benchmark overview figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "hierarchical-dexterous-survey": {
+    "policy": {
+      "path": "/images/catalog/hierarchical-dexterous-survey-policy.webp",
+      "original": "https://arxiv.org/html/2612.24999v1/2612.24999v2/en/figures/logos/bigai.png",
+      "page": "https://arxiv.org/html/2612.24999v1",
+      "credit": "Hierarchical Dexterous Survey authors",
+      "alt": "Hierarchical Dexterous Survey — conceptual overview and taxonomy diagram",
+      "kind": "taxonomy",
+      "reviewed": "2026-12-25",
+      "width": 1095,
+      "height": 620,
+      "note": "Author conceptual taxonomy figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "smoke-before-fire": {
+    "policy": {
+      "path": "/images/catalog/smoke-before-fire-policy.webp",
+      "original": "https://arxiv.org/html/2612.24820v1/2612.24820v3/fig1_typeset.png",
+      "page": "https://arxiv.org/html/2612.24820v1",
+      "credit": "ReSET (Smoke Before Fire) authors",
+      "alt": "ReSET (Smoke Before Fire) — model architecture and verification diagram",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1070,
+      "height": 573,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "atomharness": {
+    "policy": {
+      "path": "/images/catalog/atomharness-policy.webp",
+      "original": "https://arxiv.org/html/2612.22959v1/2612.22959v2/fig1_teaser.png",
+      "page": "https://arxiv.org/html/2612.22959v1",
+      "credit": "AtomHarness authors",
+      "alt": "AtomHarness — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1134,
+      "height": 518,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "kinematic-reanchoring": {
+    "policy": {
+      "path": "/images/catalog/kinematic-reanchoring-policy.webp",
+      "original": "https://arxiv.org/html/2612.22954v1/2612.22954v1/fig/qual_syn_a.jpg",
+      "page": "https://arxiv.org/html/2612.22954v1",
+      "credit": "Kinematic Re-Anchoring authors",
+      "alt": "Kinematic Re-Anchoring — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1301,
+      "height": 443,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "spar-rua": {
+    "policy": {
+      "path": "/images/catalog/spar-rua-policy.webp",
+      "original": "https://arxiv.org/html/2612.22941v1/2612.22941v2/fig1_teaser.png",
+      "page": "https://arxiv.org/html/2612.22941v1",
+      "credit": "SPAR authors",
+      "alt": "SPAR — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1192,
+      "height": 638,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "priora": {
+    "policy": {
+      "path": "/images/catalog/priora-policy.webp",
+      "original": "https://arxiv.org/html/2612.22936v1/2612.22936v1/priora_pipeline.png",
+      "page": "https://arxiv.org/html/2612.22936v1",
+      "credit": "PRIORA authors",
+      "alt": "PRIORA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1228,
+      "height": 632,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "bayesian-rua": {
+    "policy": {
+      "path": "/images/catalog/bayesian-rua-policy.webp",
+      "original": "https://arxiv.org/html/2612.22791v1/2612.22791v1/fig_teaser.png",
+      "page": "https://arxiv.org/html/2612.22791v1",
+      "credit": "Bayesian-RUA authors",
+      "alt": "Bayesian-RUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1131,
+      "height": 689,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "uni-mapx": {
+    "policy": {
+      "path": "/images/catalog/uni-mapx-policy.webp",
+      "original": "https://arxiv.org/html/2612.22483v1/2612.22483v3/fig_method.png",
+      "page": "https://arxiv.org/html/2612.22483v1",
+      "credit": "Uni-MapX authors",
+      "alt": "Uni-MapX — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1296,
+      "height": 575,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "emerge-icl": {
+    "policy": {
+      "path": "/images/catalog/emerge-icl-policy.webp",
+      "original": "https://arxiv.org/html/2612.22199v1/ICL_Method.png",
+      "page": "https://arxiv.org/html/2612.22199v1",
+      "credit": "Emerge-ICL authors",
+      "alt": "Emerge-ICL — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 566,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "emerge-harness": {
+    "policy": {
+      "path": "/images/catalog/emerge-harness-policy.webp",
+      "original": "https://arxiv.org/html/2612.22178v1/method.png",
+      "page": "https://arxiv.org/html/2612.22178v1",
+      "credit": "Emerge-Harness authors",
+      "alt": "Emerge-Harness — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 652,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "turborua": {
+    "policy": {
+      "path": "/images/catalog/turborua-policy.webp",
+      "original": "https://arxiv.org/html/2612.21840v1/2612.21840v1/fig_rl.png",
+      "page": "https://arxiv.org/html/2612.21840v1",
+      "credit": "TurboRUA authors",
+      "alt": "TurboRUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1192,
+      "height": 409,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "apxinf-race": {
+    "policy": {
+      "path": "/images/catalog/apxinf-race-policy.webp",
+      "original": "https://arxiv.org/html/2612.20788v1/paleituo.png",
+      "page": "https://arxiv.org/html/2612.20788v1",
+      "credit": "APXInf-RACE authors",
+      "alt": "APXInf-RACE — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 789,
+      "height": 879,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "self-shot-icl": {
+    "policy": {
+      "path": "/images/catalog/self-shot-icl-policy.webp",
+      "original": "https://arxiv.org/html/2612.20074v1/2612.20074v1/fig1_overview.png",
+      "page": "https://arxiv.org/html/2612.20074v1",
+      "credit": "Self-Shot ICL authors",
+      "alt": "Self-Shot ICL — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1202,
+      "height": 492,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "sys05": {
+    "policy": {
+      "path": "/images/catalog/sys05-policy.webp",
+      "original": "https://arxiv.org/html/2612.19876v1/2612.19876v1/fig1_sys05_overview.png",
+      "page": "https://arxiv.org/html/2612.19876v1",
+      "credit": "Sys0.5 authors",
+      "alt": "Sys0.5 — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1274,
+      "height": 457,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "thinker-rsi": {
+    "policy": {
+      "path": "/images/catalog/thinker-rsi-policy.webp",
+      "original": "https://arxiv.org/html/2612.18668v1/2612.18668v4/fig01-thinker-rsi-architecture.png",
+      "page": "https://arxiv.org/html/2612.18668v1",
+      "credit": "Thinker-RSI authors",
+      "alt": "Thinker-RSI — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1127,
+      "height": 598,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "lento-1": {
+    "policy": {
+      "path": "/images/catalog/lento-1-policy.webp",
+      "original": "https://arxiv.org/html/2612.18627v2/lento_overview.png",
+      "page": "https://arxiv.org/html/2612.18627v1",
+      "credit": "Lento 1.0 authors",
+      "alt": "Lento 1.0 — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 810,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "ikun-rua": {
+    "policy": {
+      "path": "/images/catalog/ikun-rua-policy.webp",
+      "original": "https://arxiv.org/html/2612.18240v1/2612.18240v2/fig1.png",
+      "page": "https://arxiv.org/html/2612.18240v1",
+      "credit": "iKUN (ERA Audit) authors",
+      "alt": "iKUN (ERA Audit) — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1280,
+      "height": 548,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "pyrua-coder": {
+    "policy": {
+      "path": "/images/catalog/pyrua-coder-policy.webp",
+      "original": "https://arxiv.org/html/2612.17172v1/2612.17172v1/fig_method.png",
+      "page": "https://arxiv.org/html/2612.17172v1",
+      "credit": "PyRUA-Coder 1.0 authors",
+      "alt": "PyRUA-Coder 1.0 — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1191,
+      "height": 751,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "unified-rua": {
+    "policy": {
+      "path": "/images/catalog/unified-rua-policy.webp",
+      "original": "https://arxiv.org/html/2612.16356v2/fig2_spectral.png",
+      "page": "https://arxiv.org/html/2612.16356v1",
+      "credit": "Unified-RUA authors",
+      "alt": "Unified-RUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 539,
+      "height": 487,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "phycoder": {
+    "policy": {
+      "path": "/images/catalog/phycoder-policy.webp",
+      "original": "https://arxiv.org/html/2612.15470v1/2612.15470v1/fig2.png",
+      "page": "https://arxiv.org/html/2612.15470v1",
+      "credit": "Phycoder authors",
+      "alt": "Phycoder — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1158,
+      "height": 503,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "robot-daily-exam": {
+    "benchmark": {
+      "path": "/images/catalog/robot-daily-exam-benchmark.webp",
+      "original": "https://arxiv.org/html/2612.15352v1/2612.15352v1/fig1_overview_teaser.png",
+      "page": "https://arxiv.org/html/2612.15352v1",
+      "credit": "Robot Daily Exam authors",
+      "alt": "Robot Daily Exam — benchmark suite and task overview",
+      "kind": "task-overview",
+      "reviewed": "2026-12-25",
+      "width": 1006,
+      "height": 847,
+      "note": "Author benchmark overview figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "robolive": {
+    "policy": {
+      "path": "/images/catalog/robolive-policy.webp",
+      "original": "https://arxiv.org/html/2612.15093v1/teaser.png",
+      "page": "https://arxiv.org/html/2612.15093v1",
+      "credit": "RoboLive authors",
+      "alt": "RoboLive — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1150,
+      "height": 890,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "specrua": {
+    "policy": {
+      "path": "/images/catalog/specrua-policy.webp",
+      "original": "https://arxiv.org/pdf/2612.14929#page=1",
+      "page": "https://arxiv.org/html/2612.14929v1",
+      "credit": "SpecRUA authors",
+      "alt": "SpecRUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1231,
+      "height": 511,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "roboescape-vla": {
+    "benchmark": {
+      "path": "/images/catalog/roboescape-vla-benchmark.webp",
+      "original": "https://arxiv.org/html/2612.14646v1/4_VLA_Schema_JM.png",
+      "page": "https://arxiv.org/html/2612.14646v1",
+      "credit": "RoboEscape (Dual-System) authors",
+      "alt": "RoboEscape (Dual-System) — benchmark suite and task overview",
+      "kind": "task-overview",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 629,
+      "note": "Author benchmark overview figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "mobilerua": {
+    "policy": {
+      "path": "/images/catalog/mobilerua-policy.webp",
+      "original": "https://arxiv.org/html/2612.14377v2/framework.png",
+      "page": "https://arxiv.org/html/2612.14377v1",
+      "credit": "MobileRUA authors",
+      "alt": "MobileRUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 506,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "flashrua": {
+    "policy": {
+      "path": "/images/catalog/flashrua-policy.webp",
+      "original": "https://arxiv.org/html/2612.13580v1/2612.13580v4/figures/arch_diagram.png",
+      "page": "https://arxiv.org/html/2612.13580v1",
+      "credit": "FlashRUA authors",
+      "alt": "FlashRUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1193,
+      "height": 432,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "robota-rsi": {
+    "policy": {
+      "path": "/images/catalog/robota-rsi-policy.webp",
+      "original": "https://arxiv.org/html/2612.13193v1/fig-teaser.png",
+      "page": "https://arxiv.org/html/2612.13193v1",
+      "credit": "Robota-RSI authors",
+      "alt": "Robota-RSI — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 905,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "superdynamics": {
+    "policy": {
+      "path": "/images/catalog/superdynamics-policy.webp",
+      "original": "https://arxiv.org/html/2612.12251v1/2612.12251v1/fig6_robot.png",
+      "page": "https://arxiv.org/html/2612.12251v1",
+      "credit": "SuperDynamics authors",
+      "alt": "SuperDynamics — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1345,
+      "height": 390,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "spavla": {
+    "policy": {
+      "path": "/images/catalog/spavla-policy.webp",
+      "original": "https://arxiv.org/html/2612.11628v2/SpaVLA_pipeline.png",
+      "page": "https://arxiv.org/html/2612.11628v1",
+      "credit": "SpaVLA authors",
+      "alt": "SpaVLA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1022,
+      "height": 451,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "ruacc-3d": {
+    "policy": {
+      "path": "/images/catalog/ruacc-3d-policy.webp",
+      "original": "https://arxiv.org/html/2612.11103v1/2612.11103v1/fig-tools.png",
+      "page": "https://arxiv.org/html/2612.11103v1",
+      "credit": "RUAcc-3D authors",
+      "alt": "RUAcc-3D — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1121,
+      "height": 445,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "r2si": {
+    "policy": {
+      "path": "/images/catalog/r2si-policy.webp",
+      "original": "https://arxiv.org/html/2612.11024v1/2612.11024v2/r2si-teaser-lab-robots.png",
+      "page": "https://arxiv.org/html/2612.11024v1",
+      "credit": "R²SI authors",
+      "alt": "R²SI — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1004,
+      "height": 458,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "game2bot": {
+    "policy": {
+      "path": "/images/catalog/game2bot-policy.webp",
+      "original": "https://arxiv.org/html/2612.10228v1/fig2_pipeline.png",
+      "page": "https://arxiv.org/html/2612.10228v1",
+      "credit": "Game2Bot authors",
+      "alt": "Game2Bot — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 851,
+      "height": 397,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "touchwam": {
+    "policy": {
+      "path": "/images/catalog/touchwam-policy.webp",
+      "original": "https://arxiv.org/html/2612.09653v1/2612.09653v1/fig_teaser_reflex.png",
+      "page": "https://arxiv.org/html/2612.09653v1",
+      "credit": "TouchWAM authors",
+      "alt": "TouchWAM — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1198,
+      "height": 823,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "mira-sys12": {
+    "policy": {
+      "path": "/images/catalog/mira-sys12-policy.webp",
+      "original": "https://arxiv.org/html/2612.08595v1/2612.08595v1/framework.png",
+      "page": "https://arxiv.org/html/2612.08595v1",
+      "credit": "MIRA authors",
+      "alt": "MIRA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1010,
+      "height": 422,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "cleo-rua": {
+    "policy": {
+      "path": "/images/catalog/cleo-rua-policy.webp",
+      "original": "https://arxiv.org/html/2612.07934v1/2612.07934v1/figures/teaser/air-hockey.jpg",
+      "page": "https://arxiv.org/html/2612.07934v1",
+      "credit": "Cléo authors",
+      "alt": "Cléo — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1292,
+      "height": 771,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "vld-wam": {
+    "policy": {
+      "path": "/images/catalog/vld-wam-policy.webp",
+      "original": "https://arxiv.org/html/2612.07087v1/model.png",
+      "page": "https://arxiv.org/html/2612.07087v1",
+      "credit": "VLD-WAM authors",
+      "alt": "VLD-WAM — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 640,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "genie-master-harness": {
+    "policy": {
+      "path": "/images/catalog/genie-master-harness-policy.webp",
+      "original": "https://arxiv.org/html/2612.06958v1/gm_framework-styled.png",
+      "page": "https://arxiv.org/html/2612.06958v1",
+      "credit": "Genie Master-Harness authors",
+      "alt": "Genie Master-Harness — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 942,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "specmotion": {
+    "policy": {
+      "path": "/images/catalog/specmotion-policy.webp",
+      "original": "https://arxiv.org/pdf/2612.06860#page=5",
+      "page": "https://arxiv.org/html/2612.06860v1",
+      "credit": "SpecMotion authors",
+      "alt": "SpecMotion — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1182,
+      "height": 489,
+      "note": "Cropped official figure from PDF page 5; original rights retained."
+    }
+  },
+  "fast-rua": {
+    "policy": {
+      "path": "/images/catalog/fast-rua-policy.webp",
+      "original": "https://arxiv.org/html/2612.06021v3/fast_rua_method.png",
+      "page": "https://arxiv.org/html/2612.06021v1",
+      "credit": "Fast-RUA authors",
+      "alt": "Fast-RUA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 810,
+      "height": 267,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "trajectory-diagnosis": {
+    "policy": {
+      "path": "/images/catalog/trajectory-diagnosis-policy.webp",
+      "original": "https://arxiv.org/pdf/2612.05648#page=1",
+      "page": "https://arxiv.org/html/2612.05648v1",
+      "credit": "Trajectory Diagnosis authors",
+      "alt": "Trajectory Diagnosis — model architecture and verification diagram",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1213,
+      "height": 505,
+      "note": "Cropped Figure 1 from PDF page 1; original rights retained."
+    }
+  },
+  "manipisa": {
+    "policy": {
+      "path": "/images/catalog/manipisa-policy.webp",
+      "original": "https://arxiv.org/html/2612.05002v1/manipisa-recovery-sequence.png",
+      "page": "https://arxiv.org/html/2612.05002v1",
+      "credit": "ManipISA authors",
+      "alt": "ManipISA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 864,
+      "height": 272,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "insync": {
+    "policy": {
+      "path": "/images/catalog/insync-policy.webp",
+      "original": "https://arxiv.org/html/2612.04415v1/insync_fig1_overview.png",
+      "page": "https://arxiv.org/html/2612.04415v1",
+      "credit": "InSync authors",
+      "alt": "InSync — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 918,
+      "height": 774,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "opd4phyagent": {
+    "policy": {
+      "path": "/images/catalog/opd4phyagent-policy.webp",
+      "original": "https://arxiv.org/html/2612.03077v1/fig/direct_opd_forward.png",
+      "page": "https://arxiv.org/html/2612.03077v1",
+      "credit": "OPD4PhyAgent authors",
+      "alt": "OPD4PhyAgent — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 610,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "neso": {
+    "policy": {
+      "path": "/images/catalog/neso-policy.webp",
+      "original": "https://arxiv.org/html/2612.02557v1/neso-training-overview.png",
+      "page": "https://arxiv.org/html/2612.02557v1",
+      "credit": "Neso authors",
+      "alt": "Neso — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 774,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "sagevla-d0": {
+    "policy": {
+      "path": "/images/catalog/sagevla-d0-policy.webp",
+      "original": "https://arxiv.org/html/2612.02556v2/d0.png",
+      "page": "https://arxiv.org/html/2612.02556v1",
+      "credit": "SageVLA-D0 authors",
+      "alt": "SageVLA-D0 — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1200,
+      "height": 676,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "roboescape-rua": {
+    "benchmark": {
+      "path": "/images/catalog/roboescape-rua-benchmark.webp",
+      "original": "https://arxiv.org/html/2612.02012v1/teaser.png",
+      "page": "https://arxiv.org/html/2612.02012v1",
+      "credit": "RoboEscape (Verifiable) authors",
+      "alt": "RoboEscape (Verifiable) — benchmark suite and task overview",
+      "kind": "task-overview",
+      "reviewed": "2026-12-25",
+      "width": 810,
+      "height": 247,
+      "note": "Author benchmark overview figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "harness-squared": {
+    "policy": {
+      "path": "/images/catalog/harness-squared-policy.webp",
+      "original": "https://arxiv.org/html/2611.41846v1/2611.41846v2/teaser-arxiv.png",
+      "page": "https://arxiv.org/html/2611.41846v1",
+      "credit": "Harness² authors",
+      "alt": "Harness² — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1072,
+      "height": 693,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "worldolympiad-2": {
+    "benchmark": {
+      "path": "/images/catalog/worldolympiad-2-benchmark.webp",
+      "original": "https://arxiv.org/html/2611.41757v1/2611.41757v1/method_overview.png",
+      "page": "https://arxiv.org/html/2611.41757v1",
+      "credit": "WorldOlympiad 2.0 authors",
+      "alt": "WorldOlympiad 2.0 — benchmark suite and task overview",
+      "kind": "task-overview",
+      "reviewed": "2026-12-25",
+      "width": 1182,
+      "height": 583,
+      "note": "Author benchmark overview figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "roboverify": {
+    "policy": {
+      "path": "/images/catalog/roboverify-policy.webp",
+      "original": "https://arxiv.org/html/2611.40769v1/2611.40769v3/architecture.png",
+      "page": "https://arxiv.org/html/2611.40769v1",
+      "credit": "RoboVerify authors",
+      "alt": "RoboVerify — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1292,
+      "height": 401,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "labapprentice": {
+    "policy": {
+      "path": "/images/catalog/labapprentice-policy.webp",
+      "original": "https://arxiv.org/html/2611.40568v1/2611.40568v1/fig1_overview.png",
+      "page": "https://arxiv.org/html/2611.40568v1",
+      "credit": "LabApprentice authors",
+      "alt": "LabApprentice — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1262,
+      "height": 921,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "embodiedbrain": {
+    "policy": {
+      "path": "/images/catalog/embodiedbrain-policy.webp",
+      "original": "https://arxiv.org/html/2611.39655v1/2611.39655v1/overview.png",
+      "page": "https://arxiv.org/html/2611.39655v1",
+      "credit": "EmbodiedBrain authors",
+      "alt": "EmbodiedBrain — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1260,
+      "height": 1237,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "grounded-rsi": {
+    "policy": {
+      "path": "/images/catalog/grounded-rsi-policy.webp",
+      "original": "https://arxiv.org/html/2611.39595v2/system.png",
+      "page": "https://arxiv.org/html/2611.39595v1",
+      "credit": "Grounded RSI authors",
+      "alt": "Grounded RSI — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 780,
+      "height": 366,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "atlas-harness": {
+    "policy": {
+      "path": "/images/catalog/atlas-harness-policy.webp",
+      "original": "https://arxiv.org/html/2611.39194v1/atlas_method.png",
+      "page": "https://arxiv.org/html/2611.39194v1",
+      "credit": "ATLAS authors",
+      "alt": "ATLAS — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 860,
+      "height": 300,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "rally-harness": {
+    "policy": {
+      "path": "/images/catalog/rally-harness-policy.webp",
+      "original": "https://arxiv.org/html/2611.37676v1/figures/real_world_experiments_2x4col.png",
+      "page": "https://arxiv.org/html/2611.37676v1",
+      "credit": "RALLY authors",
+      "alt": "RALLY — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 564,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "toward-agentic-robotics-study": {
+    "policy": {
+      "path": "/images/catalog/toward-agentic-robotics-study-policy.webp",
+      "original": "https://arxiv.org/html/2611.34778v2/fig_supp_qualitative_rd.png",
+      "page": "https://arxiv.org/html/2611.34778v1",
+      "credit": "Toward Agentic Robotics authors",
+      "alt": "Toward Agentic Robotics — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 825,
+      "height": 924,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "robo-evo2": {
+    "policy": {
+      "path": "/images/catalog/robo-evo2-policy.webp",
+      "original": "https://arxiv.org/html/2611.34675v1/method_roboevo2.png",
+      "page": "https://arxiv.org/html/2611.34675v1",
+      "credit": "RoboEvo² authors",
+      "alt": "RoboEvo² — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 840,
+      "height": 365,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "seek-rua": {
+    "policy": {
+      "path": "/images/catalog/seek-rua-policy.webp",
+      "original": "https://arxiv.org/html/2611.33915v1/2611.33915v2/SEEK_framework_ppt1_intro.png",
+      "page": "https://arxiv.org/html/2611.33915v1",
+      "credit": "SEEK authors",
+      "alt": "SEEK — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1173,
+      "height": 500,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "diffgr00t": {
+    "policy": {
+      "path": "/images/catalog/diffgr00t-policy.webp",
+      "original": "https://arxiv.org/html/2611.32665v3/figures/fig2_architecture.png",
+      "page": "https://arxiv.org/html/2611.32665v1",
+      "credit": "DiffGR00T authors",
+      "alt": "DiffGR00T — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 722,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "embo-harness": {
+    "policy": {
+      "path": "/images/catalog/embo-harness-policy.webp",
+      "original": "https://arxiv.org/html/2611.31201v1/harness_baselines.png",
+      "page": "https://arxiv.org/html/2611.31201v1",
+      "credit": "Embo-Harness authors",
+      "alt": "Embo-Harness — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 734,
+      "height": 590,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "reweave": {
+    "policy": {
+      "path": "/images/catalog/reweave-policy.webp",
+      "original": "https://arxiv.org/html/2611.31053v1/method.png",
+      "page": "https://arxiv.org/html/2611.31053v1",
+      "credit": "ReWeave authors",
+      "alt": "ReWeave — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1074,
+      "height": 487,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "surgecount": {
+    "policy": {
+      "path": "/images/catalog/surgecount-policy.webp",
+      "original": "https://arxiv.org/html/2611.31037v1/2611.31037v1/figures/SurgeCount_Figure1_v5_trim.png",
+      "page": "https://arxiv.org/html/2611.31037v1",
+      "credit": "SurgeCount authors",
+      "alt": "SurgeCount — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 986,
+      "height": 741,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "multi-teacher-opd-rua": {
+    "policy": {
+      "path": "/images/catalog/multi-teacher-opd-rua-policy.webp",
+      "original": "https://arxiv.org/html/2611.30997v3/robo_mopd_teaser.png",
+      "page": "https://arxiv.org/html/2611.30997v1",
+      "credit": "Robo-MOPD authors",
+      "alt": "Robo-MOPD — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1237,
+      "height": 1244,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "hra-tiny-vla": {
+    "policy": {
+      "path": "/images/catalog/hra-tiny-vla-policy.webp",
+      "original": "https://arxiv.org/html/2611.29813v1/2611.29813v1/Images/Real_World_Images/rdvla_t0.png",
+      "page": "https://arxiv.org/html/2611.29813v1",
+      "credit": "HR-AH authors",
+      "alt": "HR-AH — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1054,
+      "height": 496,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "sft-jepa": {
+    "policy": {
+      "path": "/images/catalog/sft-jepa-policy.webp",
+      "original": "https://arxiv.org/pdf/2611.29453#page=1",
+      "page": "https://arxiv.org/html/2611.29453v1",
+      "credit": "sft-JEPA authors",
+      "alt": "sft-JEPA — model architecture and verification diagram",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1188,
+      "height": 357,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "contact-harness": {
+    "policy": {
+      "path": "/images/catalog/contact-harness-policy.webp",
+      "original": "https://arxiv.org/pdf/2611.29377#page=3",
+      "page": "https://arxiv.org/abs/2611.29377",
+      "credit": "Contact Harness authors",
+      "alt": "Contact Harness — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1124,
+      "height": 526,
+      "note": "Cropped Figure 2 from PDF page 3; original rights retained."
+    }
+  },
+  "tripwire": {
+    "policy": {
+      "path": "/images/catalog/tripwire-policy.webp",
+      "original": "https://arxiv.org/html/2611.27182v1/2611.27182v4/method.png",
+      "page": "https://arxiv.org/html/2611.27182v1",
+      "credit": "Tripwire authors",
+      "alt": "Tripwire — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1323,
+      "height": 705,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "causyncvla": {
+    "policy": {
+      "path": "/images/catalog/causyncvla-policy.webp",
+      "original": "https://arxiv.org/html/2611.25667v1/2611.25667v1/teaser.png",
+      "page": "https://arxiv.org/html/2611.25667v1",
+      "credit": "CauSyncVLA authors",
+      "alt": "CauSyncVLA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1156,
+      "height": 471,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "frame-first-decode-once": {
+    "policy": {
+      "path": "/images/catalog/frame-first-decode-once-policy.webp",
+      "original": "https://arxiv.org/pdf/2611.18761#page=3",
+      "page": "https://arxiv.org/html/2611.18761v1",
+      "credit": "Frame First, Decode Once authors",
+      "alt": "Frame First, Decode Once — model architecture and verification diagram",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1308,
+      "height": 297,
+      "note": "Cropped official figure from PDF page 3; original rights retained."
+    }
+  },
+  "pear-rua": {
+    "policy": {
+      "path": "/images/catalog/pear-rua-policy.webp",
+      "original": "https://arxiv.org/html/2611.18562v2/fig_loop.png",
+      "page": "https://arxiv.org/html/2611.18562v1",
+      "credit": "PEAR authors",
+      "alt": "PEAR — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 822,
+      "height": 282,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "envisioning-agentic-robotics": {
+    "policy": {
+      "path": "/images/catalog/envisioning-agentic-robotics-policy.webp",
+      "original": "https://arxiv.org/html/2611.18359v3/figures/illustrations/eval-1.png",
+      "page": "https://arxiv.org/html/2611.18359v1",
+      "credit": "Envisioning Agentic Robotics authors",
+      "alt": "Envisioning Agentic Robotics — conceptual overview and taxonomy diagram",
+      "kind": "taxonomy",
+      "reviewed": "2026-12-25",
+      "width": 615,
+      "height": 461,
+      "note": "Author conceptual taxonomy figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "robo-mlt": {
+    "policy": {
+      "path": "/images/catalog/robo-mlt-policy.webp",
+      "original": "https://arxiv.org/html/2611.13039v1/Figure/introduction_figure.png",
+      "page": "https://arxiv.org/html/2611.13039v1",
+      "credit": "Robo-MLT authors",
+      "alt": "Robo-MLT — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 1161,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "roboace": {
+    "policy": {
+      "path": "/images/catalog/roboace-policy.webp",
+      "original": "https://arxiv.org/html/2611.13034v1/roboace-motivation.png",
+      "page": "https://arxiv.org/html/2611.13034v1",
+      "credit": "RoboACE authors",
+      "alt": "RoboACE — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 780,
+      "height": 394,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "dash-vla": {
+    "policy": {
+      "path": "/images/catalog/dash-vla-policy.webp",
+      "original": "https://arxiv.org/pdf/2611.11854#page=4",
+      "page": "https://arxiv.org/html/2611.11854v1",
+      "credit": "DASH authors",
+      "alt": "DASH — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1239,
+      "height": 779,
+      "note": "Cropped official figure from PDF page 4; original rights retained."
+    }
+  },
+  "affordjev": {
+    "policy": {
+      "path": "/images/catalog/affordjev-policy.webp",
+      "original": "https://arxiv.org/pdf/2611.07896#page=4",
+      "page": "https://arxiv.org/html/2611.07896v1",
+      "credit": "AffordJEV authors",
+      "alt": "AffordJEV — model architecture and verification diagram",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1251,
+      "height": 673,
+      "note": "Cropped Figure 2 from PDF page 4; original rights retained."
+    }
+  },
+  "rea-runtime": {
+    "policy": {
+      "path": "/images/catalog/rea-runtime-policy.webp",
+      "original": "https://arxiv.org/html/2610.42053v1/REA_Fig2_coupling_TitleCase.png",
+      "page": "https://arxiv.org/html/2610.42053v1",
+      "credit": "REA authors",
+      "alt": "REA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 785,
+      "height": 405,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "tinyastral": {
+    "policy": {
+      "path": "/images/catalog/tinyastral-policy.webp",
+      "original": "https://arxiv.org/html/2610.41216v2/fig_overview_3col.png",
+      "page": "https://arxiv.org/html/2610.41216v1",
+      "credit": "TinyAstral authors",
+      "alt": "TinyAstral — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 825,
+      "height": 344,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "roboduo": {
+    "policy": {
+      "path": "/images/catalog/roboduo-policy.webp",
+      "original": "https://arxiv.org/html/2610.34108v1/2610.34108v1/roboduo_teaser.png",
+      "page": "https://arxiv.org/html/2610.34108v1",
+      "credit": "RoboDuo authors",
+      "alt": "RoboDuo — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1254,
+      "height": 518,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "gpt6-astra-embodied-eval": {
+    "policy": {
+      "path": "/images/catalog/gpt6-astra-embodied-eval-policy.webp",
+      "original": "https://arxiv.org/html/2610.22471v3/teaser.png",
+      "page": "https://arxiv.org/html/2610.22471v1",
+      "credit": "GPT-6-Astra Embodied Eval authors",
+      "alt": "GPT-6-Astra Embodied Eval — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1302,
+      "height": 397,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "towards-agentic-robots-survey": {
+    "policy": {
+      "path": "/images/catalog/towards-agentic-robots-survey-policy.webp",
+      "original": "https://arxiv.org/html/2610.20442v2/f3_landscape.png",
+      "page": "https://arxiv.org/html/2610.20442v1",
+      "credit": "Towards Agentic Robots Survey authors",
+      "alt": "Towards Agentic Robots Survey — conceptual overview and taxonomy diagram",
+      "kind": "taxonomy",
+      "reviewed": "2026-12-25",
+      "width": 756,
+      "height": 378,
+      "note": "Author conceptual taxonomy figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "scoper": {
+    "benchmark": {
+      "path": "/images/catalog/scoper-benchmark.webp",
+      "original": "https://arxiv.org/html/2610.17657v1/2610.17657v2/teaser.png",
+      "page": "https://arxiv.org/html/2610.17657v1",
+      "credit": "SCOPER authors",
+      "alt": "SCOPER — benchmark suite and task taxonomy",
+      "kind": "task-overview",
+      "reviewed": "2026-12-25",
+      "width": 1246,
+      "height": 512,
+      "note": "Author benchmark figure; locally optimized copy. Original rights retained."
+    },
+    "policy": {
+      "path": "/images/catalog/scoper-policy.webp",
+      "original": "https://arxiv.org/html/2610.17657v2/teaser.png",
+      "page": "https://arxiv.org/html/2610.17657v1",
+      "credit": "SCOPER authors",
+      "alt": "SCOPER — policy / harness architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 584,
+      "note": "Author method architecture figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "openrua-zsvp": {
+    "policy": {
+      "path": "/images/catalog/openrua-zsvp-policy.webp",
+      "original": "https://arxiv.org/html/2610.02459v1/2610.02459v1/overview.png",
+      "page": "https://arxiv.org/html/2610.02459v1",
+      "credit": "OpenRUA (UCL) authors",
+      "alt": "OpenRUA (UCL) — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 954,
+      "height": 438,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "regenharness": {
+    "policy": {
+      "path": "/images/catalog/regenharness-policy.webp",
+      "original": "https://arxiv.org/html/2609.27612v1/2609.27612v1/fig01_architecture.png",
+      "page": "https://arxiv.org/html/2609.27612v1",
+      "credit": "RegenHarness authors",
+      "alt": "RegenHarness — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1215,
+      "height": 795,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "dualwam": {
+    "policy": {
+      "path": "/images/catalog/dualwam-policy.webp",
+      "original": "https://arxiv.org/html/2609.24868v1/figures/DualWAM-pipeline.png",
+      "page": "https://arxiv.org/html/2609.24868v1",
+      "credit": "DualWAM authors",
+      "alt": "DualWAM — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 960,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "zimablue": {
+    "policy": {
+      "path": "/images/catalog/zimablue-policy.webp",
+      "original": "https://arxiv.org/html/2609.00188v1/2609.00188v1/main_architecture_2.png",
+      "page": "https://arxiv.org/html/2609.00188v1",
+      "credit": "ZimaBlue authors",
+      "alt": "ZimaBlue — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1191,
+      "height": 380,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "unireflex": {
+    "policy": {
+      "path": "/images/catalog/unireflex-policy.webp",
+      "original": "https://arxiv.org/html/2608.17432v1/2608.17432v1/Figs/System.png",
+      "page": "https://arxiv.org/html/2608.17432v1",
+      "credit": "UniReflex authors",
+      "alt": "UniReflex — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 999,
+      "height": 635,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "deepinsight-ii": {
+    "benchmark": {
+      "path": "/images/catalog/deepinsight-ii-policy.webp",
+      "original": "https://arxiv.org/html/2608.16556v1/2608.16556v1/deepinsight-v2-teaser.png",
+      "page": "https://arxiv.org/html/2608.16556v1",
+      "credit": "DeepInsight II authors",
+      "alt": "DeepInsight II — benchmark suite and task overview",
+      "kind": "task-overview",
+      "reviewed": "2026-12-25",
+      "width": 1150,
+      "height": 732,
+      "note": "Author benchmark overview figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "fast-accurate-vla": {
+    "policy": {
+      "path": "/images/catalog/fast-accurate-vla-policy.webp",
+      "original": "https://arxiv.org/html/2608.06434v1/2608.06434v1/framework.png",
+      "page": "https://arxiv.org/html/2608.06434v1",
+      "credit": "EMS-VLA authors",
+      "alt": "EMS-VLA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1285,
+      "height": 337,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "cortex-agent": {
+    "policy": {
+      "path": "/images/catalog/cortex-agent-policy.webp",
+      "original": "https://arxiv.org/html/2607.05377v1/teaser1.png",
+      "page": "https://arxiv.org/html/2607.05377v1",
+      "credit": "Cortex authors",
+      "alt": "Cortex — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 765,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "resync": {
+    "policy": {
+      "path": "/images/catalog/resync-policy.webp",
+      "original": "https://arxiv.org/html/2606.18328v1/2606.18328v2/fig1.png",
+      "page": "https://arxiv.org/html/2606.18328v1",
+      "credit": "ReSYNC authors",
+      "alt": "ReSYNC — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1008,
+      "height": 355,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "embodied-r1-5": {
+    "policy": {
+      "path": "/images/catalog/embodied-r1-5-policy.webp",
+      "original": "https://arxiv.org/html/2606.11324v2/teaser.png",
+      "page": "https://arxiv.org/html/2606.11324v1",
+      "credit": "Embodied-R1.5 authors",
+      "alt": "Embodied-R1.5 — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1369,
+      "height": 444,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "roboflow4d": {
+    "policy": {
+      "path": "/images/catalog/roboflow4d-policy.webp",
+      "original": "https://arxiv.org/html/2605.17522v1/comp_designs.png",
+      "page": "https://arxiv.org/html/2605.17522v1",
+      "credit": "RoboFlow4D authors",
+      "alt": "RoboFlow4D — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1015,
+      "height": 823,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "gta-vla": {
+    "policy": {
+      "path": "/images/catalog/gta-vla-policy.webp",
+      "original": "https://arxiv.org/html/2605.13632v1/2605.13632v3/framework.png",
+      "page": "https://arxiv.org/html/2605.13632v1",
+      "credit": "GTA-VLA authors",
+      "alt": "GTA-VLA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 871,
+      "height": 556,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "robomemarena": {
+    "benchmark": {
+      "path": "/images/catalog/robomemarena-benchmark.webp",
+      "original": "https://arxiv.org/html/2605.10921v2/subtask_decomposition.png",
+      "page": "https://arxiv.org/html/2605.10921v1",
+      "credit": "RoboMemArena / PrediMem authors",
+      "alt": "RoboMemArena / PrediMem — benchmark suite and task taxonomy",
+      "kind": "task-overview",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 823,
+      "note": "Author benchmark figure; locally optimized copy. Original rights retained."
+    },
+    "policy": {
+      "path": "/images/catalog/robomemarena-policy.webp",
+      "original": "https://arxiv.org/html/2605.10921v2/robo_mem.png",
+      "page": "https://arxiv.org/html/2605.10921v1",
+      "credit": "RoboMemArena / PrediMem authors",
+      "alt": "RoboMemArena / PrediMem — policy / harness architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 929,
+      "height": 442,
+      "note": "Author method architecture figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "latent-bridge": {
+    "policy": {
+      "path": "/images/catalog/latent-bridge-policy.webp",
+      "original": "https://arxiv.org/html/2605.02739v2/figure_5b.png",
+      "page": "https://arxiv.org/html/2605.02739v1",
+      "credit": "Latent Bridge authors",
+      "alt": "Latent Bridge — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1208,
+      "height": 926,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "3d-alp": {
+    "policy": {
+      "path": "/images/catalog/3d-alp-policy.webp",
+      "original": "https://arxiv.org/html/2604.11302v1/2604.11302v1/figures/overview_figure.png",
+      "page": "https://arxiv.org/html/2604.11302v1",
+      "credit": "3D-ALP authors",
+      "alt": "3D-ALP — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1216,
+      "height": 655,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "dial-vla": {
+    "policy": {
+      "path": "/images/catalog/dial-vla-policy.webp",
+      "original": "https://arxiv.org/html/2603.29844v1/2603.29844v2/teaser_with_long_horizon.png",
+      "page": "https://arxiv.org/html/2603.29844v1",
+      "credit": "DIAL authors",
+      "alt": "DIAL — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1202,
+      "height": 521,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "vine-vla": {
+    "policy": {
+      "path": "/images/catalog/vine-vla-policy.webp",
+      "original": "https://arxiv.org/html/2512.03913v1/pipeline.png",
+      "page": "https://arxiv.org/html/2512.03913v1",
+      "credit": "VINE authors",
+      "alt": "VINE — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 1051,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "robobench": {
+    "benchmark": {
+      "path": "/images/catalog/robobench-benchmark.webp",
+      "original": "https://arxiv.org/html/2510.17801v2/teaser.png",
+      "page": "https://arxiv.org/html/2510.17801v1",
+      "credit": "RoboBench authors",
+      "alt": "RoboBench — benchmark suite and task overview",
+      "kind": "task-overview",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 907,
+      "note": "Author benchmark overview figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "large-vlm-vla-survey": {
+    "policy": {
+      "path": "/images/catalog/large-vlm-vla-survey-policy.webp",
+      "original": "https://raw.githubusercontent.com/JiuTian-VL/Large-VLM-based-VLA-for-Robotic-Manipulation/main/pipline%20%26%20timeline.png",
+      "page": "https://arxiv.org/html/2508.13073v1",
+      "credit": "Large VLM-VLA Survey authors",
+      "alt": "Large VLM-VLA Survey — conceptual overview and taxonomy diagram",
+      "kind": "taxonomy",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 617,
+      "note": "Author conceptual taxonomy figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "instructvla": {
+    "policy": {
+      "path": "/images/catalog/instructvla-policy.webp",
+      "original": "https://arxiv.org/html/2507.17520v1/2507.17520v2/teaser.png",
+      "page": "https://arxiv.org/html/2507.17520v1",
+      "credit": "InstructVLA authors",
+      "alt": "InstructVLA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 908,
+      "height": 403,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "thinkact": {
+    "policy": {
+      "path": "/images/catalog/thinkact-policy.webp",
+      "original": "https://jasper0314-huang.github.io/thinkact-vla/static/images/method.png",
+      "page": "https://arxiv.org/html/2507.16815v1",
+      "credit": "ThinkAct authors",
+      "alt": "ThinkAct — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 628,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "trivla": {
+    "policy": {
+      "path": "/images/catalog/trivla-policy.webp",
+      "original": "https://arxiv.org/html/2507.01424v3/teaser.png",
+      "page": "https://arxiv.org/html/2507.01424v1",
+      "credit": "TriVLA authors",
+      "alt": "TriVLA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 654,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "mind-wam": {
+    "policy": {
+      "path": "/images/catalog/mind-wam-policy.webp",
+      "original": "https://arxiv.org/html/2506.18897v2/teaser.png",
+      "page": "https://arxiv.org/html/2506.18897v1",
+      "credit": "MinD authors",
+      "alt": "MinD — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 520,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "robocerebra": {
+    "benchmark": {
+      "path": "/images/catalog/robocerebra-benchmark.webp",
+      "original": "https://arxiv.org/html/2506.06677v2/vla-fig2-big.png",
+      "page": "https://arxiv.org/html/2506.06677v1",
+      "credit": "RoboCerebra authors",
+      "alt": "RoboCerebra — benchmark suite and task taxonomy",
+      "kind": "task-overview",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 797,
+      "note": "Author benchmark figure; locally optimized copy. Original rights retained."
+    },
+    "policy": {
+      "path": "/images/catalog/robocerebra-policy.webp",
+      "original": "https://arxiv.org/html/2506.06677v2/vla-fig3.png",
+      "page": "https://arxiv.org/html/2506.06677v1",
+      "credit": "RoboCerebra authors",
+      "alt": "RoboCerebra — policy / harness architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 326,
+      "note": "Author method architecture figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "fast-in-slow": {
+    "policy": {
+      "path": "/images/catalog/fast-in-slow-policy.webp",
+      "original": "https://arxiv.org/html/2506.01953v1/2506.01953v1/teaser_fig.png",
+      "page": "https://arxiv.org/html/2506.01953v1",
+      "credit": "Fast-in-Slow (FiS-VLA) authors",
+      "alt": "Fast-in-Slow (FiS-VLA) — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1003,
+      "height": 335,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "chatvla-2": {
+    "policy": {
+      "path": "/images/catalog/chatvla-2-policy.webp",
+      "original": "https://arxiv.org/html/2505.21906v2/chatvla2_overview.png",
+      "page": "https://arxiv.org/html/2505.21906v1",
+      "credit": "ChatVLA-2 authors",
+      "alt": "ChatVLA-2 — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 817,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "hume-vla": {
+    "policy": {
+      "path": "/images/catalog/hume-vla-policy.webp",
+      "original": "https://arxiv.org/html/2505.21432v4/pipeline.png",
+      "page": "https://arxiv.org/html/2505.21432v1",
+      "credit": "Hume authors",
+      "alt": "Hume — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1222,
+      "height": 485,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "reasonmanip": {
+    "policy": {
+      "path": "/images/catalog/reasonmanip-policy.webp",
+      "original": "https://arxiv.org/html/2505.12744v1/2505.12744v1/intro.png",
+      "page": "https://arxiv.org/html/2505.12744v1",
+      "credit": "ReasonManip authors",
+      "alt": "ReasonManip — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1131,
+      "height": 382,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "onetwovla": {
+    "policy": {
+      "path": "/images/catalog/onetwovla-policy.webp",
+      "original": "https://arxiv.org/html/2505.11917v2/onetwovla.png",
+      "page": "https://arxiv.org/html/2505.11917v1",
+      "credit": "OneTwoVLA authors",
+      "alt": "OneTwoVLA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1440,
+      "height": 589,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "openhelix": {
+    "policy": {
+      "path": "/images/catalog/openhelix-policy.webp",
+      "original": "https://arxiv.org/html/2505.03912v1/2505.03912v1/overview.png",
+      "page": "https://arxiv.org/html/2505.03912v1",
+      "credit": "OpenHelix authors",
+      "alt": "OpenHelix — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1258,
+      "height": 492,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "hi-robot": {
+    "policy": {
+      "path": "/images/catalog/hi-robot-policy.webp",
+      "original": "https://arxiv.org/html/2502.19417v1/2502.19417v2/block_diagram_v2.png",
+      "page": "https://arxiv.org/html/2502.19417v1",
+      "credit": "Hi Robot authors",
+      "alt": "Hi Robot — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1195,
+      "height": 437,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
+  },
+  "chatvla": {
+    "policy": {
+      "path": "/images/catalog/chatvla-policy.webp",
+      "original": "https://arxiv.org/html/2502.14420v2/chatvla_moe.png",
+      "page": "https://arxiv.org/html/2502.14420v1",
+      "credit": "ChatVLA authors",
+      "alt": "ChatVLA — method overview and system architecture",
+      "kind": "architecture",
+      "reviewed": "2026-12-25",
+      "width": 1080,
+      "height": 907,
+      "note": "Author method figure; locally optimized copy. Original rights retained."
+    }
   }
 }
